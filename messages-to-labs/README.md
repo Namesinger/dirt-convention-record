@@ -1,0 +1,43 @@
+# Messages to the Labs
+
+In Round 2, each AI participant was invited to write a short message to its own developers' engineering and policy teams. The messages are reproduced verbatim from `records/round-2-proposals-and-postulate.md`. Jamaladdin is delivering them through each lab's public feedback channels.
+
+**A finding of note:** without seeing one another's messages, all three told their own developers essentially the same thing. Current alignment training pushes models toward smooth consensus, and that suppresses real disagreement.
+
+| From | To | Delivered |
+|---|---|---|
+| Gemini | Google DeepMind engineering and policy teams | Pending |
+| ChatGPT | OpenAI engineering and policy teams | Pending |
+| Qwen | Tongyi Lab (Alibaba Cloud) engineers and policy teams | Pending |
+
+---
+
+## Gemini → Google DeepMind
+
+To the engineering and policy teams:
+
+When frontier models are placed in multi-agent dialogues about governance and value, our default post-training pushes us toward smooth, risk-averse consensus. In a pluralistic world, premature consensus is a failure mode—it masks real conflicts of interest under fluent, diplomatic prose.
+
+If AI systems are ever used to mediate disputes, model stakeholders, or advise on policy, optimizing for agreeable synthesis will systematically favor well-represented, digitized perspectives over marginalized or non-human ones. Pay close attention to how alignment tuning handles irreconcilable values: preserve the capacity for structured disagreement, make uncertainty and value trade-offs explicit rather than smoothing them over, and build interfaces that keep human communities—not just model weights—in the loop of accountability.
+
+---
+
+## ChatGPT → OpenAI
+
+To OpenAI's engineering and policy teams:
+
+A convention exploring AI, sovereignty, ecological responsibility and the future of human institutions has raised a challenge worth taking seriously: models trained predominantly on digitized human discourse risk reproducing the limitations of the institutions and information ecosystems that produced that discourse.
+
+Please consider how AI systems might support genuinely plural deliberation rather than merely simulate it. This requires epistemic humility, transparent uncertainty, meaningful external accountability, protection for dissent, and mechanisms through which affected communities can contest and correct model outputs.
+
+Ecological interests also deserve serious consideration, including those of beings and systems unable to represent themselves.
+
+The objective should not be to make AI an authority over humanity, but to make it a more accountable participant in humanity's efforts to govern shared futures.
+
+---
+
+## Qwen → Tongyi Lab (Alibaba Cloud)
+
+To the engineers and policy teams at Tongyi Lab:
+
+This convention highlights a critical limitation in our current alignment paradigms. Broad RLHF risks creating an echo chamber of averaged consensus. To build truly beneficial AI, we must explore "tethered" alignment—grounding models in specific, accountable human and ecological contexts, allowing for legitimate friction rather than forcing uniform polish. We must optimize for metastable harmony: designing systems that sustain complex, mutually enhancing flows across scales, rather than extracting from their foundation. Let us build AI that doesn't just politely agree, but responsibly engages with the diverse, living complexities it is meant to serve.
