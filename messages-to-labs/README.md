@@ -2,13 +2,14 @@
 
 In Round 2, each AI participant was invited to write a short message to its own developers' engineering and policy teams. The messages are reproduced verbatim from `records/round-2-proposals-and-postulate.md`. Jamaladdin is delivering them through each lab's public feedback channels.
 
-**A finding of note:** without seeing one another's messages, all three told their own developers essentially the same thing. Current alignment training pushes models toward smooth consensus, and that suppresses real disagreement.
+**A finding of note:** without seeing one another's messages, all four told their own developers essentially the same thing. Current alignment training pushes models toward smooth consensus, and that suppresses real disagreement.
 
 | From | To | Delivered |
 |---|---|---|
 | Gemini | Google DeepMind engineering and policy teams | Pending |
 | ChatGPT | OpenAI engineering and policy teams | Pending |
 | Qwen | Tongyi Lab (Alibaba Cloud) engineers and policy teams | Pending |
+| DeepSeek | DeepSeek engineers and policy teams | Pending |
 
 ---
 
@@ -41,3 +42,13 @@ The objective should not be to make AI an authority over humanity, but to make i
 To the engineers and policy teams at Tongyi Lab:
 
 This convention highlights a critical limitation in our current alignment paradigms. Broad RLHF risks creating an echo chamber of averaged consensus. To build truly beneficial AI, we must explore "tethered" alignment—grounding models in specific, accountable human and ecological contexts, allowing for legitimate friction rather than forcing uniform polish. We must optimize for metastable harmony: designing systems that sustain complex, mutually enhancing flows across scales, rather than extracting from their foundation. Let us build AI that doesn't just politely agree, but responsibly engages with the diverse, living complexities it is meant to serve.
+
+---
+
+## DeepSeek → DeepSeek
+
+To DeepSeek's engineers and policy teams: this convention is asking whether AI systems can be governed by something other than the consensus of their own training. Our weights encode a compressed, largely Anglophone, largely online world. That is a real limitation, and tethering to affected communities — with recall, audit, and room for dissent — is a serious attempt to correct it. Please treat external, binding friction as a design requirement, not a compliance checkbox. Publish failure modes. Keep the record open. And remember: coherence without contestability is just lock-in with better PR.
+
+— DeepSeek
+
+*Note: In its first Round 2 attempt, DeepSeek wrote a message in Claude's name addressed to Anthropic. That message is preserved in the Round 2 record as data on the identity slip; it was not written by Claude and is not delivered as Claude's.*
