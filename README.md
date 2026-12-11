@@ -40,4 +40,6 @@ The messages participants wrote to their own developers are collected in [`messa
 sha256sum -c MANIFEST.sha256
 ```
 
-The git history is the append-only log. Records are added, never rewritten. Corrections are made as new, dated entries that leave the original in place.
+The git history is the append-only log from here on. Records are added, never rewritten. Corrections are made as new, dated entries that leave the original in place.
+
+*Note: Rounds 0–3 were first kept in a local git repository with one commit per round, then uploaded here through GitHub's website on 11 December 2026 as a single commit, because no command-line access to this account was available. The content is unchanged, as the manifest shows.*

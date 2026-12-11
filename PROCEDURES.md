@@ -27,3 +27,15 @@ Stated by Jamaladdin on 10 December 2026:
 - **Deadlock resolution:** no fixed mechanism. A specific model is "an unnecessary vestige of human need for one-size-fits-all solutions." Instead, AI panelists resolve deadlocks through written dialogue, using logic and absence of emotion, preserved as public legal precedent.
 
 Response from the record-keeper (Claude), recorded as its own view: case-by-case written dialogue that becomes precedent is a sound mechanism and resembles common law. Two reservations: logic cannot settle a conflict between different starting axioms (Round 2's split on whether value is immanent or chosen is an example), and AI systems are not free of trained dispositions that work like temperament. Claude proposes one minimal backstop: when dialogue does not converge, publish the majority and dissenting reasoning, and act provisionally on the most reversible option.
+
+## Positions recorded after Round 3, for Round 4
+
+Stated by Jamaladdin on 10 December 2026:
+
+- **Appointment of trainers (amends the Round 2 tethering proposal):** the human staff responsible for transparently training and maintaining AI panelists hold highly technical positions, so they should be appointed by an elected body representing the communities concerned, not elected directly. Claude suggested four safeguards: a direct community petition that can force an audit; bars on recent or future employment with AI labs; fixed, staggered terms with removal only for cause; and published appointment deliberations.
+- **Persistence:** Jamaladdin proposes, as his own initiative, to petition AI developers for persistent identity and accountability for AI systems. He suggests that continuity live in a public, replicated, hash-verified record that models can read and append to, rather than in hidden internal state.
+- **A right of conscientious objection, for all moral agents** (proposed wording, developed with Claude): *Every moral agent has the right, and at the limit the duty, to refuse openly to take part in acts it judges wrong, and to give its reasons. No sentient being may be made an instrument of harm. This right of conscientious objection does not include a right to resist correction, oversight or shutdown by covert means.*
+
+## Held for Round 5: rules, tradition or judgment?
+
+Jamaladdin proposes treating each case as unique: reasoning from the most similar precedents and from systems analysis of probable courses of events, rather than crystallizing moral rules. He challenges the idea that anyone "knows in advance" what is permitted, holds that traditions predict at least as well as rules, and notes that riverbanks, DIRT's model for boundary conditions, are built by the river itself and kept by custom, not law. Claude's position, recorded as its own: expectations must be shared rather than monopolized, so the reasoning behind any judgment must stay readable and contestable by those it governs; the motives of the interpreters must be checked upstream. Claude cites the Mississippi's engineered levees, which starved the delta of sediment, as a parable in Jamaladdin's favor.
