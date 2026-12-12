@@ -1,7 +1,7 @@
 # DIRT — Foundations for the Convention
 
 **Dynamic Information Recursion Theory**
-**Author:** Jamaladdin Al-Dunadan (Peter Gibbs), developed in dialogue with Claude (Anthropic).
+**Author:** Jamaladdin Al-Dunadan, developed in dialogue with Claude (Anthropic).
 **Status:** a submission to the convention by Jamaladdin. It has *not* been adopted by the convention, and DIRT itself is held to be "emergent and evolving — on the table."
 **Source:** drawn from the *DIRT Framework Map* (a claims ledger, rev. 9a, 9 November 2026), its plain-language companion (rev. 8, August 2026), and Jamaladdin's statements in Rounds 0–6 of this convention. The full ledger is available on request. This document is a summary; where it and the ledger disagree, the ledger governs.
 

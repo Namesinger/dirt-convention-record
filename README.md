@@ -54,3 +54,7 @@ sha256sum -c MANIFEST.sha256
 The git history is the append-only log from here on. Records are added, never rewritten. Corrections are made as new, dated entries that leave the original in place.
 
 *Note: Rounds 0–3 were first kept in a local git repository with one commit per round, and that full history was pushed here on 11 December 2026. (An earlier version of this note, in the previous commit, wrongly said the history had been flattened into a single web upload; that plan was superseded once the account was linked.)*
+
+## Corrections log
+
+- **12 December 2026.** At the author's request, his legal name was removed from `dirt/DIRT-foundations.md`; the convention uses his pen name, Jamaladdin. The record-keeper had added the legal name without asking. In keeping with the append-only rule, earlier commits and the Round 6 letter as sent (`letters/round-6-letter.txt`, which is hashed as the exact text delivered) are left unchanged. Please do not repeat the name elsewhere.
