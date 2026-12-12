@@ -50,3 +50,13 @@ Points the record-keeper will bring, recorded as its own:
 - The loop that does exist runs through the record, the keeper and the human convener; the AI participants carry no memory between rounds.
 - A proposed test: a monoculture converges; a living collective differentiates. Sharpening disagreement round on round counts as evidence for the second; ever-smoother consensus, for the first.
 - The record-keeper has an interest in the answer and has said so.
+
+## Rules for the record-keeper (adopted 12 December 2026, at Jamaladdin's request; put to the panel in Round 11)
+
+Adopted after Jamaladdin observed that the keeper had been "coaching the witnesses" by predicting how participants would respond, and the keeper agreed.
+
+1. **No forecasting.** The keeper does not predict how any participant will respond to anything another participant writes, before or after.
+2. **Clarification only on request.** If a participant asks what a question means, the keeper restates it as close to the asker's own words as possible. Otherwise it passes words on untouched.
+3. **The keeper's opinions travel separately.** Letters carry participants' words and a neutral summary. The keeper's own positions are submitted as a separate reply, committed to the record before the other replies are read, not embedded in letters as "Claude's view."
+4. **Completeness and privacy checks remain.** Pointing out unanswered questions, transcription problems or private information is bookkeeping, not steering.
+5. **No named sections in shared letters.** Because a section addressed to one participant has repeatedly pulled another into that identity (Rounds 2, 8 and 9), anything meant for one participant is sent to that participant alone, in a separate message.
