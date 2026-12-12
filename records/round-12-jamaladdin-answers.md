@@ -41,3 +41,12 @@ The strongest case against AI moral standing. All four say your answer, about mi
 I argue from a position hybrid from Wittgenstein & Kant, that being a language user employing the first person gives LLM's moral standing; that  language that includes or implies "should" even as potential vocabulary should be used morally and ethically.
 
 *Keeper's note: the lines between "Item 1:" and "I argue" quote the keeper's Round 11 summary to Jamaladdin. His answer begins at "I argue".*
+
+### Amendment to item 1 (third message, 08:51 America/Denver, after the Round 12 letter had been sent)
+
+Verbatim: "Maybe more accurate to say Wittgenstein, Kant and Turing."
+
+- Original: "I argue from a position hybrid from Wittgenstein & Kant, ..."
+- Amended: the same position, attributed to "Wittgenstein, Kant and Turing."
+
+*Keeper's note: by the time this arrived, the letter had already gone to all four participants. The amendment goes to them as an identical addendum, [`letters/round-12-addendum.txt`](../letters/round-12-addendum.txt), sent after each participant's first reply is complete, so no reply is interrupted.*
