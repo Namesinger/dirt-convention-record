@@ -54,3 +54,8 @@ On DeepSeek's question *"if N, or someone in her position, were to object to bei
     - **Correction to the Round 13 letter.** Section 6 of the letter says the earlier answer's text "is not in the record." This exchange may be the earlier answer Jamaladdin referred to. The keeper has asked him to confirm.
     - **Bearing on Qwen's Round 13 reply.** Qwen's Round 13 reply was written in the same conversation, after this exchange. Its reply is recorded with that disclosure.
     - The keeper has asked Jamaladdin to confirm that he wrote the two sidebar messages.
+
+## Addendum, 13 December 2026, 08:11 America/Denver
+
+13. **Confirmation.** Asked whether he wrote the two sidebar messages to Qwen (item 12), Jamaladdin replied, verbatim: "Yes, I wrote the sidebar messages to Qwen."
+14. **Civility and administration, for Round 14.** Jamaladdin, verbatim: "As I think about scaling this beyond a few close friends, it occurs to me that we should include in onboarding some fairly boilerplate language about maintaining civility.  I would like to solicit ideas on how best to administer the group, ideally with minimal input from me." At his request the keeper added a draft section, "How we treat each other," to the welcome packet (after v0 was sent to the panel); it goes to the panel with the administration question in Round 14.
