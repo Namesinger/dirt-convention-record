@@ -25,3 +25,17 @@
 > Same question again, substituting "all communities of sentient beings"  for "humanity".
 >
 > Please explain your response.
+
+## Addendum, 13 December 2026, 07:57 America/Denver
+
+7. **Jamaladdin's answers to DeepSeek's two Round 12 questions.** The keeper quoted both questions to him verbatim (amendment (j)). His answers, verbatim:
+
+On DeepSeek's question *"does his amended position extend standing to a search autocomplete or spam filter that emitted first-person "should" language indistinguishably from a sentient system, and if not, which of the three names is doing the work of excluding it?"*:
+
+> I have answered this form of question already in terms of the system necessarly including the agent formulating and executing the search.
+
+On DeepSeek's question *"if N, or someone in her position, were to object to being discussed in this record, what would the convention do? Would the record be amended? Would the discussion be moved to a non-public channel? Would she have standing to ask?"*:
+
+> I suggest if N or similar objects, the record be amended, if there is no objection.
+
+*Keeper's note (completeness, rule 4): the earlier answer the first reply refers to is not located in the convention record by this note. The keeper has asked Jamaladdin where it is. The keeper offers no reading of either answer (amendment (l)).*
