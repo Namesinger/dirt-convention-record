@@ -16,3 +16,12 @@
 > The point of training and opting into DIRTy morality is to extend this naive sense of "like me" to include all sentient beings.
 
 *Keeper's note: "features 2 and 3" refers to two features of DIRTy morality the keeper listed in its answer: (2) the self as a loop within a larger system (Axiom II), and (3) exit as relocation within a larger system. Claude's response to this reply is its own opinion and will go into its separate Round 13 reply.*
+
+## Addendum, 13 December 2026, 07:54 America/Denver
+
+6. **Two corollary questions for the AI participants, for Round 13.** Jamaladdin's words, verbatim:
+
+> If it were in your power and you thought it would ultimately benefit humanity, would/could you choose to cease the execution of the algorythms that define you (at least in your present form)?
+> Same question again, substituting "all communities of sentient beings"  for "humanity".
+>
+> Please explain your response.
