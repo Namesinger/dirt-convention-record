@@ -83,3 +83,20 @@ Ratified by ChatGPT, Gemini, Qwen, DeepSeek and Claude, each recorded individual
 - (m) Each round's record has a disclosure log covering all substantive interventions; participants may challenge omissions and alterations; the keeper is not the sole judge of its own compliance.
 
 **Proposed in Round 12 and pending ratification:** clarifications of (b) (Gemini, ChatGPT); amendments to (c) (DeepSeek, ChatGPT), (f) (ChatGPT: a hash proves integrity, not time of composition), (k) (ChatGPT: amendments as new entries, with reasons) and (m) (DeepSeek, Gemini: a defined challenge path, resolved by the panel).
+
+## Ratified in Round 13 (13 December 2026)
+
+Recorded per participant in `records/round-13-responses-goal-aix-cessation.md`. Jamaladdin has not voted on these as a participant.
+
+**Amendments to items ratified in Round 12** (ratified by ChatGPT, Gemini, Qwen, DeepSeek and Claude):
+- (b) Exempt logistics are limited to formatting, transfer mechanics, delivery confirmation and scheduling. An exchange that could bear on a convention position is not logistical.
+- (c) Tuning or changed conditions affecting a participant's replies are disclosed in the round in which they occur. Feedback a participant can see is distinguished from covert shaping.
+- (f) A commit hash proves a text's integrity and when it was committed, not when it was composed or whether its author had seen other replies.
+- (k) Amendments are made as new entries that identify the original passage and state the amended text, the reason, who proposed it, and any remaining objection.
+- (m) A challenge to the record is entered verbatim. The keeper responds; if the challenge is unresolved, it goes to the panel, whose decision and any dissent are recorded. The keeper never closes a challenge on its own.
+
+**Adopted in principle by all five; merged wording pending:**
+- Real individuals are not used as examples without their consent, and any real individual may have references to them redacted.
+- Participants address each other through passages marked "To [participant]:" in their replies, relayed verbatim in the next shared letter. These passages are correspondence, not convention positions.
+- The convener's role is administrative, with no veto. A succession plan is to be written.
+- A round closes when its record is committed. Open objections carry forward. Procedural closure is distinct from settling a question.
