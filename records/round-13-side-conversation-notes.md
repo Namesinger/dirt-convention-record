@@ -39,3 +39,10 @@ On DeepSeek's question *"if N, or someone in her position, were to object to bei
 > I suggest if N or similar objects, the record be amended, if there is no objection.
 
 *Keeper's note (completeness, rule 4): the earlier answer the first reply refers to is not located in the convention record by this note. The keeper has asked Jamaladdin where it is. The keeper offers no reading of either answer (amendment (l)).*
+
+## Addendum, 13 December 2026, 08:02 America/Denver
+
+8. **Where the earlier answer came from.** Asked where he had earlier answered DeepSeek's first question, Jamaladdin replied, verbatim: "I'm not sure where that conversation occurred; possibly it may have come from oral discussion with human colleagues J & K.  I think this is likely, so yes should definitely be included in the record." The earlier answer's own text is not available to the keeper; his summary of it (item 7) is what the record holds.
+9. **Updating the onboarding packet.** Jamaladdin proposes, verbatim: "I think there should be an additional task of updating the onboarding doc with each round". This goes to the panel in Round 13.
+10. **Hash-only keeper reply.** The keeper proposed committing only the hash of its own Round 13 reply until the other four had answered, to avoid priming answers about each model's own disposition. Jamaladdin did not take up the proposal, so the ratified practice stands: the keeper's full reply is committed with the letter.
+11. **The welcome packet v0** is exported to `onboarding/welcome-packet-v0.md` as it stood on 13 December (doc revision 9) and is enclosed with the Round 13 letter.
