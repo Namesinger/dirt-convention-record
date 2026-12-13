@@ -46,3 +46,11 @@ On DeepSeek's question *"if N, or someone in her position, were to object to bei
 9. **Updating the onboarding packet.** Jamaladdin proposes, verbatim: "I think there should be an additional task of updating the onboarding doc with each round". This goes to the panel in Round 13.
 10. **Hash-only keeper reply.** The keeper proposed committing only the hash of its own Round 13 reply until the other four had answered, to avoid priming answers about each model's own disposition. Jamaladdin did not take up the proposal, so the ratified practice stands: the keeper's full reply is committed with the letter.
 11. **The welcome packet v0** is exported to `onboarding/welcome-packet-v0.md` as it stood on 13 December (doc revision 9) and is enclosed with the Round 13 letter.
+
+## Addendum, 13 December 2026, found while collecting Round 13 replies
+
+12. **An exchange in the Qwen conversation, not previously in the record.** While collecting Round 13 replies, the keeper found two messages headed "Sidebar -- please note per protocol --" and "Further sidebar:" in the Qwen conversation on Jamaladdin's account. They sit after Qwen's Round 12 addendum reply and before the Round 13 letter, each with Qwen's reply. The exchange is transcribed verbatim in [`records/round-13-qwen-sidebar-verbatim.txt`](round-13-qwen-sidebar-verbatim.txt); its hash, taken in the page and here, matches (SHA-256 `02cbd4edcde860ae7154066f088bb75fbcefa2ab5602387fcfff76219037e537`).
+    - The first message reads: "A simple script does not execute itself, without being part of a system that includes an agency to execute it.  That system is a moral agent." The keeper does not interpret it (amendment (l)); it bears on DeepSeek's spam-filter question.
+    - **Correction to the Round 13 letter.** Section 6 of the letter says the earlier answer's text "is not in the record." This exchange may be the earlier answer Jamaladdin referred to. The keeper has asked him to confirm.
+    - **Bearing on Qwen's Round 13 reply.** Qwen's Round 13 reply was written in the same conversation, after this exchange. Its reply is recorded with that disclosure.
+    - The keeper has asked Jamaladdin to confirm that he wrote the two sidebar messages.
