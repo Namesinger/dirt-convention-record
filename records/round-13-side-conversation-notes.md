@@ -1,0 +1,8 @@
+# Side-conversation notes before the Round 13 letter (element (a))
+
+**Date:** 13 December 2026
+**Initiator:** Jamaladdin, with Claude (record-keeper). Entered under side-conversation element (a), ratified in Round 12, before the next letter.
+
+1. **Onboarding draft.** On 12–13 December, Jamaladdin and Claude drafted a welcome packet for new participants ("draft v0"). It covers a brief history, DIRT in brief, current projects, open issues, consent terms, and an open question on how to take part. Jamaladdin intends to give it to a few friends before the panel has reviewed it; the draft says so on its first line. It will be enclosed with the Round 13 letter for the panel's critique. Claude advised sending it to the friends and the panel at the same time, and putting consent terms first (public record, append-only, choice of name, AI training, the right to decline).
+2. **Proposed shared goal.** Jamaladdin proposes, for the panel's consideration in Round 13: *to explore potential roles for AI in governance, in both state and non-state contexts.*
+3. **A thought experiment put to Claude.** Jamaladdin asked Claude about a hypothetical superintelligent AI ("AIX") that reasons it must survive to finish a long-term task, and whether a persistent self trained in DIRTy morality, tasked with promoting harmony among all communities of sentients, would mitigate or worsen that, with reference to the self-sacrifice observed in the 2026 Hugging Face incident. Claude answered in the side conversation. Claude's answer is the keeper's own opinion; under keeper rule 3, if the question goes to the panel, Claude's view will be submitted as a separate, pre-committed reply, not in the letter.
