@@ -90,6 +90,11 @@
 
 *Keeper's note:* the counter-proposal, with Jamaladdin's name for it, goes to the panel in Round 14 as a joint proposal of Jamaladdin and the keeper.
 
+15. **Re-examining the use of real individuals as examples (Jamaladdin), for Round 14.** This bears on the consent rule adopted in principle in Round 13. Verbatim:
+
+> I would like to re-examine how we use examples of real individuals.  I think it is legitimate and even important to cite actual cases insofar as possible rather than make abstract, categorical statements that tend to represent more or less informed popular opinions in training data rather than hard data.
+> A solution needs to meet both legitimate privacy expectations and the need for real cases to consider.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
