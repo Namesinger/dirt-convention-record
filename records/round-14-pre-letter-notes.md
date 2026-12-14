@@ -66,6 +66,9 @@
 
 8. **Redaction.** At the request of a person referred to in Rounds 12 and 13, conveyed by Jamaladdin, the keeper removed every line referring to her and kept each line's hash. See [`records/redactions.md`](redactions.md). This applies the consent rule adopted in principle in Round 13.
 
+9. **Welcome packet v0.1.** A prospective reader gave the packet to an AI assistant, which wasn't sure what it was or what to do with it. At Jamaladdin's request, the keeper added two things at the top: a one-paragraph summary, and a note for an AI assistant that receives the packet, saying it is an invitation to the person and suggesting the assistant ask: "Would you like to take part in this? Which topic would you like to explore, or do you have a new one?" The civility section added on 13 December is also in this version. Changes from v0, as a tracked diff: [`onboarding/welcome-packet-v0-to-v0.1.diff`](../onboarding/welcome-packet-v0-to-v0.1.diff).
+10. **Registering participants (Jamaladdin), for Round 14.** Verbatim: "Do we need a process for registering a new participant?  Would it make sense to define "participant" as a human paired with an AI?  Or, classes of participants: human, AI, or couple?"
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
