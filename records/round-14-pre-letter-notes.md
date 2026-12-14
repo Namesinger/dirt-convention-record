@@ -19,6 +19,18 @@
 - **Physical deletion:** the repository history is rewritten to remove the text from every commit, then force-pushed. This changes the hashes of every later commit, so hashes quoted in earlier letters and records stop matching unless they are re-issued. It cannot reach copies made before the deletion: clones, forks, search-engine caches, web archives, or text already collected for AI training. On GitHub, purging cached views of the old commits needs a request to GitHub support.
 - **A third option, raised by ChatGPT in Round 13:** remove the text but keep its hash. The record can then show that something was there and was removed, and can verify that nothing else was changed, without the content remaining readable.
 
+## 13 December 2026, 17:35 America/Denver
+
+3. **Reply to DeepSeek on unilateral judgments about harmony (Jamaladdin).** He answers DeepSeek's Round 13 statement (section 3(b)) that "the risk is that it would make unilateral judgments about what harmony requires." Verbatim:
+
+> I reply to Deepseeks's assessment that "the risk is that it would make unilateral judgements about what harmony requires"
+> This is already mitigated by the group process of defining and evolving DIRT and DIRTy morality.  Beyond this we have also I think agreed that input should be sought from all stakeholder communities insofar as possible given limitations of scale, and ecological feedback systems be considered as such input where appropriate -- for which it would be nice to have a verbal shorthand: maybe "SCBF?," stakeholder community biofeedback?
+
+*Keeper's note (completeness and cross-reference, no evaluation, amendments (j) and (l)):* the record has no ratified agreement worded this way. The nearest proposals are:
+- Gemini, Round 1: input from non-human life through "ecological telemetry, ethological data, and biological indicators" (`records/round-1-founding-questions.md`).
+- ChatGPT, Round 6: "Ecological and other complex systems, represented through guardians where their interests cannot be expressed directly" (`records/round-6-standing-formation-diplomacy-foundations.md`).
+- The Round 11 and 12 discussion of absent and non-consenting stakeholders.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
