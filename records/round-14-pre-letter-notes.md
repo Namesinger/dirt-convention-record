@@ -171,6 +171,8 @@
 
 30. **Adding AI participants (Jamaladdin), for Round 15.** Verbatim: "Administrative due diligence: Are there other AI's that should and practically can be included, perhaps from other points of origin?  Are there any criteria other than accessibility that should excude any?" The keeper answered in the side conversation; its view goes in its separate reply.
 
+31. **Attempt to invite a Saudi-built model (for Round 15).** Jamaladdin proposed inviting a Saudi-built model before the next round, "unless you see good reasons not to." The keeper raised one process point: until the panel ratifies an onboarding process, a newcomer should join as a guest (welcome packet, then a reversed round), with membership and any seat for the panel to decide. The leading candidate, ALLaM through the HUMAIN Chat app, could not be reached: the app was launched in Saudi Arabia only, and on 14 December 2026 chat.humain.ai would not load for Jamaladdin directly or for the keeper through either browser. Jamaladdin, verbatim: "I can't load chat.humain.ai either.  I guess it is a server-side policy of rejecting connections based on origin, but no real evidence for this." No attempt was made to get around the restriction.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
