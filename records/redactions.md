@@ -48,3 +48,7 @@ A person referred to in Rounds 12 and 13 asked, through Jamaladdin, not to be me
 | `records/round-13-responses-goal-aix-cessation.md` | 1397 | `3a77def1caab6878fc93b2fa11f68c452238571e8143fead8d61c6281be72621` |
 
 The README's description of Round 12 was also edited to remove a reference.
+
+## 14 December 2026: a further reference
+
+`records/round-14-pre-letter-notes.md`, line 74 (item 12), quoted her initial and country in describing the pseudonym proposal. It was reworded in place; SHA-256 of the earlier wording: `dd3462472d4e5970464f2fdcd210c692807e639ed47486487185140016072b7e`.

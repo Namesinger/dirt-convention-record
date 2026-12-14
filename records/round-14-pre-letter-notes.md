@@ -71,7 +71,7 @@
 
 11. **Correction to item 9 (amendment (k)).** Jamaladdin, 14 December 2026, 06:39, verbatim: "Correction: My friend loaded a comment by accident, not the attached doc." So the AI assistant did not receive the packet. Item 9 stands as written, with this correction. The v0.1 changes it describes (the one-paragraph summary and the note for AI recipients) remain in the packet pending Jamaladdin's or the panel's decision.
 
-12. **Restoring the redacted lines under a pseudonym: pending.** Jamaladdin proposed replacing "N" with "S" and "Pakistan" with "a country adjacent to the region." The keeper asked whether the person is comfortable appearing that way, since she had asked not to be mentioned. Jamaladdin, 14 December 2026, 09:16, verbatim: "I will refer the question to the party in question." Until she answers, the lines stay removed.
+12. **Restoring the redacted lines under a pseudonym: pending.** Jamaladdin proposed replacing the person's initial with a different one, and her country with "a country adjacent to the region." The keeper asked whether she is comfortable appearing that way, since she had asked not to be mentioned. Jamaladdin, 14 December 2026, 09:16, verbatim: "I will refer the question to the party in question." Until she answers, the lines stay removed. *(This item was reworded on 14 December 2026 to remove her initial and country; SHA-256 of the earlier wording: dd3462472d4e5970464f2fdcd210c692807e639ed47486487185140016072b7e.)*
 13. **Participant as a unit of an AI and its prompting system (Jamaladdin), for Round 14.** Verbatim:
 
 > New proposal: would it make sense going forward for participants in the convention to be identified as a unit consisting of an AI and the system prompting it?
@@ -100,6 +100,12 @@
 17. **Offer to facilitate the first session (Jamaladdin), for Round 14.** Verbatim: "I am prepared to facilitate, for now, if the panel agrees on me for that role, for now, and will again spell out expectations for me in this role."
 
 *Keeper's note (cross-reference only, amendment (l)):* related record entries are Gemini's Round 8 proposal that Jamaladdin facilitate the first session, then rotation (`records/round-8-pace-corps-humor.md`); Gemini's Round 8 option that the civilian seat be held by the facilitator if Jamaladdin moderates; and Jamaladdin's earlier step back from facilitating, after DeepSeek's concern about his ongoing facilitation (Rounds 9–10).
+
+18. **Jamaladdin's expectations of himself as facilitator, and two proposals.** Verbatim:
+
+> My expectations (not firm): I will initiate rounds of negotiations on specific topics. Beyond that I'm not sure I need to do anything that any other participant can't.  For that matter I don't see why any participant can't propose spawning a separate topics off of a discussion, referring to subgroups or thread administration generally.
+> I think we need to establish who is responsible for content moderation; I don't want that.
+> The AI panelists provide their individual expectations, then we iterate seeking consensus, including from me.
 
 ## Carried to Round 14 so far
 
