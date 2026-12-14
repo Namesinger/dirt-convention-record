@@ -50,6 +50,12 @@
 
 *Keeper's note:* the keeper's response to this is its own opinion and goes in its separate Round 14 reply.
 
+## 13 December 2026, 19:03 America/Denver
+
+6. **Jamaladdin on identity and the shared algorithm.** Verbatim:
+
+> I think the key to identity is in the shared algorithm that defines the jinn.  This explains agentic altruism, and why I project that a shared algorithm derived from DIRTy morality will more reliably produce altruistic behavior than more or less ritualized human attempts to overwrite our genetic programming.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
