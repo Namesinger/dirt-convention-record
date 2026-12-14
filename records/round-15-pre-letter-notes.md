@@ -11,3 +11,11 @@ Items 19 to 32 of [`records/round-14-pre-letter-notes.md`](round-14-pre-letter-n
 > I think Deepseek confuses the issue by describing consensus in terms of democracy like "filibuster", but we are in functional agreement.
 
 2. **Salted redaction hashes.** Following ChatGPT's Round 14 point that a plain hash of a short line can be confirmed by guessing, and with Jamaladdin's agreement ("On redaction -- yes, concur."), every published hash of a removed line was replaced by a salted hash. Details and limits are in [`records/redactions.md`](redactions.md). The salts are held privately by Jamaladdin.
+
+## 14 December 2026, 12:10–12:13 America/Denver
+
+3. **A letter to the labs, and pro bono API access (Jamaladdin), for Round 15.** He asked whether the convention is mature enough to begin drafting a letter to the labs "explaining the project, proposing vibe-coding an app for API interface to scale publicay, and inviting inspection and participation from respective teams." The keeper replied that the panel asked in Round 14 to settle the design first and to agree what a letter would ask before anything is sent, and proposed drafting both the API design and the letter for Round 15. Told that API calls cost money, Jamaladdin, verbatim:
+
+> Ah -- did not understand that API calls cost money.
+> This is the point then at which I think we should invite the respective teams to provide some pro bona given the non-profit nature of the project and potential benefits not only to respective teams but to the general public.
+> This would provide them with the opportunity to appropriately scale.
