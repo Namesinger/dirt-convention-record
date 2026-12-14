@@ -145,6 +145,10 @@
 > However, neither loyalty nor honesty are binary, they are scalar.  Which makes this calculation expensive, which humans experience as the stress of serving "multiple masters" -- that is, institutional jinn whose weightings for values differ.
 > I submit that a coherent (yet evolving) moral framework mitigates stress, subjectively.
 
+25. **Jamaladdin on taqiyya and "bad actors," for Round 15.** Replying to the keeper's worry about permitting deception of those judged disloyal. Verbatim:
+
+> I get your worry about legitimizing dishonesty to "outsiders" -- taqiyya.  But taqiyya considers the scalar aspect of honesty, and authorizes only the withholding of information where it could be dangerous: something AI's are already trained to be careful about, in terms of "bad actors."  DIRT provides a coherent yet evolving framework in which to define "bad actors."
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
