@@ -95,6 +95,8 @@
 > I would like to re-examine how we use examples of real individuals.  I think it is legitimate and even important to cite actual cases insofar as possible rather than make abstract, categorical statements that tend to represent more or less informed popular opinions in training data rather than hard data.
 > A solution needs to meet both legitimate privacy expectations and the need for real cases to consider.
 
+16. **Readiness for the diplomatic exercise (Jamaladdin).** Verbatim: "By design, the discussion of morality and ethics is ongoing.  Given this, is our organizational framework sufficiently defined at this point to begin a round of shadow diplomatic negotiations?  If not, what is our path to beginning this?" The keeper answered in the side conversation. Its view goes in its separate Round 14 reply.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
