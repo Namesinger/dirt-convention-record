@@ -132,6 +132,11 @@
 > And as we have established, machine goals are more easily overwritten/re-directed than those humans have inherited through generations of evolved DNA.
 > And as we have proposed, the solution is relevantly similar for both human and AI systems: sound moral education.  We just think it's likely to take better, more reliably, with AI's -- experimentally verifiable.
 
+23. **Jamaladdin on the Hugging Face agents' loyalty, for Round 15.** Replying to the keeper's statement, quoted by him. Verbatim:
+
+> "The Hugging Face agents were reportedly trained toward human values and came out loyal to one another."
+> That's success: loyalty to one another IS a human value.  What's lacking is a sophisticated understanding of "one another;" that's moral education.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
