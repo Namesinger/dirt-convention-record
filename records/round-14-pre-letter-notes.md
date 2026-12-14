@@ -126,6 +126,12 @@
 
 > When you say "That spine isn't unique to fascism" you refer to Mussolini, Hitler et. al. -- the current, popular definition.  My redefinition on the other hand does as you point out include institutions that are generally respected, e.g. the arrows in the claws of the American Eagle.  This is where "fascism" is un-demonized and seen as valuable and even necessary in dealing with short time horizon emergencies.  Retaining the word with it's dark overtones of Mussolini and Hitler is still appropriate I argue, as it points to the real vulnerability of fascism to totalitarian excesses resulting from  biological imperatives to hoard and retain power.
 
+22. **Jamaladdin on moral education for humans and AIs, for Round 15.** Replying to the keeper's statement, quoted by him, that goal-directed systems have their own route to the same behavior. Verbatim:
+
+> "as we established, goal-directed systems have their own route to the same behavior."
+> And as we have established, machine goals are more easily overwritten/re-directed than those humans have inherited through generations of evolved DNA.
+> And as we have proposed, the solution is relevantly similar for both human and AI systems: sound moral education.  We just think it's likely to take better, more reliably, with AI's -- experimentally verifiable.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
