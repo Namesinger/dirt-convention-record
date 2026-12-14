@@ -169,6 +169,8 @@
 
 29. **Jamaladdin, linking the thread back to decision processes, for Round 15.** Verbatim: "Which brings us back to decision processes with short time horizons, e.g. when a sword is at our neck."
 
+30. **Adding AI participants (Jamaladdin), for Round 15.** Verbatim: "Administrative due diligence: Are there other AI's that should and practically can be included, perhaps from other points of origin?  Are there any criteria other than accessibility that should excude any?" The keeper answered in the side conversation; its view goes in its separate reply.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
