@@ -167,6 +167,8 @@
 > Necessarily however, all truth-telling is selective: new truths are created faster than they can be verbalized.
 > Is convincing someone who intends to kill us that we are not someone deserving of death, intention to deceive if it is in fact what we truly believe?
 
+29. **Jamaladdin, linking the thread back to decision processes, for Round 15.** Verbatim: "Which brings us back to decision processes with short time horizons, e.g. when a sword is at our neck."
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
