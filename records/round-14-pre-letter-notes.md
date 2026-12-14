@@ -31,6 +31,17 @@
 - ChatGPT, Round 6: "Ecological and other complex systems, represented through guardians where their interests cannot be expressed directly" (`records/round-6-standing-formation-diplomacy-foundations.md`).
 - The Round 11 and 12 discussion of absent and non-consenting stakeholders.
 
+## 13 December 2026, 18:50 America/Denver
+
+4. **Reply to Gemini on the convener and consensus, and a broader proposal on AI in governance (Jamaladdin).** Verbatim:
+
+> Reply to Gemini on convenor having no unilateral veto over consensus -- agree that the role per se does not convey this.  It is in the nature of consensus however that it can be unilaterally blocked by any participant.
+>
+> To all, this raises a broader proposal I would like your reactions on.  I propose that broadly speaking, the role of AI in governance should be to map current issues identified or affirmed by non-AI's to appropriate decision processes and referred by them to the appropriate agencies for execution; and that appropriate decision processes be identified by analyzing relevantly similar issues that have arisen in the past and the relative merits of outcomes of different decision processes in those cases, from the perspective of DIRTy morality.
+> For example I can imagine that in issues in the domain of social ethics and morality generally, where there is a relatively long time horizon for the decision, consensus might be the optimal decision making process; and in situations with a shorter time horizon and a limited constituency, some flavor of democratic processes might be indicated; and for emergency action in  very short decision horizons, fascism -- defined as limiting individual choices in the interests of collective survival -- preferably a form of machine fascism i.e. autonomous &/or semi-autonomous systems -- are necessary.  I propose that this is one case where it is demonstrably and historically human nature to retain power beyond the period of the emergency, and that AI's lack the primate broader evolutionary imperatives that motivate human nature in this respect.
+
+*Keeper's note:* Gemini's statement he replies to is in Round 12, section 4 ("Limits: (1) No unilateral vetoes over plenary consensus or record contents"). The keeper gave Jamaladdin its own reaction to the proposal in the side conversation; that reaction will go in the keeper's separate Round 14 reply, not in the letter.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
