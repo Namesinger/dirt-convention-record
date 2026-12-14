@@ -154,6 +154,13 @@
 > I am inclined to characterize as withholding the truth, but I recognize the tension.  I guess that resolving it would require his actual words -- do those survive, or only the characterization?
 > In terms of content, I think Shi'a generally believe(d) what Sunnis believe(d), and a bit more.  So affirming Sunni beliefs as such would not IMO qualify as lying.
 
+27. **Jamaladdin on selective truth-telling, for Round 15.** Replying to the keeper's statement that Ammar's reported words go beyond withholding. Verbatim:
+
+> "Even in Ammar's own summary, "spoke ill of you and praised their gods" goes beyond withholding."
+> Not necessarily.  Mohammed (pbuh) was, despite the cult of personality, human.  It was as possible for another human to sincerely find fault with him, as for me to recognize virtues in the characters of Krsna and Hanuman, and yet be currently panentheist.
+>
+> It could be selective truth-telling.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
