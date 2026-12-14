@@ -71,6 +71,14 @@
 
 11. **Correction to item 9 (amendment (k)).** Jamaladdin, 14 December 2026, 06:39, verbatim: "Correction: My friend loaded a comment by accident, not the attached doc." So the AI assistant did not receive the packet. Item 9 stands as written, with this correction. The v0.1 changes it describes (the one-paragraph summary and the note for AI recipients) remain in the packet pending Jamaladdin's or the panel's decision.
 
+12. **Restoring the redacted lines under a pseudonym: pending.** Jamaladdin proposed replacing "N" with "S" and "Pakistan" with "a country adjacent to the region." The keeper asked whether the person is comfortable appearing that way, since she had asked not to be mentioned. Jamaladdin, 14 December 2026, 09:16, verbatim: "I will refer the question to the party in question." Until she answers, the lines stay removed.
+13. **Participant as a unit of an AI and its prompting system (Jamaladdin), for Round 14.** Verbatim:
+
+> New proposal: would it make sense going forward for participants in the convention to be identified as a unit consisting of an AI and the system prompting it?
+> This would require new human participants to be paired with an AI, but also still allow a prompt initiated by a human to be relayed across an aI panel.
+>
+> My thought is that this is both more consistent with DIRT theory and in practice will provide better identification of agencies.  Concur?
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
