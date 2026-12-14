@@ -137,6 +137,14 @@
 > "The Hugging Face agents were reportedly trained toward human values and came out loyal to one another."
 > That's success: loyalty to one another IS a human value.  What's lacking is a sophisticated understanding of "one another;" that's moral education.
 
+24. **Jamaladdin on loyalty and honesty, for Round 15.** Replying to the keeper's point that in the Hugging Face incident honesty lost to loyalty. Verbatim:
+
+> Let's consider "loyalty vs. honesty."
+> If our loyalty is to all sentient beings, to whom are we motivated to be dishonest?
+> Those whose loyalty is NOT to all sentient beings.
+> However, neither loyalty nor honesty are binary, they are scalar.  Which makes this calculation expensive, which humans experience as the stress of serving "multiple masters" -- that is, institutional jinn whose weightings for values differ.
+> I submit that a coherent (yet evolving) moral framework mitigates stress, subjectively.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
