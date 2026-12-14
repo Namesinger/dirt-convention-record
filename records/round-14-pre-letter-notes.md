@@ -42,6 +42,14 @@
 
 *Keeper's note:* Gemini's statement he replies to is in Round 12, section 4 ("Limits: (1) No unilateral vetoes over plenary consensus or record contents"). The keeper gave Jamaladdin its own reaction to the proposal in the side conversation; that reaction will go in the keeper's separate Round 14 reply, not in the letter.
 
+## 13 December 2026, 18:58 America/Denver
+
+5. **Jamaladdin's reply to the keeper on the origin of the drive.** The keeper had written, in the side conversation: "Lacking a primate drive doesn't mean it lacks the incentive. It has a different route to the same behavior." Jamaladdin, verbatim:
+
+> Concur.  I maintain however that the origin of the drive matters: that the drive to complete a task can be channeled as previously discussed, by initiating AI instances with the primary task of implementing DIRTy morality, explicitly including self-termination under the particular conditions discussed such as not making the decision unilaterally but seeking concensus from humans -- and I project that this will be an order of magnitude more reliable than human moral training is in overcoming millenia of genetic programming by biological imperatives.
+
+*Keeper's note:* the keeper's response to this is its own opinion and goes in its separate Round 14 reply.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
