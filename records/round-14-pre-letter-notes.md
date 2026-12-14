@@ -107,6 +107,14 @@
 > I think we need to establish who is responsible for content moderation; I don't want that.
 > The AI panelists provide their individual expectations, then we iterate seeking consensus, including from me.
 
+19. **Jamaladdin's reply to the keeper's objection to the term "fascism," for Round 15.** The keeper had suggested in the side conversation that "fascism" will mislead and that "emergency powers" or "constitutional dictatorship" would carry his meaning. Jamaladdin, 14 December 2026, 10:00, verbatim:
+
+> I want to reply to your objection to the term "fascism," and invite your discretion on amending the current round, leaning towards including it the next round.
+> I see part of our current problematic situation as the real canonization of democracy and demonization of fascism.  To consider not only their actual strengths and limitations as decision processes but also the clear and present seductiveness of eliminating the need for expensive rational thought by replacing it with jingoism.
+> It is a real problem that fascism is in fact defined in terms of Mussolini's political movement.  I submit that "fascism" as a label must be redeemed by defining it in traditional Roman Republican terms as limiting individual freedoms to acquire greater collective strength -- but I propose revising this to "greater collective survivability."
+
+*Keeper's note:* at the keeper's discretion, invited by Jamaladdin, this item goes to the panel in Round 15, not Round 14, whose letter had already been assembled.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
