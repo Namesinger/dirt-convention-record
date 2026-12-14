@@ -187,8 +187,8 @@ Jamaladdin: "I have answered this form of question already in terms of the syste
 On where that earlier answer was given: "I'm not sure where that conversation occurred; possibly it may have come from oral discussion with human colleagues J & K.  I think this is likely, so yes should definitely be included in the record."
 (The earlier answer's own text is not in the record.)
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: cfd17965e44922f927f5d3211fbe01fe71b099c86735b52ed765af48506683ee]
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1e6cb0265259e8b1a9d1447de66fc5dd9732af2c690c568c8563a1aecf2241a0]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 9ef5d2efdaf73e518c60a68465edd500f45c15a975f6bde778c0345c12c7e730]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: e59a502804123b622dfb937accf199579c40d0e496be11d7711bab09df2e2cd8]
 
 ---
 

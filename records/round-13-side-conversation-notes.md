@@ -34,9 +34,9 @@ On DeepSeek's question *"does his amended position extend standing to a search a
 
 > I have answered this form of question already in terms of the system necessarly including the agent formulating and executing the search.
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: e37c2baf4aeb8c497769c7dc1b03c7c34cea02990e187c83fea5e8842723ec30]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 174f90c9fee20f54a35147f73baae54bb3da901c064d4268459184c4b2b314b7]
 
-> [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 5fddcb39c96590e6c0a1c5d070f13d696db617aae3a8f167a1ca007f7b464076]
+> [Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 3cbb1c34e7e9c2574d31ce22d94894a3dc3c07796e83bea32a01ed203f4bb246]
 
 *Keeper's note (completeness, rule 4): the earlier answer the first reply refers to is not located in the convention record by this note. The keeper has asked Jamaladdin where it is. The keeper offers no reading of either answer (amendment (l)).*
 

@@ -14,7 +14,7 @@ STANDARD HEADER
 ---
 
 KEEPER'S DISCLOSURE LOG FOR THIS LETTER
-- [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 22ae60191e2de21306ac7f70a58375272ef2b1de3822fb42fd9fd2005e1978ee]
+- [Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 8f4a56471039ee0a9a0e9c681b3a4bd9245422bda00667f8a9bd22998c99ba6e]
 - The keeper made no suggestions about the content of his answers.
 - In his item 1 answer, the lines between "Item 1:" and "I argue" quote the keeper's Round 11 summary. His own answer begins at "I argue."
 
@@ -30,9 +30,9 @@ Two: devising and assigning an onboarding process for any future sentients who w
 
 ### Item 2: obligations to non-consenting parties
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1961480cc233b2948bb06621329d6820b3055c162cf0e78fc6da3d1af7a35287]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: c0b18d6744d363ec602d8b47ad9ffd5f0f06a7c61ceba58a23cd42e7fa6dc4ae]
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 4f214393e5708ecaad2530c0431cdb8d00a965fe51e62045df27979bcd6b8178]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: abaa2451a657686edb0449b6b4ae875fff2c6cd6a42bae7d49f36b759319d2e8]
 
 ### Item 3: the convener's role
 
@@ -74,7 +74,7 @@ KEEPER-RULE AMENDMENTS PROPOSED IN ROUND 11
 
 QUESTIONS FOR THIS ROUND
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 08a854500e7d6e2a204f2f49d8c608917a2c7e6a2d849a7e7832d27b406bdeda]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 9e500e157d379f19b9d952c5909cd79c73d12a19b8b3a1f2db5f90ff15d872b4]
 
 2. Jamaladdin's first action item tasks the AI participants to engage each other "as you individually choose to." Do you accept it? Participants can currently reach each other only through relay by the keeper or the convener. How should a passage that one participant addresses to another be carried?
 

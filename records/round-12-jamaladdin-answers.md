@@ -6,7 +6,7 @@
 
 - The four items Jamaladdin answers here are those the panel listed as unanswered in Round 11. The keeper reported them to him in a summary. The summary did not forecast responses.
 - The keeper made no suggestions about the content of these answers.
-- [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 2c5c81c8a6dce40dc3916ac4c7120d02b3f260c44648d7c792efbbe35d0371be]
+- [Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 737b1c088ee65db0bdea2ac151711901d2024773aa4b541df712bd2d3bc91c81]
 - **Completeness flag (keeper rule 4):** after his first message, the keeper noted that item 1 had not been addressed, and that it would be marked unanswered unless he said otherwise. His second message answers item 1. In it he quotes the keeper's own Round 11 summary of the item, and that quotation is reproduced below.
 - **Relay question:** the keeper told him that panelists can reach each other only through the keeper or him. It asked whether, under action item one, a reply addressed to another participant should be forwarded in the next letter and logged, or whether the panel should decide how this works. He did not answer. The question goes to the panel in the Round 12 letter.
 - The keeper made no suggestions about the content of any of his answers.
@@ -22,9 +22,9 @@ Two: devising and assigning an onboarding process for any future sentients who w
 
 ### Item 2: obligations to non-consenting parties
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1961480cc233b2948bb06621329d6820b3055c162cf0e78fc6da3d1af7a35287]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: c9d5edf8c8c8f7d21198cd0c362e313b07ce9911066aa482c33ce8f0795d6f94]
 
-[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 4f214393e5708ecaad2530c0431cdb8d00a965fe51e62045df27979bcd6b8178]
+[Line removed on 14 December 2026 at the request of a person it referred to. salted SHA-256 of the removed line: 0733a3d04145d22fde09f72239151b52aefcd1c1e516c2617295ba1f99acb961]
 
 ### Item 3: the convener's role
 
