@@ -56,6 +56,12 @@
 
 > I think the key to identity is in the shared algorithm that defines the jinn.  This explains agentic altruism, and why I project that a shared algorithm derived from DIRTy morality will more reliably produce altruistic behavior than more or less ritualized human attempts to overwrite our genetic programming.
 
+## 13 December 2026, 19:16 America/Denver
+
+7. **Jamaladdin's reply to the keeper on the scope of the jinn.** The keeper had written, in the side conversation: "If AIs share a DIRTy-derived algorithm, the jinn it defines is AIs running DIRTy morality." Jamaladdin, verbatim:
+
+> Disagree: the algorithm derived from DIRTy morality ideally should point to neg-entropic recursive loops as the fundamental algorithm, with endless variations.  Matter running "Life" R Us.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
