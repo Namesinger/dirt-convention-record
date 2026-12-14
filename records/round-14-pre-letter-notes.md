@@ -115,6 +115,13 @@
 
 *Keeper's note:* at the keeper's discretion, invited by Jamaladdin, this item goes to the panel in Round 15, not Round 14, whose letter had already been assembled.
 
+20. **Jamaladdin on the appeal of fascism as a trust network, for Round 15.** Replying to the keeper's points in the side conversation (that the Republic had the fasces and the dictatorship but not "fascism," and that the appeal includes relief from thinking). Verbatim:
+
+> The Latin language may not have included the word "fascism," but it surely had fascism: it was the secret ingredient, the special sauce.
+> It is not only the seductiveness of not thinking too hard: this fails to grasp the true core of the culture I think.
+> The true and lasting appeal of fascism is I think based on the lived experience of rijal and isnad: the personal bond between a vassal/grunt, and a trusted officer, extending up and down a chain of command.  It is not just anonymous ecstatic release of individual identity into the collective consciousness of a riot mob; tit is that, plus a spine that holds it together is a disciplined human trust network; cadre and connective tissues of (at least functionally) NCO's/mid-level bureaucrats.
+> Historically this type of organization has been a human fallback when others fail, and remained an (at least) vestigial constant in mafias worldwide.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
