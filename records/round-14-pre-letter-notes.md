@@ -97,6 +97,10 @@
 
 16. **Readiness for the diplomatic exercise (Jamaladdin).** Verbatim: "By design, the discussion of morality and ethics is ongoing.  Given this, is our organizational framework sufficiently defined at this point to begin a round of shadow diplomatic negotiations?  If not, what is our path to beginning this?" The keeper answered in the side conversation. Its view goes in its separate Round 14 reply.
 
+17. **Offer to facilitate the first session (Jamaladdin), for Round 14.** Verbatim: "I am prepared to facilitate, for now, if the panel agrees on me for that role, for now, and will again spell out expectations for me in this role."
+
+*Keeper's note (cross-reference only, amendment (l)):* related record entries are Gemini's Round 8 proposal that Jamaladdin facilitate the first session, then rotation (`records/round-8-pace-corps-humor.md`); Gemini's Round 8 option that the civilian seat be held by the facilitator if Jamaladdin moderates; and Jamaladdin's earlier step back from facilitating, after DeepSeek's concern about his ongoing facilitation (Rounds 9–10).
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
