@@ -34,9 +34,9 @@ On DeepSeek's question *"does his amended position extend standing to a search a
 
 > I have answered this form of question already in terms of the system necessarly including the agent formulating and executing the search.
 
-On DeepSeek's question *"if N, or someone in her position, were to object to being discussed in this record, what would the convention do? Would the record be amended? Would the discussion be moved to a non-public channel? Would she have standing to ask?"*:
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: e37c2baf4aeb8c497769c7dc1b03c7c34cea02990e187c83fea5e8842723ec30]
 
-> I suggest if N or similar objects, the record be amended, if there is no objection.
+> [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 5fddcb39c96590e6c0a1c5d070f13d696db617aae3a8f167a1ca007f7b464076]
 
 *Keeper's note (completeness, rule 4): the earlier answer the first reply refers to is not located in the convention record by this note. The keeper has asked Jamaladdin where it is. The keeper offers no reading of either answer (amendment (l)).*
 

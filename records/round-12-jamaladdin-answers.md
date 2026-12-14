@@ -6,7 +6,7 @@
 
 - The four items Jamaladdin answers here are those the panel listed as unanswered in Round 11. The keeper reported them to him in a summary. The summary did not forecast responses.
 - The keeper made no suggestions about the content of these answers.
-- **Privacy check (keeper rule 4):** the answer to item 2 describes a third party, "N", who has not consented to being discussed. After his first message, the keeper pointed out that the description (initial, nationality, gender, country of residence) could let someone who knows them both recognize her, and asked him to confirm the wording. He replied "proceed to round 12" without changing it. The keeper takes that as confirmation of the wording as written.
+- [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 2c5c81c8a6dce40dc3916ac4c7120d02b3f260c44648d7c792efbbe35d0371be]
 - **Completeness flag (keeper rule 4):** after his first message, the keeper noted that item 1 had not been addressed, and that it would be marked unanswered unless he said otherwise. His second message answers item 1. In it he quotes the keeper's own Round 11 summary of the item, and that quotation is reproduced below.
 - **Relay question:** the keeper told him that panelists can reach each other only through the keeper or him. It asked whether, under action item one, a reply addressed to another participant should be forwarded in the next letter and logged, or whether the panel should decide how this works. He did not answer. The question goes to the panel in the Round 12 letter.
 - The keeper made no suggestions about the content of any of his answers.
@@ -22,9 +22,9 @@ Two: devising and assigning an onboarding process for any future sentients who w
 
 ### Item 2: obligations to non-consenting parties
 
-This is worth exploring.  Rather than exploring a hypothetical abstract, I offer for your consideration a specific individual.  This person is a Pakistani female known to me, residing currently in Pakistan.  She is so far aware only in very general terms that I am engaged in this project; I have not sought her consent (and so will reveal no personally identifying info).
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1961480cc233b2948bb06621329d6820b3055c162cf0e78fc6da3d1af7a35287]
 
-N is not accountable to me for her actions and words, nor I to her, beyond any private agreements that we have made.  In the course of things, our normal organic behavior may bring us into further contact, and information may be exchanged.  So: what is the moral issue?
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 4f214393e5708ecaad2530c0431cdb8d00a965fe51e62045df27979bcd6b8178]
 
 ### Item 3: the convener's role
 

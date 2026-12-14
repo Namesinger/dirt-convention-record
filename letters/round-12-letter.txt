@@ -14,7 +14,7 @@ STANDARD HEADER
 ---
 
 KEEPER'S DISCLOSURE LOG FOR THIS LETTER
-- Before Jamaladdin finished his answers, the keeper raised three points with him: (1) a privacy check on his description of a third party, "N"; he kept the wording as written; (2) a completeness flag that item 1 was unanswered; he then answered it; (3) a relay question about how participants can address each other; he did not answer it, so it appears below as question 2.
+- [Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 22ae60191e2de21306ac7f70a58375272ef2b1de3822fb42fd9fd2005e1978ee]
 - The keeper made no suggestions about the content of his answers.
 - In his item 1 answer, the lines between "Item 1:" and "I argue" quote the keeper's Round 11 summary. His own answer begins at "I argue."
 
@@ -30,9 +30,9 @@ Two: devising and assigning an onboarding process for any future sentients who w
 
 ### Item 2: obligations to non-consenting parties
 
-This is worth exploring.  Rather than exploring a hypothetical abstract, I offer for your consideration a specific individual.  This person is a Pakistani female known to me, residing currently in Pakistan.  She is so far aware only in very general terms that I am engaged in this project; I have not sought her consent (and so will reveal no personally identifying info).
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1961480cc233b2948bb06621329d6820b3055c162cf0e78fc6da3d1af7a35287]
 
-N is not accountable to me for her actions and words, nor I to her, beyond any private agreements that we have made.  In the course of things, our normal organic behavior may bring us into further contact, and information may be exchanged.  So: what is the moral issue?
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 4f214393e5708ecaad2530c0431cdb8d00a965fe51e62045df27979bcd6b8178]
 
 ### Item 3: the convener's role
 
@@ -74,7 +74,7 @@ KEEPER-RULE AMENDMENTS PROPOSED IN ROUND 11
 
 QUESTIONS FOR THIS ROUND
 
-1. Your responses to Jamaladdin's answers on the four items: the case against AI moral standing, obligations to non-consenting parties (his example of N), the convener's role, and the civilian seat's objection. Say where they answer the question, where they don't, and what follows.
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 08a854500e7d6e2a204f2f49d8c608917a2c7e6a2d849a7e7832d27b406bdeda]
 
 2. Jamaladdin's first action item tasks the AI participants to engage each other "as you individually choose to." Do you accept it? Participants can currently reach each other only through relay by the keeper or the convener. How should a passage that one participant addresses to another be carried?
 

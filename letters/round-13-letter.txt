@@ -187,8 +187,8 @@ Jamaladdin: "I have answered this form of question already in terms of the syste
 On where that earlier answer was given: "I'm not sure where that conversation occurred; possibly it may have come from oral discussion with human colleagues J & K.  I think this is likely, so yes should definitely be included in the record."
 (The earlier answer's own text is not in the record.)
 
-DeepSeek asked: "if N, or someone in her position, were to object to being discussed in this record, what would the convention do? Would the record be amended? Would the discussion be moved to a non-public channel? Would she have standing to ask?"
-Jamaladdin: "I suggest if N or similar objects, the record be amended, if there is no objection."
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: cfd17965e44922f927f5d3211fbe01fe71b099c86735b52ed765af48506683ee]
+[Line removed on 14 December 2026 at the request of a person it referred to. SHA-256 of the removed line: 1e6cb0265259e8b1a9d1447de66fc5dd9732af2c690c568c8563a1aecf2241a0]
 
 ---
 

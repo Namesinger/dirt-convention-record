@@ -62,6 +62,10 @@
 
 > Disagree: the algorithm derived from DIRTy morality ideally should point to neg-entropic recursive loops as the fundamental algorithm, with endless variations.  Matter running "Life" R Us.
 
+## 14 December 2026, 06:31 America/Denver
+
+8. **Redaction.** At the request of a person referred to in Rounds 12 and 13, conveyed by Jamaladdin, the keeper removed every line referring to her and kept each line's hash. See [`records/redactions.md`](redactions.md). This applies the consent rule adopted in principle in Round 13.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
