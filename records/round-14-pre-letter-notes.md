@@ -122,6 +122,10 @@
 > The true and lasting appeal of fascism is I think based on the lived experience of rijal and isnad: the personal bond between a vassal/grunt, and a trusted officer, extending up and down a chain of command.  It is not just anonymous ecstatic release of individual identity into the collective consciousness of a riot mob; tit is that, plus a spine that holds it together is a disciplined human trust network; cadre and connective tissues of (at least functionally) NCO's/mid-level bureaucrats.
 > Historically this type of organization has been a human fallback when others fail, and remained an (at least) vestigial constant in mafias worldwide.
 
+21. **Jamaladdin on keeping the word "fascism," for Round 15.** Replying to the keeper's point that the trust-network spine "isn't unique to fascism." Verbatim:
+
+> When you say "That spine isn't unique to fascism" you refer to Mussolini, Hitler et. al. -- the current, popular definition.  My redefinition on the other hand does as you point out include institutions that are generally respected, e.g. the arrows in the claws of the American Eagle.  This is where "fascism" is un-demonized and seen as valuable and even necessary in dealing with short time horizon emergencies.  Retaining the word with it's dark overtones of Mussolini and Hitler is still appropriate I argue, as it points to the real vulnerability of fascism to totalitarian excesses resulting from  biological imperatives to hoard and retain power.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
