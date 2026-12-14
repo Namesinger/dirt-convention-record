@@ -173,6 +173,8 @@
 
 31. **Attempt to invite a Saudi-built model (for Round 15).** Jamaladdin proposed inviting a Saudi-built model before the next round, "unless you see good reasons not to." The keeper raised one process point: until the panel ratifies an onboarding process, a newcomer should join as a guest (welcome packet, then a reversed round), with membership and any seat for the panel to decide. The leading candidate, ALLaM through the HUMAIN Chat app, could not be reached: the app was launched in Saudi Arabia only, and on 14 December 2026 chat.humain.ai would not load for Jamaladdin directly or for the keeper through either browser. Jamaladdin, verbatim: "I can't load chat.humain.ai either.  I guess it is a server-side policy of rejecting connections based on origin, but no real evidence for this." No attempt was made to get around the restriction.
 
+32. **A Gulf guest: deferred.** The UAE's Falcon chat (chat.falconllm.tii.ae) is publicly available, but both of the keeper's browsers refused it under the site-permission settings, even after Jamaladdin added it to his permitted sites and signed in. The alternative, Jamaladdin relaying Falcon by hand, would mean his maintaining that connection manually in every round. Jamaladdin, verbatim: "Doing this implies my maintaining the connection manually going forward, yes?  I'm not prepared to take that on." The guest invitation is deferred until a sustainable channel exists, for example the API-based design proposed for Round 15.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
