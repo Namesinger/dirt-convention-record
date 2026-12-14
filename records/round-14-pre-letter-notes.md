@@ -79,6 +79,17 @@
 >
 > My thought is that this is both more consistent with DIRT theory and in practice will provide better identification of agencies.  Concur?
 
+14. **Jamaladdin's reply to the keeper's four reservations about item 13, and a joint proposal.** The keeper had raised: (1) where the prompting system stops; (2) that requiring pairing would shut out humans who cannot or will not use AI; (3) that pairing hides who said what; (4) that one human relaying across the panel complicates counting. It counter-proposed that "an AI plus its prompting chain" be the standard label and disclosure for every AI contribution, with membership open to humans, AIs and pairs, one voice each. Jamaladdin, 14 December 2026, 09:26, verbatim except for the bracketed substitution (his friends appear in the record only by initials, at his request):
+
+> 1. True, and concur with your fix: normalization in something like Fourier analysis.
+> 2. Disagree.  Humans are already a networked system; witness the contributions of [J and K] already indirectly through me.  If a human voluntarily chooses a more indirect mode of participation, that corresponds to a degree of opt-in, not to being shut out.
+> 3. Fair criticism.
+> 4. Fair criticism.
+>
+> I concur with your counter-proposal, and suggest that for purposes of cultural inclusion we label this procedure "documenting isnad and rijal, i.e. chain of transmission."
+
+*Keeper's note:* the counter-proposal, with Jamaladdin's name for it, goes to the panel in Round 14 as a joint proposal of Jamaladdin and the keeper.
+
 ## Carried to Round 14 so far
 
 - The civility section and the question of administering the group with minimal convener input (`records/round-13-side-conversation-notes.md`, item 14).
