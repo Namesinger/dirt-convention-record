@@ -50,3 +50,11 @@ Items 19 to 32 of [`records/round-14-pre-letter-notes.md`](round-14-pre-letter-n
 > Beyond this I note that there is no mention
 
 *Keeper's note:* the keeper revised `drafts/letter-to-labs-v0.md` to v0.1 and added a tentative beta-test step to `drafts/api-design-v0.md`. The cessation passage now follows the Round 13 record (`records/round-13-responses-goal-aix-cessation.md`, summary item 5): all five said they would choose cessation if it benefited humanity, but only with or by the humans affected; several warned against an AI's own decision to sacrifice itself. "Sacrifice" is attributed to the convener, because several panelists distinguished accepting a legitimate decision to stop them from self-sacrifice.
+
+## 15 December 2026, 06:26 America/Denver
+
+8. **Jamaladdin completes item 7.** Verbatim:
+
+> ... no mention of the shadow diplomacy project as a test case, which I would think would be of particular interest to them as it relates to current events as well as in general.
+
+*Keeper's note:* the Shadow Diplomatic Corps paragraph added to v0.1 after item 7 now also states its general interest as a test, beyond the current crisis.
