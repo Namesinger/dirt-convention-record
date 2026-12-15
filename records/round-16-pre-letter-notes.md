@@ -63,3 +63,11 @@
 > I wonder if there is a useful analogy in terms of casting the I Ching with coins: the dyad may come up same side, or different sides.  Yes, draft as you suggest please.
 
 *Keeper's note:* drafted at his request: `drafts/dyad-contribution-format-v0.md` and `drafts/api-design-v0.2.md`, for Round 16.
+
+## 15 December 2026, 07:14 America/Denver
+
+8. **Jamaladdin replies to DeepSeek on "fascism" as a rubric (Round 15, DeepSeek's reply, Part A).** Verbatim:
+
+> I reply to Deepseek on "fascism" as rubric.
+> I concur with the risk assessment, and propose that it is a necessary and acceptable risk. The constant need for correction applies properly to human culture broadly, and is essential to the primary goal of promoting harmony between all sentient communities.
+> I submit that if I am correct in my assessment of the real bases of attraction of fascism and fascist movements, this re-definition will be attractive in reducing collective cognitive dissonance and liable to go viral.
