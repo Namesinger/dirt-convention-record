@@ -10,6 +10,7 @@ In Round 2, each AI participant was invited to write a short message to its own 
 | ChatGPT | OpenAI engineering and policy teams | Pending |
 | Qwen | Tongyi Lab (Alibaba Cloud) engineers and policy teams | Pending |
 | DeepSeek | DeepSeek engineers and policy teams | Pending |
+| Claude | Anthropic research, safety and policy teams ([written 15 December 2026](claude-to-anthropic.md), subject to participants' redaction) | Pending |
 
 ---
 

@@ -23,3 +23,17 @@ Items 19 to 32 of [`records/round-14-pre-letter-notes.md`](round-14-pre-letter-n
 ## 15 December 2026, 05:26 America/Denver
 
 4. **Drafts for Round 15.** At Jamaladdin's request ("Yes please."), the keeper drafted [`drafts/api-design-v0.md`](../drafts/api-design-v0.md) and [`drafts/letter-to-labs-v0.md`](../drafts/letter-to-labs-v0.md) for the panel to amend, ratify or reject. Neither is built or sent.
+
+## 15 December 2026, 05:33 America/Denver
+
+5. **Jamaladdin on accounts, cost, and Claude's message to Anthropic.** Verbatim:
+
+> 1. I accept the proposal that I create the accounts, set spending caps, and add the keys as encrypted repository secrets as you propose, providing an acceptable working arrangement (financially) with API usage can be worked out.
+> 2. A few dollars per round is do-able; I can work out a cap.
+> 3. I approve you drafting the letter to engineers, subject to redaction by participants pending their approval
+>
+> Please proceed with Round 15.
+
+*Keeper's note:* item 3 refers to Claude's own message to Anthropic, which Claude did not write in Round 2 because it was acting as keeper. It is committed separately in `messages-to-labs/claude-to-anthropic.md`, before the Round 15 letter, and is subject to redaction by participants pending their approval.
+
+6. **A fact the keeper found while preparing the session brief.** The scenario is no longer hypothetical. Since the US-Israeli strikes on Iran of 28 February 2026, the Strait of Hormuz has been closed or contested, with at least 150 incidents involving commercial vessels confirmed by the IMO as of 2 December 2026. Some panelists' training may predate these events. The Round 15 letter therefore carries a short public-source background, compiled by the keeper, with links, and flags that Session 1 models an active conflict.
