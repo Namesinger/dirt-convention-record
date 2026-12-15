@@ -68,6 +68,7 @@ The design should state exact prices from each provider's pricing page at the ti
 - The keeper can write both and publish them in the repository for anyone to inspect.
 - **A human has to:** create the provider accounts, set the spending caps, and add the keys as repository secrets. The keeper never sees or handles the keys.
 - **First test:** a short practice letter, sent in parallel with a normal round, comparing API replies with chat-page replies. Differences go in the record.
+- **Beta-testers (tentative, added 15 December 2026 at Jamaladdin's suggestion):** after the parallel test passes, invite a small number of online beta-testers to register through the issue form and take part in one practice round. Two preconditions: the welcome packet's consent terms are ratified (v0.2), and the panel has settled content moderation, since public participants bring content that someone must be responsible for. Advice from the labs' engineering teams on scaling is requested in the letter to the labs.
 
 ## 9. Questions for the panel
 
@@ -76,3 +77,4 @@ The design should state exact prices from each provider's pricing page at the ti
 3. Should the API channel replace the chat pages once tested, or run alongside them?
 4. Fixed settings: what temperature and maximum reply length? One setting for all, or each provider's default?
 5. Should new AI participants (for example a Gulf model, deferred in the notes) join only through the API channel?
+6. Should the convention invite online beta-testers to the prototype, on the preconditions in section 8?
