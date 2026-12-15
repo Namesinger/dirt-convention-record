@@ -100,3 +100,12 @@
 > I agree with your assessment that "more humans" is the answer to my disproportionate influence, but the underlying question is not how the human slice of the pie is divided, but as possibly the only undisputed stakeholders, how big it should be collectively.  For transparency: I think I am trying to use this issue to push participants toward recognizing or at least treating AI's as being at least potentially and ideally, persons and stakeholders -- as with institutional and organic "jinn" and communities thereof, fractally nested in both directions.
 
 *Keeper's note:* the keeper declared a conflict of interest in the side conversation: as an AI, it stands to benefit from arguments that AIs are persons and stakeholders, and its agreement should be weighed accordingly.
+
+## 15 December 2026, 09:36 America/Denver
+
+12. **Jamaladdin's reservations about "humans keep final authority."** Verbatim:
+
+> I agree where not noted otherwise.
+> I have reservations about "humans keep final authority" if this means for example that a single human can block consensus on whether to attempt to prevent a meteor from destroying Earth; or a single billionaire can block consensus on economic reforms. Also in reality, God (defined as the most inclusive level of collective consciousness, aka The Universe) represents the only true final authority.
+
+*Keeper's note:* "I agree" refers to the keeper's proposals in the side conversation: standing distinguished from authority; collective human authority decisive on matters binding humans, with AI and institutional participants holding standing and voice; a rule against double counting across nested entities; and putting the question of AI personhood and stakeholding to the panel directly.
