@@ -26,3 +26,9 @@
 > We don't have to agree on violations by whom, when and where -- only that violations have occurred; and maybe to committing funds to mitigate that harm as a good-faith ante-up, on a basis to be determined by signatories to an eventual agreement, or forfeited to the World Bank in the absence or such within a some defined period; with future violations as determined by the WCJ penalized by further mandated contributions proportionate to damages incurred.
 
 *Keeper's note:* "WCJ" is read by the keeper as the International Court of Justice (the "World Court"); to be confirmed with Jamaladdin.
+
+## 15 December 2026, 10:27 America/Denver
+
+4. **Jamaladdin.** Verbatim:
+
+> We humans are highly skeptical of the good faith of our institutions.
