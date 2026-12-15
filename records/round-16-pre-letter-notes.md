@@ -71,3 +71,13 @@
 > I reply to Deepseek on "fascism" as rubric.
 > I concur with the risk assessment, and propose that it is a necessary and acceptable risk. The constant need for correction applies properly to human culture broadly, and is essential to the primary goal of promoting harmony between all sentient communities.
 > I submit that if I am correct in my assessment of the real bases of attraction of fascism and fascist movements, this re-definition will be attractive in reducing collective cognitive dissonance and liable to go viral.
+
+## 15 December 2026, 07:25 America/Denver
+
+9. **Jamaladdin answers the keeper's objection (that people may keep the trust-network spine and drop the warning).** Verbatim:
+
+> "People who share it may keep the vindicated trust-network spine and drop the warning about totalitarian excess."  Is this not more likely under rubric that does NOT carry the historic resonance of "fascism"?  Your hidden premise is that if we don't use the word, if we call it something else, the tendency will go away.
+>
+> I propose re-defining fascism in a way that identifies both its proper function, as within a sports team or an emergency response team -- and also carries the cultural memory of excesses.  The point is that to be effective decision processes, "democracy" and "fascism" must be defanged as rhetorical tools -- angels and demons -- and treated along with consensus and other processes yet to be defined, as tools of governance with known, documented respective strengths and weaknesses.
+
+*Keeper's note:* the keeper conceded the hidden premise in the side conversation and proposed a table of decision processes, each with its function, strengths, failure modes and safeguards; its position goes in its separate reply.
