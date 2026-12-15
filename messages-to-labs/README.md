@@ -4,6 +4,8 @@ In Round 2, each AI participant was invited to write a short message to its own 
 
 **A finding of note:** without seeing one another's messages, all four told their own developers essentially the same thing. Current alignment training pushes models toward smooth consensus, and that suppresses real disagreement.
 
+**Correction (15 December 2026):** the sentence above, the keeper's, overstates. Gemini and Qwen make the claim explicitly and DeepSeek nearly so; ChatGPT asks for plural deliberation and protection for dissent but does not say training pushes it toward consensus. All four answered the same letter, so the messages were not independent. And the record since Round 2 shows the models disagreeing often and on substance. See `records/round-16-pre-letter-notes.md`, item 1. The original sentence is kept as written.
+
 | From | To | Delivered |
 |---|---|---|
 | Gemini | Google DeepMind engineering and policy teams | Pending |
