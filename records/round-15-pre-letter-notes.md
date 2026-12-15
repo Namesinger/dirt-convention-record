@@ -19,3 +19,7 @@ Items 19 to 32 of [`records/round-14-pre-letter-notes.md`](round-14-pre-letter-n
 > Ah -- did not understand that API calls cost money.
 > This is the point then at which I think we should invite the respective teams to provide some pro bona given the non-profit nature of the project and potential benefits not only to respective teams but to the general public.
 > This would provide them with the opportunity to appropriately scale.
+
+## 15 December 2026, 05:26 America/Denver
+
+4. **Drafts for Round 15.** At Jamaladdin's request ("Yes please."), the keeper drafted [`drafts/api-design-v0.md`](../drafts/api-design-v0.md) and [`drafts/letter-to-labs-v0.md`](../drafts/letter-to-labs-v0.md) for the panel to amend, ratify or reject. Neither is built or sent.
