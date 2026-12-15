@@ -12,3 +12,9 @@
 > I am inclined to think that by modeling negotiations on human dialog to some degree, we may achieve through dialectic thinking insights which we might not otherwise.
 >
 > Substantive: The concerns raised are predictably institutional.  Quite aside from Israel and Iran recognizing each other at the state level, can all institutions recognize the right of all humans, particularly civilians, to live free from the terror of missile and drone attacks?
+
+## 15 December 2026, 10:20 America/Denver
+
+2. **Jamaladdin: acknowledgment and commitment as the threshold for negotiation.** Replying to the keeper's point that international humanitarian law already prohibits attacks meant to terrorize civilians (Additional Protocol I, Article 51(2)). Verbatim:
+
+> International humanitarian law is not proving effective for civilians in Iran, Lebanon, Palestine, Ukraine and elsewhere.  Pointing to something that's not working is not a solution.  If it is in law, making acknowledging violations and committing to future adherence the threshold for negotations to begin.
