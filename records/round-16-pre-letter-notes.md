@@ -109,3 +109,9 @@
 > I have reservations about "humans keep final authority" if this means for example that a single human can block consensus on whether to attempt to prevent a meteor from destroying Earth; or a single billionaire can block consensus on economic reforms. Also in reality, God (defined as the most inclusive level of collective consciousness, aka The Universe) represents the only true final authority.
 
 *Keeper's note:* "I agree" refers to the keeper's proposals in the side conversation: standing distinguished from authority; collective human authority decisive on matters binding humans, with AI and institutional participants holding standing and voice; a rule against double counting across nested entities; and putting the question of AI personhood and stakeholding to the panel directly.
+
+## 15 December 2026, 09:38 America/Denver
+
+13. **Jamaladdin on recursion in "legitimate processes."** Verbatim:
+
+> Note that "humans collectively, through legitimate processes" is fairly tightly recursive as the subject under discussion is the nature of legitimate decision processes for humans in collaboration with AI.
