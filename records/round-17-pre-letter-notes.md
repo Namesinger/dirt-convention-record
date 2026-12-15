@@ -32,3 +32,14 @@
 4. **Jamaladdin.** Verbatim:
 
 > We humans are highly skeptical of the good faith of our institutions.
+
+## 15 December 2026, 10:32 America/Denver
+
+5. **Jamaladdin on the keeper's five points about the good-faith fund.** Verbatim, design points only:
+
+> Yes ICJ  meant -- open to better suggestions.
+> 3. - point taken, yes
+> 4. likewise
+> 5. Yes, I like it.  Still requires some institution to determine who is an affected civilian though.  NGO administrated?  Panel of NGO's?
+
+*Keeper's notes:* "3", "4" and "5" refer to the keeper's points on non-state forces, buying impunity, and a trust fund paying affected civilians directly. The rest of this message concerned a private matter about a possible outside contributor; it is not recorded, under the rule on real individuals (E2).
