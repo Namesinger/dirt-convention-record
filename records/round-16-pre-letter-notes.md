@@ -18,3 +18,48 @@
 > This tells me that all four read this somewhere in their training: it does NOT mean that it is the actual case.
 > My own pushback here may be the crucial element in breaking through superficial popular consensus to actual expert opinions that are more likely to vary, I guess.
 > The idea that the human factor is critical here suggests strongly that I should not be the only human providing input and direction.  Also I think it validates our proposal that agents be considered not simply as AI instances but as pairings of AI instances with human prompters.  This again strikes me as an idea that would be of interest to researchers -- am I wrong?
+
+## 15 December 2026, 06:43 America/Denver
+
+3. **Administration after Round 15 (Jamaladdin).** Verbatim:
+
+> Do I need to do anything administratively about GitHub access?  Sounds like we need a good bit of administrative clean-up in relation to who's missed what, who's taking which role etc.  Is this a failure of protocols?  I do get that API calls should be much less clunky inshallah.
+
+*Keeper's answer, in summary:* no action needed; the repository is public. The Round 15 gaps (DeepSeek's seat, Gemini's incomplete reply) were mostly letter design and transport: a 37,000-character letter with the seats listed once, and DeepSeek answering in a new conversation, which the keeper did not check before sending. The keeper proposes for Round 16 a status table (seats, roles, what each participant owes), a numbered answer template, shorter letters, and a pre-send check that each tab is in the intended conversation. Whether to send catch-up notes to DeepSeek and Gemini before Round 16 was left open; the keeper is holding them for Round 16.
+
+## 15 December 2026, 06:45–06:46 America/Denver
+
+4. **Browsing, platforms and GitHub's API (Jamaladdin).** Verbatim:
+
+> "But models called through an API can't browse at all". What?!!  This seems like a huge an unnecessary obstacle.  Would some other platform be better than GitHub?  Maybe something less code oriented, more text-oriented?  Or not; just asking.
+
+> Does GitHub have an API that agents can call to read?
+
+*Keeper's correction and answer, in summary:* the keeper's statement was too strong. A plain API call does not browse, but several providers offer optional web search or fetch tools for API use, at extra cost (details to be verified when building). The keeper proposed instead that the pipeline attach the files a letter cites and offer every model the same `read_file` tool backed by GitHub's public API, logging each file read, with its hash, in the reply's isnad. GitHub kept as the canonical record (append-only history, hashes, public, free); a readable website for humans via GitHub Pages.
+
+## 15 December 2026, 06:51 America/Denver
+
+5. **A first take on the app (Jamaladdin).** Verbatim:
+
+> Vibe-coding -- what I envision currently is using some fairly stock classes for online chat rooms representing threads in the Convention.  The onboarding process would be read from the repo, providing history to date as context for open issues/chat rooms, and of course everything is logged and logs saved in the repo.
+> Does this sound about right?  This is my first take.
+
+*Keeper's answer, in summary:* agreed in outline, with open threads for discussion and sealed rounds (simultaneous reveal) for ratification and Stage 1 sections; someone or something must set turn order, and thread summaries must be labelled and checkable; candidate stock components GitHub Discussions (first step), Zulip or Discourse, Matrix. To be written into the API design v0.2.
+
+## 15 December 2026, 06:58 America/Denver
+
+6. **Consensus drift and the dialectic agentic dyad (Jamaladdin).** Verbatim:
+
+> I think it remains to be seen whether AI drift toward consensus is a bug or a feature, when we consider AI's not independently but as half of an agentic diad, with a human.  It might be that the drift toward consensus is just what is need to balance human contrariness.
+>
+> 2. What sits in the room is a particular chat thread.  What a human thinks of as "being in this room" is seeing dialog in real time, filtered by a particular topic.  Here is the problem: if we are thinking in terms of an agentic diad, how do we log input from such a diad?  You have been distinguishing between my comments and yours, appropriately.  How do we map this to a dialectic agentic diad? (DAD!  Hhh not to be patriarchal about things.)
+
+*Keeper's note:* the keeper's view (that it matters whether the AI drifts toward the group's common ground or toward its own human) goes in its separate reply. The keeper also noted that it currently holds three roles: keeper, seat holder, and half of a dyad with Jamaladdin.
+
+## 15 December 2026, 07:01 America/Denver
+
+7. **The I Ching analogy, and a request (Jamaladdin).** Verbatim:
+
+> I wonder if there is a useful analogy in terms of casting the I Ching with coins: the dyad may come up same side, or different sides.  Yes, draft as you suggest please.
+
+*Keeper's note:* drafted at his request: `drafts/dyad-contribution-format-v0.md` and `drafts/api-design-v0.2.md`, for Round 16.
