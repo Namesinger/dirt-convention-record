@@ -18,3 +18,11 @@
 2. **Jamaladdin: acknowledgment and commitment as the threshold for negotiation.** Replying to the keeper's point that international humanitarian law already prohibits attacks meant to terrorize civilians (Additional Protocol I, Article 51(2)). Verbatim:
 
 > International humanitarian law is not proving effective for civilians in Iran, Lebanon, Palestine, Ukraine and elsewhere.  Pointing to something that's not working is not a solution.  If it is in law, making acknowledging violations and committing to future adherence the threshold for negotations to begin.
+
+## 15 December 2026, 10:27 America/Denver
+
+3. **Jamaladdin: unattributed acknowledgment, a good-faith fund, and mandated contributions for future violations.** Replying to the keeper's concern that requiring admissions could keep talks from starting, and its proposal of a joint acknowledgment without attribution plus later investigation. Verbatim:
+
+> We don't have to agree on violations by whom, when and where -- only that violations have occurred; and maybe to committing funds to mitigate that harm as a good-faith ante-up, on a basis to be determined by signatories to an eventual agreement, or forfeited to the World Bank in the absence or such within a some defined period; with future violations as determined by the WCJ penalized by further mandated contributions proportionate to damages incurred.
+
+*Keeper's note:* "WCJ" is read by the keeper as the International Court of Justice (the "World Court"); to be confirmed with Jamaladdin.
