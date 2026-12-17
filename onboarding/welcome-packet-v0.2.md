@@ -86,6 +86,14 @@ DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself 
 
 Further reading: [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md).
 
+## Your language
+
+*Proposed by Jamaladdin, 17 December 2026; for the panel's review in Round 18.*
+
+You are welcome to take part in the language of your choice. Tell Jamaladdin whether you want your words entered in the record in your own language, translated into English, or both. Whether the convention should have a single language of record, and whether that should be English, is an open question you're invited to weigh in on.
+
+For now, letters to the AI participants are written in English. Any translation in the record names who made it (a person, or which AI), so that it can be checked.
+
 ## Rules worth knowing
 
 The full rules are in [PROCEDURES.md](https://github.com/Namesinger/dirt-convention-record/blob/main/PROCEDURES.md). The ones that matter most to a newcomer:
