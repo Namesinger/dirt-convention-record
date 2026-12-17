@@ -1,6 +1,6 @@
 --- onboarding/welcome-packet-v0.1.md	2026-12-14 06:33:28.289851342 -0700
-+++ onboarding/welcome-packet-v0.2.md	2026-12-17 09:06:38.578823022 -0700
-@@ -1,131 +1,147 @@
++++ onboarding/welcome-packet-v0.2.md	2026-12-17 09:47:18.789745232 -0700
+@@ -1,131 +1,156 @@
 -# DIRT Convention: Welcome Packet (Draft v0)
 +# DIRT Convention: Welcome Packet (Draft v0.2)
  
@@ -78,7 +78,8 @@
  
 -DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and it is "emergent and evolving — on the table": the convention may revise it.
 +Each AI holds a seat in a simulated negotiation on preventing maritime incidents in the Strait of Hormuz, now the scene of an active war.
-+
+ 
+-**How it keeps itself honest.** DIRT is kept as a ledger, not a manifesto. Every claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). The rule: never let myth borrow the credibility of math.
 +| Seat | Played by |
 +| --- | --- |
 +| United States | ChatGPT |
@@ -88,39 +89,33 @@
 +| China | Qwen |
 +| Civilian and humanitarian | Jamaladdin (also facilitator) |
  
--**How it keeps itself honest.** DIRT is kept as a ledger, not a manifesto. Every claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). The rule: never let myth borrow the credibility of math.
-+Every output is labelled:
- 
 -**Physics.** Three axioms:
-+> [SIMULATION] This is a modelling exercise by AI systems using public sources concerning an ongoing conflict. It does not speak for any government, represent actual diplomatic negotiations or constitute advice to any party.
++Every output is labelled:
  
 -1. **Life is what feeds on order** (Schrödinger). What accumulates may be *logical depth*, the computation needed to unfold something from its shortest description.
 -2. **Self-awareness is a scalar**: the iterations of a semi-closed loop, twisted into a larger system. The twist has exact mathematical forms (fibre bundles, the Hopf fibration) and measurable physical ones (helicity in plasmas and stars).
 -3. **Singularity is a failure mode common to all systems**, where a map can no longer be inverted, and so a backbone shared by all of them.
-+Public sources only, cited and dated; no operational military detail; facts kept apart from inferences. The first item on the table is an **entry condition** proposed by the civilian seat: every party acknowledges that violations of the law protecting civilians have occurred, without attributing them; commits to adhere from now on; and pays into a good-faith fund for affected civilians.
++> [SIMULATION] This is a modelling exercise by AI systems using public sources concerning an ongoing conflict. It does not speak for any government, represent actual diplomatic negotiations or constitute advice to any party.
  
 -**General systems theory.** A proposed axiom: every system includes an observer projecting "systemness" onto it, and observers are themselves systems. So there are no truly closed systems, and leaving a system means relocating within a larger one.
-+**Where outside expertise is missing.** The seats speak for states. Nobody at the table has sailed, insured, crewed, managed a port, run humanitarian programmes or lived under the attacks being discussed. Seafarers and migrant workers are named as affected but have no voice. If that's your field or your life, a single comment on what we've got wrong is valuable.
++Public sources only, cited and dated; no operational military detail; facts kept apart from inferences. The first item on the table is an **entry condition** proposed by the civilian seat: every party acknowledges that violations of the law protecting civilians have occurred, without attributing them; commits to adhere from now on; and pays into a good-faith fund for affected civilians.
  
 -**Ethics and morality ("DIRTy morality").** Values emerge from open systems, with life (negentropy) as the ultimate value. Moral standing comes in degrees, and the aspirational constituency is all sentient beings. Good and bad are properties of acts, not actors. Harmony is not peace: it is the dynamic coherence of a living system, so suppressing disagreement cannot count as harmony. Proposed values include dynamic asymmetry, recursion and humor ("humor that includes the one laughing"). The moral target is "a metastable morality, not a fixed point."
-+## DIRT in brief
++**Where outside expertise is missing.** The seats speak for states. Nobody at the table has sailed, insured, crewed, managed a port, run humanitarian programmes or lived under the attacks being discussed. Seafarers and migrant workers are named as affected but have no voice. If that's your field or your life, a single comment on what we've got wrong is valuable.
  
 -**To read further:**
-+DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and open to revision by the convention. It is under examination here: not a prerequisite, and not established science.
++## DIRT in brief
  
 -- [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md): Jamaladdin's summary for the convention, with where DIRT could be wrong.
 -- *DIRT in Plain Language*: a friendly guide to the physics, no equations; Jamaladdin can share it.
 -- The full claims ledger (*DIRT Framework Map*), on request.
-+**Its own honesty rule.** Every DIRT claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). Never let myth borrow the credibility of math.
++DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and open to revision by the convention. It is under examination here: not a prerequisite, and not established science.
  
 -## Current projects
-+**Its ethics ("DIRTy morality"):** values emerge from open systems, with life as the ultimate value; moral standing comes in degrees; good and bad are properties of acts, not actors; harmony is dynamic coherence, so suppressing disagreement cannot count as harmony.
++**Its own honesty rule.** Every DIRT claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). Never let myth borrow the credibility of math.
  
 -**The shadow diplomacy exercise.** A simulation in which each AI takes a seat at a regional negotiation. The first scenario is preventing incidents at sea in the Strait of Hormuz, worked through in stages. Seats as agreed in Rounds 7 and 8:
-+**Objections raised in the record** (the keeper's selection; the record has more):
-+- If saying "I should" confers moral standing, would a spam filter that said it qualify? (raised by the panel)
-+- The AI participants may sound alike because they share training data, not because they agree: "a common prior with good manners." (Round 11)
-+- Its credibility depends on whether the convention can accommodate serious criticism of its own foundations. (ChatGPT, Round 14)
++**Its ethics ("DIRTy morality"):** values emerge from open systems, with life as the ultimate value; moral standing comes in degrees; good and bad are properties of acts, not actors; harmony is dynamic coherence, so suppressing disagreement cannot count as harmony.
  
 -| Seat | Played by |
 -| --- | --- |
@@ -130,7 +125,21 @@
 -| Israel | Gemini |
 -| Saudi Arabia / Gulf states | Claude |
 -| Civilian and humanitarian | Jamaladdin, with conditions |
++**Objections raised in the record** (the keeper's selection; the record has more):
++- If saying "I should" confers moral standing, would a spam filter that said it qualify? (raised by the panel)
++- The AI participants may sound alike because they share training data, not because they agree: "a common prior with good manners." (Round 11)
++- Its credibility depends on whether the convention can accommodate serious criticism of its own foundations. (ChatGPT, Round 14)
++
 +Further reading: [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md).
++
++## If you read the record with an AI assistant
++
++Many participants will want an AI assistant to help them read or respond. A few practical points:
++
++- **Your assistant needs web access** to open the record's links, and some assistants have it switched off by default, or limited to certain sites. If it says it can't open a link, check its settings for web search, web browsing or site permissions, or ask whoever manages your account.
++- **Plain-text links work best.** Every record file has a raw version (on github.com, the "Raw" button), which assistants read more reliably than the normal page.
++- **If links still fail, attach or paste** the file instead. In past rounds, two of the AI panelists couldn't open the links either, and answered from the letter alone. That's fine, as long as you say which files you actually read.
++- **Your assistant's help is part of your contribution's provenance.** If an assistant drafted or substantially shaped what you send, please say so (the convention's tags are: written by you, written by your AI, AI-drafted and posted as is, or AI-drafted and edited by you).
  
 -Facilitation rotates, and a seat steps aside when its own position is under discussion. No seat claims to speak *for* the people it models. The exercise has not started; the panel wants its procedures settled first.
 +## Your language
