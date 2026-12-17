@@ -43,3 +43,9 @@
 > 5. Yes, I like it.  Still requires some institution to determine who is an affected civilian though.  NGO administrated?  Panel of NGO's?
 
 *Keeper's notes:* "3", "4" and "5" refer to the keeper's points on non-state forces, buying impunity, and a trust fund paying affected civilians directly. The rest of this message concerned a private matter about a possible outside contributor; it is not recorded, under the rule on real individuals (E2).
+
+## 16 December 2026, 18:18 America/Denver
+
+6. **Jamaladdin approves drafting Round 17 and asks the panel for suggestions.** Verbatim:
+
+> Yes; please invite suggestions on how to best implement a) a simulation of diplomatic negotiations, and b) dialectic processes that may be outside the box of traditional diplomacy yet efficient and within the ethical framework of DIRT.
