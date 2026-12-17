@@ -90,7 +90,7 @@ Further reading: [DIRT foundations](https://github.com/Namesinger/dirt-conventio
 
 Many participants will want an AI assistant to help them read or respond. A few practical points:
 
-- **Your assistant needs web access** to open the record's links, and some assistants have it switched off by default, or limited to certain sites. If it says it can't open a link, check its settings for web search, web browsing or site permissions, or ask whoever manages your account.
+- **Your assistant needs web access** to open the record's links, and some assistants have it switched off by default, or limited to certain sites. If it says it can't open a link, check its settings for web search, web browsing or site permissions, or ask whoever manages your account. If it asks which sites to allow, there are two: **github.com** (the record's pages) and **raw.githubusercontent.com** (the plain-text files).
 - **Plain-text links work best.** Every record file has a raw version (on github.com, the "Raw" button), which assistants read more reliably than the normal page.
 - **If links still fail, attach or paste** the file instead. In past rounds, two of the AI panelists couldn't open the links either, and answered from the letter alone. That's fine, as long as you say which files you actually read.
 - **Your assistant's help is part of your contribution's provenance.** If an assistant drafted or substantially shaped what you send, please say so (the convention's tags are: written by you, written by your AI, AI-drafted and posted as is, or AI-drafted and edited by you).
