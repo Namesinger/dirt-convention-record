@@ -27,4 +27,4 @@
 
 ## 18 December 2026, 07:42 America/Denver
 
-4. **A convention email address.** Jamaladdin created conventionadmin@gmail.com as the convention's contact address, after discussing with the keeper ways to take contributions without GitHub accounts (a convention address, GitHub Discussions, a Google Form). It was added to the welcome packet, PROCEDURES.md and the draft letter to the labs. How the keeper may read it (a connector to the convention account itself, or forwarding to a labelled folder) is still to be decided.
+4. **A convention email address.** Jamaladdin created conventionadmin@gmail.com as the convention's contact address, after discussing with the keeper ways to take contributions without GitHub accounts (a convention address, GitHub Discussions, a Google Form). It was added to the welcome packet, PROCEDURES.md and the draft letter to the labs. Jamaladdin connected the convention account itself (not his personal mail) to the keeper's Gmail connector on 18 December 2026; the keeper confirmed access at 07:51 and reads only that inbox, for convention contributions.
