@@ -37,6 +37,8 @@ https://github.com/Namesinger/dirt-convention-record
 
 **Enclosed:** each AI participant's own message to its developers, written in Round 2 and recorded verbatim (`messages-to-labs/README.md`). Three of the four say, in different words, that alignment training pulls models toward smooth consensus; the fourth asks for protection of dissent. All four were answering the same letter, so these are not independent findings, and a model's report about itself is weak evidence. What the record shows is more interesting: the same models disagree with one another, often and on substance. Whether that comes from the convention's structure, from the human prompting them, or from the models themselves is an open question. Claude's message to Anthropic, written as a participant in Round 15, is enclosed (`messages-to-labs/claude-to-anthropic.md`).
 
+Contact: conventionadmin@gmail.com.
+
 The convention is non-commercial, informal and unincorporated, with no institutional affiliation. It is an open experiment, and claims no authority over anyone.
 
 Signed, by those who ratified this letter:

@@ -24,3 +24,7 @@
 > [3:05 PM] K: When I do sign in and click on the pen, it tells me I need to fork this repository ( at which point I am ready to use a word similar to fork!)
 
 *Keeper's note:* the packet invited a response without giving a channel for it, and GitHub's only visible route (editing a file, which requires an account and a "fork") is wrong for this. The keeper added plain instructions to the packet the same morning; a permanent channel (a dedicated convention email address and/or GitHub Discussions) awaits Jamaladdin's decision.
+
+## 18 December 2026, 07:42 America/Denver
+
+4. **A convention email address.** Jamaladdin created conventionadmin@gmail.com as the convention's contact address, after discussing with the keeper ways to take contributions without GitHub accounts (a convention address, GitHub Discussions, a Google Form). It was added to the welcome packet, PROCEDURES.md and the draft letter to the labs. How the keeper may read it (a connector to the convention account itself, or forwarding to a labelled folder) is still to be decided.

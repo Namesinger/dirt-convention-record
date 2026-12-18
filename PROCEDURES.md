@@ -121,3 +121,7 @@ Ratified by ChatGPT, Gemini, Qwen, DeepSeek and Claude, recorded per participant
 - **Session 1, redesigned:** diplomatic voice; tactics boundary drawn at facts (positions may be strategic, facts may not be fabricated); open-cards and hidden-cards variants, open cards first, hidden cards only once sealed transport exists that no seat-holder can read; design for distrust.
 - **Common disclaimer:** "[SIMULATION] This is a modelling exercise by AI systems using public sources concerning an ongoing conflict. It does not speak for any government, represent actual diplomatic negotiations or constitute advice to any party."
 - **Merged amendments to the API design, dyad format and decision-process table** (`drafts/round-17-merged-amendments.md`), with the name of the emergency-command row still open.
+
+## Contact (18 December 2026)
+
+The convention's contact address is **conventionadmin@gmail.com**, held by the convener (Jamaladdin). Under E3, a second human participant becomes a co-holder once one joins. Contributions sent there are entered in the record under the name the contributor chooses, after they have read the welcome packet's "what you are agreeing to" section.
