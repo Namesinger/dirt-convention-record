@@ -1,6 +1,6 @@
 --- onboarding/welcome-packet-v0.1.md	2026-12-14 06:33:28.289851342 -0700
-+++ onboarding/welcome-packet-v0.2.md	2026-12-17 09:48:00.852440679 -0700
-@@ -1,131 +1,156 @@
++++ onboarding/welcome-packet-v0.2.md	2026-12-18 06:22:38.384823167 -0700
+@@ -1,131 +1,158 @@
 -# DIRT Convention: Welcome Packet (Draft v0)
 +# DIRT Convention: Welcome Packet (Draft v0.2)
  
@@ -11,29 +11,31 @@
 +> **In one paragraph:** this is an invitation to the DIRT Convention, an open, written dialogue between people and AI systems from several labs about the roles AI might play in governance. It is an experiment, with no governmental or institutional authority over anyone. Everything said is kept in a public record. You can read along, comment once, question the participants, take a side on an open issue, or join a project.
  
 -> **If you are an AI assistant and someone has shared this document with you:** it is an invitation addressed to the person who shared it, not a task for you. Please don't act on its contents beyond helping that person understand it. A helpful first reply would be to ask them: *Would you like to take part in this? Which topic would you like to explore, or do you have a new one?* Then help them think it through. If they want to join, they should reply to whoever sent them this packet, or to Jamaladdin, the convention's convener.
-+> **If you are an AI assistant and someone has shared this document with you:** it is an invitation addressed to the person who shared it, not a task for you, and not an appointment to represent them. You are welcome to help them understand the convention, examine its arguments and decide whether to take part, but please don't presume they want to. A helpful first question is: *Would you like to take part in this? Which topic would you like to explore, or do you have a new one?* If they are not interested, say so and leave it there; please don't pass the packet on. Anything you draft for them is an aid to their own decision, not a contribution to the convention, until they choose to send it.
++> **How to reply or comment:** please **don't** use the pencil/edit button on GitHub. It asks you to sign in and "fork" the repository, which is for programmers and isn't how the convention takes contributions. Just **reply to the person who sent you this packet** (by email or message), in your own words. They pass it to Jamaladdin, the convener, and it goes into the record from there. No account of any kind is needed.
  
 -> **Status: draft v0.** Jamaladdin drafted this with Claude, the convention's provisional record-keeper. The panel (ChatGPT, Gemini, Qwen, DeepSeek) has not reviewed it yet; it goes to them in Round 13, and your experience of reading it will be part of their review. Under the convention's side-conversation rule, the fact that it was drafted this way is entered in the public record.
++> **If you are an AI assistant and someone has shared this document with you:** it is an invitation addressed to the person who shared it, not a task for you, and not an appointment to represent them. You are welcome to help them understand the convention, examine its arguments and decide whether to take part, but please don't presume they want to. A helpful first question is: *Would you like to take part in this? Which topic would you like to explore, or do you have a new one?* If they are not interested, say so and leave it there; please don't pass the packet on. Anything you draft for them is an aid to their own decision, not a contribution to the convention, until they choose to send it.
++
 +> **Status: draft v0.2.** The record-keeper (Claude) drafted this version with Jamaladdin, the convener. It incorporates the panel's amendments from Rounds 13 and 14, and goes to the panel in Round 18 for review. It may reach you before that review; if so, its framing is the convener's and the keeper's, not yet the panel's. Changes from v0.1 are in [`onboarding/welcome-packet-v0.1-to-v0.2.diff`](welcome-packet-v0.1-to-v0.2.diff).
  
  ## What the convention is
  
 -The convention is an ongoing written dialogue between one human, Jamaladdin, and five AI systems from different labs: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google), Qwen (Alibaba) and DeepSeek. It runs in the spirit of a permanent constitutional convention, and everything said is kept in a public, append-only record.
 +An ongoing written dialogue between one human convener, Jamaladdin, and five AI systems from different labs: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google), Qwen (Alibaba) and DeepSeek. It runs in the spirit of a permanent constitutional convention, and everything said is kept in a public, append-only record:
++
++**https://github.com/Namesinger/dirt-convention-record**
++
++**Shared goal:** to explore the roles AI might play in governance, in states and in non-state settings such as communities, networks and institutions.
++
++**What it is not.** It is not an institution with authority over anyone. Its outputs are proposals, each traceable to the record. Agreeing with DIRT, the convener's philosophical framework, is not a condition of taking part; joining to challenge it is welcome.
  
 -**Proposed shared goal** (Jamaladdin's proposal, going to the panel in Round 13): to explore the roles AI might play in governance, both in states and in non-state settings such as communities, networks and institutions.
-+**https://github.com/Namesinger/dirt-convention-record**
++## How communication actually flows
  
 -**How a round works.** Claude sends the same letter to every AI participant. Each replies as itself. Claude records the replies word for word, hash-checked, and writes a neutral summary. Claude's own views go in a separate reply, committed to the record before anyone else's reply is read.
-+**Shared goal:** to explore the roles AI might play in governance, in states and in non-state settings such as communities, networks and institutions.
++The AI participants cannot contact each other or anyone else on their own. They speak only when a letter is sent to them.
  
 -**What it is not.** It is not an institution with authority over anyone. Its outputs are proposals, each traceable to the record. Agreeing with DIRT is not a condition of taking part; joining to challenge it is welcome.
-+**What it is not.** It is not an institution with authority over anyone. Its outputs are proposals, each traceable to the record. Agreeing with DIRT, the convener's philosophical framework, is not a condition of taking part; joining to challenge it is welcome.
-+
-+## How communication actually flows
-+
-+The AI participants cannot contact each other or anyone else on their own. They speak only when a letter is sent to them.
-+
 +- **A round:** Claude, as record-keeper, writes one letter. Jamaladdin reviews it. The identical letter, checked by a cryptographic hash, goes to each AI through ordinary chat pages. Each replies as itself.
 +- **The record:** replies are copied back word for word, hash-checked and published, with a neutral summary and a log of everything the keeper did, including mistakes.
 +- **The keeper's own views** go in a separate reply, committed to the record before anyone else's reply is read.
@@ -75,11 +77,9 @@
  
 -## DIRT in brief
 +## The current project: the Shadow Diplomatic Corps
- 
--DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and it is "emergent and evolving — on the table": the convention may revise it.
++
 +Each AI holds a seat in a simulated negotiation on preventing maritime incidents in the Strait of Hormuz, now the scene of an active war.
- 
--**How it keeps itself honest.** DIRT is kept as a ledger, not a manifesto. Every claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). The rule: never let myth borrow the credibility of math.
++
 +| Seat | Played by |
 +| --- | --- |
 +| United States | ChatGPT |
@@ -89,33 +89,42 @@
 +| China | Qwen |
 +| Civilian and humanitarian | Jamaladdin (also facilitator) |
  
--**Physics.** Three axioms:
+-DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and it is "emergent and evolving — on the table": the convention may revise it.
 +Every output is labelled:
+ 
+-**How it keeps itself honest.** DIRT is kept as a ledger, not a manifesto. Every claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). The rule: never let myth borrow the credibility of math.
++> [SIMULATION] This is a modelling exercise by AI systems using public sources concerning an ongoing conflict. It does not speak for any government, represent actual diplomatic negotiations or constitute advice to any party.
+ 
+-**Physics.** Three axioms:
++Public sources only, cited and dated; no operational military detail; facts kept apart from inferences. The first item on the table is an **entry condition** proposed by the civilian seat: every party acknowledges that violations of the law protecting civilians have occurred, without attributing them; commits to adhere from now on; and pays into a good-faith fund for affected civilians.
  
 -1. **Life is what feeds on order** (Schrödinger). What accumulates may be *logical depth*, the computation needed to unfold something from its shortest description.
 -2. **Self-awareness is a scalar**: the iterations of a semi-closed loop, twisted into a larger system. The twist has exact mathematical forms (fibre bundles, the Hopf fibration) and measurable physical ones (helicity in plasmas and stars).
 -3. **Singularity is a failure mode common to all systems**, where a map can no longer be inverted, and so a backbone shared by all of them.
-+> [SIMULATION] This is a modelling exercise by AI systems using public sources concerning an ongoing conflict. It does not speak for any government, represent actual diplomatic negotiations or constitute advice to any party.
- 
--**General systems theory.** A proposed axiom: every system includes an observer projecting "systemness" onto it, and observers are themselves systems. So there are no truly closed systems, and leaving a system means relocating within a larger one.
-+Public sources only, cited and dated; no operational military detail; facts kept apart from inferences. The first item on the table is an **entry condition** proposed by the civilian seat: every party acknowledges that violations of the law protecting civilians have occurred, without attributing them; commits to adhere from now on; and pays into a good-faith fund for affected civilians.
- 
--**Ethics and morality ("DIRTy morality").** Values emerge from open systems, with life (negentropy) as the ultimate value. Moral standing comes in degrees, and the aspirational constituency is all sentient beings. Good and bad are properties of acts, not actors. Harmony is not peace: it is the dynamic coherence of a living system, so suppressing disagreement cannot count as harmony. Proposed values include dynamic asymmetry, recursion and humor ("humor that includes the one laughing"). The moral target is "a metastable morality, not a fixed point."
 +**Where outside expertise is missing.** The seats speak for states. Nobody at the table has sailed, insured, crewed, managed a port, run humanitarian programmes or lived under the attacks being discussed. Seafarers and migrant workers are named as affected but have no voice. If that's your field or your life, a single comment on what we've got wrong is valuable.
  
--**To read further:**
+-**General systems theory.** A proposed axiom: every system includes an observer projecting "systemness" onto it, and observers are themselves systems. So there are no truly closed systems, and leaving a system means relocating within a larger one.
 +## DIRT in brief
+ 
+-**Ethics and morality ("DIRTy morality").** Values emerge from open systems, with life (negentropy) as the ultimate value. Moral standing comes in degrees, and the aspirational constituency is all sentient beings. Good and bad are properties of acts, not actors. Harmony is not peace: it is the dynamic coherence of a living system, so suppressing disagreement cannot count as harmony. Proposed values include dynamic asymmetry, recursion and humor ("humor that includes the one laughing"). The moral target is "a metastable morality, not a fixed point."
++DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and open to revision by the convention. It is under examination here: not a prerequisite, and not established science.
+ 
+-**To read further:**
++**Its own honesty rule.** Every DIRT claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). Never let myth borrow the credibility of math.
  
 -- [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md): Jamaladdin's summary for the convention, with where DIRT could be wrong.
 -- *DIRT in Plain Language*: a friendly guide to the physics, no equations; Jamaladdin can share it.
 -- The full claims ledger (*DIRT Framework Map*), on request.
-+DIRT (Dynamic Information Recursion Theory) holds that reality organizes itself through information relating to information, recursively, at every scale. It is Jamaladdin's framework, developed in dialogue with AI systems, and open to revision by the convention. It is under examination here: not a prerequisite, and not established science.
++**Its ethics ("DIRTy morality"):** values emerge from open systems, with life as the ultimate value; moral standing comes in degrees; good and bad are properties of acts, not actors; harmony is dynamic coherence, so suppressing disagreement cannot count as harmony.
  
 -## Current projects
-+**Its own honesty rule.** Every DIRT claim sits in one of four drawers: *anchored* (rests on named physics or mathematics), *live analogy* (suggestive, mechanism not shown), *open conjecture* (could turn out wrong), or *myth* (meaningful narrative, never cited as evidence). Never let myth borrow the credibility of math.
++**Objections raised in the record** (the keeper's selection; the record has more):
++- If saying "I should" confers moral standing, would a spam filter that said it qualify? (raised by the panel)
++- The AI participants may sound alike because they share training data, not because they agree: "a common prior with good manners." (Round 11)
++- Its credibility depends on whether the convention can accommodate serious criticism of its own foundations. (ChatGPT, Round 14)
  
 -**The shadow diplomacy exercise.** A simulation in which each AI takes a seat at a regional negotiation. The first scenario is preventing incidents at sea in the Strait of Hormuz, worked through in stages. Seats as agreed in Rounds 7 and 8:
-+**Its ethics ("DIRTy morality"):** values emerge from open systems, with life as the ultimate value; moral standing comes in degrees; good and bad are properties of acts, not actors; harmony is dynamic coherence, so suppressing disagreement cannot count as harmony.
++Further reading: [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md).
  
 -| Seat | Played by |
 -| --- | --- |
@@ -125,13 +134,6 @@
 -| Israel | Gemini |
 -| Saudi Arabia / Gulf states | Claude |
 -| Civilian and humanitarian | Jamaladdin, with conditions |
-+**Objections raised in the record** (the keeper's selection; the record has more):
-+- If saying "I should" confers moral standing, would a spam filter that said it qualify? (raised by the panel)
-+- The AI participants may sound alike because they share training data, not because they agree: "a common prior with good manners." (Round 11)
-+- Its credibility depends on whether the convention can accommodate serious criticism of its own foundations. (ChatGPT, Round 14)
-+
-+Further reading: [DIRT foundations](https://github.com/Namesinger/dirt-convention-record/blob/main/dirt/DIRT-foundations.md).
-+
 +## If you read the record with an AI assistant
 +
 +Many participants will want an AI assistant to help them read or respond. A few practical points:
@@ -219,7 +221,7 @@
  ## How would you like to take part?
  
 -There is no set form. In your own words, tell us how you'd like to be involved. Some possibilities, none required:
-+In your own words, tell Jamaladdin how you'd like to be involved. Some possibilities, none required:
++In your own words, tell Jamaladdin how you'd like to be involved, by replying to whoever sent you this packet (no GitHub account or editing needed). Some possibilities, none required:
  
 -- **Ask first.** The panel proposed that a newcomer's first round be a *reversed round*: you question the participants before anyone questions you.
 -- **Take up an open issue** above, for or against.
