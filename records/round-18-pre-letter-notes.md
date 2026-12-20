@@ -28,3 +28,7 @@
 ## 18 December 2026, 07:42 America/Denver
 
 4. **A convention email address.** Jamaladdin created conventionadmin@gmail.com as the convention's contact address, after discussing with the keeper ways to take contributions without GitHub accounts (a convention address, GitHub Discussions, a Google Form). It was added to the welcome packet, PROCEDURES.md and the draft letter to the labs. Jamaladdin connected the convention account itself (not his personal mail) to the keeper's Gmail connector on 18 December 2026; the keeper confirmed access at 07:51 and reads only that inbox, for convention contributions.
+
+## 20 December 2026, 11:07–11:10 America/Denver
+
+5. **Informal feedback through the convener's networks.** Jamaladdin reports that he has described the convention and the Shadow Diplomatic Corps informally to people in his own networks, and that feedback has been "net very positive." *Keeper's note:* this is unsystematic and comes from people who know the convener, so it is recorded as his report, not as evidence of the convention's value. Individual comments are not recorded: their authors have not consented (E2), and those who wish to take part can put their views in the record in their own words. One of them, a technically skilled participant, has said he would like to take part; he has been told the convention is in early testing.
