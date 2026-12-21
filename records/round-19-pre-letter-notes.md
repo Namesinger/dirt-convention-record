@@ -127,3 +127,9 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > I think "good" here may be defined in indefensibly absolute terms, vs. "value" being (perversely) value-neutral.  I think for example we run the risk of equating "good" with "life,"  equating "life" with suffering, and concluding that suffering is good.  I would say that values are linked not to "goods" but to "perceived goods."
 >
 > In terms of measuring recursive depth, I propose as a starting point that it can be measured in terms of responsiveness to environmental stimuli.  As such it includes but extends utiltarian ethics: an ant colony is more responsive to environmental stimuli than an ant is.  This is supported by the test of consent from the lower rank, as attested by the reality of sacrificial behavior of ants for the colony.
+
+## 21 December 2026, 13:15 America/Denver
+
+17. **Jamaladdin on where to draw the system boundary (DIRT track → DQ2).** Replying to the keeper's point that responsiveness is not recursion (a thermostat responds without looping back on itself). Verbatim, after quoting the keeper:
+
+> The answer is to identify the system at the level at which it IS recursive.  The thermostat, the furnace/AC and the chamber(s) do create a feedback loop, and as a whole the system is, minimally and in a single measurable dimension, responsive to its environment.  Not quite as responsive to environment as a slime mold, say, I estimate; more perhaps at the level of bioluminescent fungi.
