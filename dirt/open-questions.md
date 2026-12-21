@@ -47,6 +47,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Raised by:** Jamaladdin ([Round 19 notes, item 6](../records/round-19-pre-letter-notes.md)): standing, like suffering and self-awareness, may be scalar. No one human's suffering counts more than another's, but people value institutions and places resonant with history (a ship, a cultural centre, a mountain, a city) the more they project sentience onto them.
 - **So far:** Claude suggested separating whether a being's interests count at all (a threshold) from how much a given harm weighs (which can be a scale), with equal interests counting equally; and treating places and institutions as having value to beings with standing, and in some legal systems standing of their own. It warned that projected sentience can make places worth killing for, and can favour storied places over new or poor ones.
 - **Convention link:** a three-tier order for compensation (people, then heritage, then other institutional losses) is a change to the negotiating text and belongs on the Convention track.
+- **Further question (Jamaladdin, [Round 19 notes, item 12](../records/round-19-pre-letter-notes.md)):** how can organic, non-arbitrary fractal ranks (such as organisms genuinely more responsive to their environment) be distinguished from arbitrary hierarchy?
 - **Status:** open.
 
 ## DQ5. "Shared algorithm": self-similarity, not identity

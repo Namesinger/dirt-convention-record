@@ -89,3 +89,13 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > What reasons does Gemini cite for declining to reason from DIRT?  Given that we are already proposing running a "control" version, in what way does Gemini's proposal differ?  Generally I think it seems acceptable.  Does or could this imply two instances of Gemini?
 > As far as criteria being fixed in advance, we are talking about coordinating two semi-distinct threads, interweaving the (necessarily) evolving morality/ethics with the evolving negotiations.  Does it make sense to specify an iteration of the moral framework as the agreed basis?  Ideally I'd like to keep it as flexible as is practical.
 > Noted on discussion with K about her role.
+
+## 21 December 2026, 12:38 America/Denver
+
+12. **Jamaladdin replies on Gemini's three reasons, and approves the two-run design.** Replying to the keeper's summary of Gemini's reasons (realism; no endorsement; doubt that text alone can separate DIRT's effect from shared training) and its proposal of two parallel runs. Verbatim:
+
+> 1. is a good point.  My goal would be to take state policy as a point of departure.  Possibly a useful perspective might be that of a mercenary diplomatic corps: like attorneys, representing yet distinct from the client, and able to argue from the client's best interests against the client's own interpretation thereof.
+> 2. I think that actual endorsement of DIRT is not required for an experiment to see what might happen IF DIRTy logic & ethics are applied to an actual scenario.  Are participants prepared to engage in this experiment, whose outcome might then provide data for actual endorsement (or not) of DIRT as at least a moral system if not a complete metaphysics?
+> 3. Intrigued; elaborate on "pre-registered baselines".  Concern about smuggling in arbitrary hierarchy is noted and appreciated.  Question: how can we distinguish between organic, non-arbitrary fractal ranks -- like, organisms that are genuinely more responsive to environmental stimuli -- and arbitrary hierarchy?
+>
+> Yes -- I like the two-run design, and also wonder to what degree these could be done in parallel with distinct AI instances/agents.
