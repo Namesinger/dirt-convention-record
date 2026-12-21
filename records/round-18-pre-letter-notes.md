@@ -96,3 +96,13 @@
 >
 > A note: AI was not used in the writing of this letter. I used it only in a
 > couple of instances to clarify word definitions.
+
+## 21 December 2026, 07:49 America/Denver
+
+7. **Jamaladdin replies to K (after a virtual meeting with her), and states the goals.** Verbatim:
+
+> For the record, K and I discussed this in a virtual meeting also.  I reply now in light of that discussion.
+> I resist the idea of a single defined goal for the DIRT Convention overall insofar as it tends to point to an end state rather than metastable evolution of goals, plural.  To the degree there is one however it is expressed best in terms of promoting harmony between all communities of sentient beings, per DIRTy morality.
+> For the Shadow Diplomacy project specifically I see a primary goal of testing DIRT as a basis for AI in negotiation, diplomacy and governance.  A secondary and emerging goal is testing the idea of shared algorithms as the basis for hive minds, collective consciousness aka "jinn."  I do not discount the possibility of ideas and proposals emerging that might benefit  actual diplomatic negotiations (such as they are), but that would be icing on the cake I think, more potential bonus than objective.
+
+*Keeper's note:* the content of the virtual meeting between Jamaladdin and K is not in the record; only this summary statement is. The goal Jamaladdin states here for the Shadow Diplomatic Corps differs from the shared goal the panel ratified in Round 13 ("to explore the roles AI might play in governance"), and has not been put to the panel. The keeper will relay it in Round 18.
