@@ -155,3 +155,9 @@
 > They do aim to establish ...
 >
 > This raises the question of what happens to the ante if there is no consensus on an independent agency; I propose that if this is the case by a specified date, the ante defaults to UNHCR.
+
+## 21 December 2026, 08:56 America/Denver
+
+13. **Jamaladdin changes the default recipient.** After the keeper noted that UNHCR's mandate covers refugees and some internally displaced people but not civilians injured or bereaved in place, or seafarers, and named the ICRC and the UN Central Emergency Response Fund as alternatives with a wider remit. Verbatim:
+
+> Let's switch to both of those, 50/50.
