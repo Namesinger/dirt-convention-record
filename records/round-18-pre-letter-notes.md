@@ -114,3 +114,18 @@
 > I retract the specificity to DIRT -- it falls within the broader goal I previously stated and was agreed to, which is better.  However: yes, I would like to get consensus on trying DIRT as a framework for this, explicitly.  This means that we should have criteria for measuring success and failure.  If/when there is consensus on trying DIRT as a shared framework -- explicitly, framing our shared venture such that in relation to it (at least) we are operating from a shared algorythm -- defined in terms of fractal self-similarity rather than identity.  I would like to solicit ideas for measuring success and failure.
 
 *Keeper's note:* item 7's statement of the Shadow Diplomatic Corps' goal is withdrawn by its author; the Round 13 shared goal stands. Item 8 is a proposal to be put to the panel in Round 18, with a request for success and failure criteria.
+
+## 21 December 2026, 08:19 America/Denver
+
+9. **Jamaladdin on the keeper's draft criteria, and a proposal on tactical roles.** Verbatim:
+
+> I get that agreement is cheap here; this could be a bug or a feature.  Ideally cheap agreement on principals could be leveraged towards more expensive agreement on compromises in practice.  Which suggests a criteria, yes?  Not sure how to quantify.
+> "The same answer" is too strong -- that could signal fascism, for example.  I think that "the same question" might not even be coherent at different scales, potentially.  DIRT proposes that turbulence is a necessary part of a fluid system that as maintains a coherent, metastable wave form.
+> Concur on civilian protection as a measure.  Propose that another would be maintaining a dynamic balance between distribution of power and centralization, able to adjust in either direction as dictated by circumstance, without getting stuck in a single mode.
+>
+> "Seats stay distinct" -- yes; this is essential to agreeing to DIRTy morality (at least) as rules of the game we are currently playing.  Similarly it occurs to me that in relation to your point about cheap agreement, that we should agree on personal "roles" that we will play tactically -- so in diplomacy either/both easy agreement and stubborn resistance might be rationally tactical.  To the degree it is in fact rational rather than primate dominance posturing for constituencies, I guess that playing these roles tactically might advance negotiations better -- or, not.  What does the panel think about this?  I'm looking for the right balance between modeling real contests of political will, and not projecting onto AI diplomacy the biological imperatives that arguably are the problem.
+>
+> I generally agree with your success/failure criteria, want input from other participants.
+> Yes, send the acknowledgment to K from the convention address, and draft the first negotiating text for my review.
+
+*Keeper's note:* the keeper's draft criteria referred to here were given to Jamaladdin in conversation (21 December, after item 8) and will appear in the keeper's Round 18 participant reply, revised in light of this item.
