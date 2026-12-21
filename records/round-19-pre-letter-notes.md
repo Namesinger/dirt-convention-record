@@ -14,3 +14,10 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 1. **Jamaladdin on consciousness and self-awareness in DIRT, for Round 19 (tentative).** Replying to the keeper's statement in its Round 18 reply that "consciousness and self-awareness are different." Verbatim:
 
 > On DIRT, "Consciousness and self-awareness are different," quantitatively; one measures fractal iterations of evolution/degree of coherence of a wave form; the other measures angularity enabling increasingly comprehensive recursive self-reflection within a system.
+
+## 21 December 2026, 09:12 America/Denver
+
+2. **Jamaladdin on convergence as a failure mode.** Replying to the keeper's Round 18 failure criterion (convergence that also appears in a comparison run). Verbatim:
+
+> One note about convergence: I'm not clear that is necessarily a failure mode.
+> It might for example suggest that DIRT training either effectively mirrors model training, or produces fractally similar results.  I'm not clear that either of these represents failure per se.
