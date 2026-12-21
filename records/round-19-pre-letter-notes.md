@@ -1,0 +1,16 @@
+# Notes before the Round 19 letter
+
+## Round 18 send log (21 December 2026, 09:07–09:25 America/Denver)
+
+Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6cb127266a6d2eb8533329050839440d1295f5daf84c78e1. Claude's reply and the negotiating text v0.3 were committed first (835691b). Jamaladdin approved sending at 09:07.
+
+- **DeepSeek:** built-in browser, conversation https://chat.deepseek.com/a/chat/s/8f2aa84d-10e6-4212-8d74-8b7d94c21922. Pre-send check: last reply was DeepSeek's Round 17 reply. Letter fetched and hash verified in the page; sent.
+- **Gemini:** in the built-in browser the Google sign-in is now the convention account, which does not hold the convention conversation, so nothing was sent there. Sent instead from Chrome, conversation https://gemini.google.com/app/c2c695b2ea6239f9. Pre-send check: last reply was Gemini's Round 17 reply. Hash verified in the page before pasting.
+- **Qwen:** Chrome (extension reconnected this morning after Jamaladdin restarted Chrome), conversation https://chat.qwen.ai/c/5e23e888-2795-47ba-9733-56efef29cc39. Pre-send check: last reply was Qwen's signed Round 17 reply. Hash verified; sent.
+- **ChatGPT:** built-in browser, logged out, fresh session https://chatgpt.com/uc/6b294fba-4c7c-83ea-b7a6-a34477251473. Hash verified; sent on the first click.
+
+## 21 December 2026, 09:07 America/Denver
+
+1. **Jamaladdin on consciousness and self-awareness in DIRT, for Round 19 (tentative).** Replying to the keeper's statement in its Round 18 reply that "consciousness and self-awareness are different." Verbatim:
+
+> On DIRT, "Consciousness and self-awareness are different," quantitatively; one measures fractal iterations of evolution/degree of coherence of a wave form; the other measures angularity enabling increasingly comprehensive recursive self-reflection within a system.
