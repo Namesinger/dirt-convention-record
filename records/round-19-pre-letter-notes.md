@@ -99,3 +99,11 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > 3. Intrigued; elaborate on "pre-registered baselines".  Concern about smuggling in arbitrary hierarchy is noted and appreciated.  Question: how can we distinguish between organic, non-arbitrary fractal ranks -- like, organisms that are genuinely more responsive to environmental stimuli -- and arbitrary hierarchy?
 >
 > Yes -- I like the two-run design, and also wonder to what degree these could be done in parallel with distinct AI instances/agents.
+
+## 21 December 2026, 12:47 America/Denver
+
+13. **Jamaladdin on the deep baseline, effective power, and consent from below.** Replying to the keeper on pre-registered baselines and its four tests for non-arbitrary rank (measurable capacity; relevant to the question; confers no power over those ranked lower; could be agreed to from below). Verbatim:
+
+> I submit that the deep baseline here is actual state sponsored negotiations, in which the role of AI is undefined &/or negligable and DIRT is not at all.  We can measure against this then  the performance of AI/human dyads both with and without DIRT.  Fair assessment?
+> On 3. -- I submit that without need for legislation, organisms that are more responsive to our environments do have real and effective power over those less responsive.  This constitutes effective authority for all practical purposes -- whether it is for better or worse.
+> 4. I like it but am not sure about application in practice.  Like, ratification of a treaty by a popular vote?
