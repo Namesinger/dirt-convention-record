@@ -65,4 +65,13 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open-questions.md](../dirt/open-questions.md):
 - Round 18 notes, item 6 (K) → DQ1, DQ2
 - Round 18 notes, items 8 and 9 → DQ5
-- Round 19 notes, item 1 → DQ2; items 2 and 3 → DQ5; item 5 → DQ3; item 6 → DQ4
+- Round 19 notes, item 1 → DQ2; items 2 and 3 → DQ5; item 5 → DQ3; item 6 → DQ4; item 9 → DQ1, DQ2, DQ5
+
+## 21 December 2026, 11:47 America/Denver
+
+9. **Jamaladdin proposes definitions for "value" and for iteration (DIRT track → DQ1, DQ2), and asks for a review of DQ5.** Verbatim:
+
+> I propose defining "value" in DIRT as a strange attractor, of which we propose archetypes are a manifestation.  Broadly, we propose that values are idealized as archetypes and that collectively human behavior circles these metastable but evolving ideals.
+> We propose that what is iterated is generations, which are variously defined at different scales; and that one generation be defined as that sufficient to achieve a minimal value of consciousness; and likewise a generation (or iteration) of consciousness be defined as sufficient to achieve a minimal value of self-awareness.
+> We invite adjustments to terminology and definitions as needed.
+> Please review status of DQ5 and conergance issue.

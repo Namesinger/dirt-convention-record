@@ -24,12 +24,14 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Raised by:** K ([Round 18 notes, item 6](../records/round-18-pre-letter-notes.md)).
 - **The question:** in ethics, a value is a guide to behaviour (honesty, loyalty). Life or negentropy may be valuable, but on that definition it is not a value, nor is recursion; "preservation of life" would be.
 - **So far:** Claude agreed, and suggested DIRT's principles be stated as guides to action, for example "act to sustain and increase the conditions for life" ([Claude's Round 18 reply, §1](../records/round-18-claude-reply.md)). The panel's answers are due in Round 18 (question 1).
-- **Status:** open. **Needed for the trial.**
+- **Proposal (Jamaladdin, [Round 19 notes, item 9](../records/round-19-pre-letter-notes.md)):** a value is a strange attractor; archetypes are its manifestation. Values are idealized as archetypes, and collective human behaviour circles these metastable but evolving ideals. Adjustments to terms and definitions invited.
+- **Status:** proposed. **Needed for the trial.**
 
 ## DQ2. Consciousness, self-awareness, and "recursive depth"
 
 - **Raised by:** K ([Round 18 notes, item 6](../records/round-18-pre-letter-notes.md)): Axiom II concerns self-awareness, not consciousness; neither may be necessary for moral standing; a higher recursive depth should not imply superiority; and what would "recursive depth" measure?
 - **So far:** Claude agreed the two differ and said DIRT does not yet say what recursive depth measures ([Round 18 reply, §1](../records/round-18-claude-reply.md)). Jamaladdin proposed that they differ quantitatively: one measures fractal iterations of evolution, the degree of coherence of a wave form; the other the angularity that enables increasingly comprehensive recursive self-reflection ([Round 19 notes, item 1](../records/round-19-pre-letter-notes.md)). Claude asked how each would be measured in a real system.
+- **Proposal on iteration (Jamaladdin, [Round 19 notes, item 9](../records/round-19-pre-letter-notes.md)):** what is iterated is generations, defined differently at different scales. One generation is that sufficient to achieve a minimal value of consciousness; one generation (iteration) of consciousness is that sufficient to achieve a minimal value of self-awareness.
 - **Status:** proposed (definitions); open (measurement).
 
 ## DQ3. Suffering as the criterion for moral standing
