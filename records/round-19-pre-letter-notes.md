@@ -152,3 +152,19 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > Is that at all useful?
 >
 > Yes, send K the letter from the convention address.
+
+## 21 December 2026, 14:19 America/Denver
+
+20. **Jamaladdin approves the DIRT-track letter, with his valence question added to DQ3, for all participants.** Verbatim:
+
+> Sure, add to DQ3 and send  to all.
+
+## DIRT-track letter 1: send log (21 December 2026, 14:20–14:23 America/Denver)
+
+Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e236baff1ffbff8967fe1652cb46d62cb3110b05b5b337f. Claude's reply committed first (681cb5e).
+
+- **DeepSeek:** built-in browser, usual conversation. Pre-send check: last reply was DeepSeek's Round 18 reply. Hash verified; sent.
+- **ChatGPT:** the Round 18 session had expired; sent in a fresh logged-out session, https://chatgpt.com/uc/6b299830-fc60-83ea-af43-a04c70ef44d9. Hash verified.
+- **Qwen:** Chrome, usual conversation. Pre-send check: last reply was Qwen's signed Round 18 reply. Hash verified; sent.
+- **Gemini:** Chrome, usual conversation. Pre-send check: last reply was Gemini's Round 18 reply. Hash verified before pasting; sent.
+- **K:** by email from conventionadmin@gmail.com, with a short covering note and links to the letter and the Round 18 plain-language guide, followed by the letter's full text.
