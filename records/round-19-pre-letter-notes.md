@@ -142,3 +142,13 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > I'm not sure that "more recursive" is coherent.  Is recursion essentially binary?
 > I think it might make more sense to talk about "depth of recursion."  It's not the size of the circle; it's whether or to what depth it is composed of smaller circles, etc.
 > Yes, go forward with the DIRT-track letter.  Maybe if we evaluate suffering as Binary Kinaesthetic Experience, we can even have a DIRT BIKE on this track!
+
+## 21 December 2026, 13:32 America/Denver
+
+19. **Jamaladdin on suffering as a binary judgement of scalar stimuli (DIRT track → DQ3), and approval to send the DIRT-track letter to K.** Verbatim:
+
+> BIKE was a joke .. but ...
+> What if we are talking about the binary judgement/perception -- as pleasure or pain -- of stimuli which are inherently scalar?
+> Is that at all useful?
+>
+> Yes, send K the letter from the convention address.
