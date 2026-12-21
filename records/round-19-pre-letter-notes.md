@@ -133,3 +133,12 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 17. **Jamaladdin on where to draw the system boundary (DIRT track → DQ2).** Replying to the keeper's point that responsiveness is not recursion (a thermostat responds without looping back on itself). Verbatim, after quoting the keeper:
 
 > The answer is to identify the system at the level at which it IS recursive.  The thermostat, the furnace/AC and the chamber(s) do create a feedback loop, and as a whole the system is, minimally and in a single measurable dimension, responsive to its environment.  Not quite as responsive to environment as a slime mold, say, I estimate; more perhaps at the level of bioluminescent fungi.
+
+## 21 December 2026, 13:25 America/Denver
+
+18. **Jamaladdin on depth of recursion, and approval of the first DIRT-track letter (DIRT track → DQ2, DQ3, DQ4).** Replying to the keeper's proposal of two dimensions (breadth, and order of nested loops) and its caution about the boundary rule. Verbatim:
+
+> Agree on dropping ant sacrifice as evidence of consent.
+> I'm not sure that "more recursive" is coherent.  Is recursion essentially binary?
+> I think it might make more sense to talk about "depth of recursion."  It's not the size of the circle; it's whether or to what depth it is composed of smaller circles, etc.
+> Yes, go forward with the DIRT-track letter.  Maybe if we evaluate suffering as Binary Kinaesthetic Experience, we can even have a DIRT BIKE on this track!
