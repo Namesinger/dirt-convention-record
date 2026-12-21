@@ -106,3 +106,11 @@
 > For the Shadow Diplomacy project specifically I see a primary goal of testing DIRT as a basis for AI in negotiation, diplomacy and governance.  A secondary and emerging goal is testing the idea of shared algorithms as the basis for hive minds, collective consciousness aka "jinn."  I do not discount the possibility of ideas and proposals emerging that might benefit  actual diplomatic negotiations (such as they are), but that would be icing on the cake I think, more potential bonus than objective.
 
 *Keeper's note:* the content of the virtual meeting between Jamaladdin and K is not in the record; only this summary statement is. The goal Jamaladdin states here for the Shadow Diplomatic Corps differs from the shared goal the panel ratified in Round 13 ("to explore the roles AI might play in governance"), and has not been put to the panel. The keeper will relay it in Round 18.
+
+## 21 December 2026, 07:56 America/Denver
+
+8. **Jamaladdin retracts the narrower goal and proposes an explicit framework trial.** Verbatim:
+
+> I retract the specificity to DIRT -- it falls within the broader goal I previously stated and was agreed to, which is better.  However: yes, I would like to get consensus on trying DIRT as a framework for this, explicitly.  This means that we should have criteria for measuring success and failure.  If/when there is consensus on trying DIRT as a shared framework -- explicitly, framing our shared venture such that in relation to it (at least) we are operating from a shared algorythm -- defined in terms of fractal self-similarity rather than identity.  I would like to solicit ideas for measuring success and failure.
+
+*Keeper's note:* item 7's statement of the Shadow Diplomatic Corps' goal is withdrawn by its author; the Round 13 shared goal stands. Item 8 is a proposal to be put to the panel in Round 18, with a request for success and failure criteria.
