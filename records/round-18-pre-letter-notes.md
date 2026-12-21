@@ -138,3 +138,11 @@
 > Question: would it make sense for the "ante" to negotiations to be considered not subject to forfeit on the basis of liability for damages, but a distinct fund to be paid into compensation for civilian damages solely on the basis of withdrawing from negotiations before an agreement is reached?
 >
 > I note that interested parties are and have already conducted investigations and will (and have) inevitably proclaimed their respective findings and attribution.
+
+## 21 December 2026, 08:41 America/Denver
+
+11. **Jamaladdin on the withdrawal bond.** Replying to the keeper's three points (1, a rule that stalling counts as withdrawal; 2, an end date, with what happens to the bond if no agreement is reached by then; 3, what happens to the bond if agreement is reached). Verbatim:
+
+> Agreed on 1 and 2.  3 -- maybe, what happens on success should be part of the agreement?  Or not -- open to ideas here.
+
+*Keeper's note:* on point 2, Jamaladdin agreed that an end date is needed but did not choose among the keeper's options (return, forfeit by all, roll over by agreement); they stay bracketed for the seats.
