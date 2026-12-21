@@ -129,3 +129,12 @@
 > Yes, send the acknowledgment to K from the convention address, and draft the first negotiating text for my review.
 
 *Keeper's note:* the keeper's draft criteria referred to here were given to Jamaladdin in conversation (21 December, after item 8) and will appear in the keeper's Round 18 participant reply, revised in light of this item.
+
+## 21 December 2026, 08:37 America/Denver
+
+10. **Jamaladdin on scope, an investigating agency, priority of civilian compensation, and the ante as a withdrawal bond.** Written after reviewing the keeper's draft negotiating text v0 (not yet public) and the keeper's explanation that "attribution" in Iran's position means attributing violations, not attributing comments. Verbatim:
+
+> I suggest that a) the scope of this negotiation not include attribution, per Iran's position; and b) that the scope of the negotiation can and should include identifying an agency to independently investigate and potentially attribute damages, per the US position.  I propose likewise the designation of an agency to ensure that any damages awarded benefit humans most directly impacted first, with institutional damages secondary.
+> Question: would it make sense for the "ante" to negotiations to be considered not subject to forfeit on the basis of liability for damages, but a distinct fund to be paid into compensation for civilian damages solely on the basis of withdrawing from negotiations before an agreement is reached?
+>
+> I note that interested parties are and have already conducted investigations and will (and have) inevitably proclaimed their respective findings and attribution.
