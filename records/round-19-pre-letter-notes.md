@@ -119,3 +119,11 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 15. **Jamaladdin asks for working principles v1, then for a clarification (DIRT track → DQ1).** "Yes please" (to the keeper's offer to draft DIRT working principles v1 for his review; the draft is with him and not yet in the record). Then, verbatim:
 
 > The distinction was made between a "good" and a "value."  Clarify this distinction please?
+
+## 21 December 2026, 13:09 America/Denver
+
+16. **Jamaladdin on "good" and "value", and a proposed measure of recursive depth (DIRT track → DQ1, DQ2, DQ4).** Replying to the keeper's explanation that a good is something worth having or protecting and a value is a commitment guiding conduct, with values usually aiming at goods. Verbatim:
+
+> I think "good" here may be defined in indefensibly absolute terms, vs. "value" being (perversely) value-neutral.  I think for example we run the risk of equating "good" with "life,"  equating "life" with suffering, and concluding that suffering is good.  I would say that values are linked not to "goods" but to "perceived goods."
+>
+> In terms of measuring recursive depth, I propose as a starting point that it can be measured in terms of responsiveness to environmental stimuli.  As such it includes but extends utiltarian ethics: an ant colony is more responsive to environmental stimuli than an ant is.  This is supported by the test of consent from the lower rank, as attested by the reality of sacrificial behavior of ants for the colony.
