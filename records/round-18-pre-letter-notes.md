@@ -146,3 +146,12 @@
 > Agreed on 1 and 2.  3 -- maybe, what happens on success should be part of the agreement?  Or not -- open to ideas here.
 
 *Keeper's note:* on point 2, Jamaladdin agreed that an end date is needed but did not choose among the keeper's options (return, forfeit by all, roll over by agreement); they stay bracketed for the seats.
+
+## 21 December 2026, 08:54 America/Denver
+
+12. **Jamaladdin on the draft negotiating text v0.1: wording of the scope clause, and a default recipient for the bonds.** Verbatim:
+
+> "1.2 They do establish ..."
+> They do aim to establish ...
+>
+> This raises the question of what happens to the ante if there is no consensus on an independent agency; I propose that if this is the case by a specified date, the ante defaults to UNHCR.
