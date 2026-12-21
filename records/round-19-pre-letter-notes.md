@@ -65,7 +65,7 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open-questions.md](../dirt/open-questions.md):
 - Round 18 notes, item 6 (K) → DQ1, DQ2
 - Round 18 notes, items 8 and 9 → DQ5
-- Round 19 notes, item 1 → DQ2; items 2 and 3 → DQ5; item 5 → DQ3; item 6 → DQ4; item 9 → DQ1, DQ2, DQ5
+- Round 19 notes, item 1 → DQ2; items 2 and 3 → DQ5; item 5 → DQ3; item 6 → DQ4; items 9 and 10 → DQ1, DQ2, DQ5
 
 ## 21 December 2026, 11:47 America/Denver
 
@@ -75,3 +75,9 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > We propose that what is iterated is generations, which are variously defined at different scales; and that one generation be defined as that sufficient to achieve a minimal value of consciousness; and likewise a generation (or iteration) of consciousness be defined as sufficient to achieve a minimal value of self-awareness.
 > We invite adjustments to terminology and definitions as needed.
 > Please review status of DQ5 and conergance issue.
+
+## 21 December 2026, 11:50 America/Denver
+
+10. **Jamaladdin accepts the keeper's amendments and the DQ5 working position.** The keeper had proposed: for DQ1, that values be the attractors that sustain and increase negentropy, with archetypes as their images (since an attractor alone is descriptive, and destructive cycles are attractors too); for DQ2, that the lowest level of iteration be anchored in something observable (at the biological scale, one reproductive cycle), to avoid circularity; and for DQ5, the working position below. Verbatim:
+
+> Yes, agree on all counts.

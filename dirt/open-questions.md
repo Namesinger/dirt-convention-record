@@ -25,14 +25,16 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **The question:** in ethics, a value is a guide to behaviour (honesty, loyalty). Life or negentropy may be valuable, but on that definition it is not a value, nor is recursion; "preservation of life" would be.
 - **So far:** Claude agreed, and suggested DIRT's principles be stated as guides to action, for example "act to sustain and increase the conditions for life" ([Claude's Round 18 reply, §1](../records/round-18-claude-reply.md)). The panel's answers are due in Round 18 (question 1).
 - **Proposal (Jamaladdin, [Round 19 notes, item 9](../records/round-19-pre-letter-notes.md)):** a value is a strange attractor; archetypes are its manifestation. Values are idealized as archetypes, and collective human behaviour circles these metastable but evolving ideals. Adjustments to terms and definitions invited.
-- **Status:** proposed. **Needed for the trial.**
+- **Amendment (Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** an attractor describes where behaviour tends, not where it should go, and cycles of revenge or dominance are attractors too. So: *values are the attractors that sustain and increase negentropy (the conditions for life); archetypes are how we picture them.* This keeps negentropy as the ground of value rather than a value, and gives a guide to action: steer toward the life-sustaining attractors and away from the destructive ones.
+- **Status:** proposed, for the panel and K. **Needed for the trial.**
 
 ## DQ2. Consciousness, self-awareness, and "recursive depth"
 
 - **Raised by:** K ([Round 18 notes, item 6](../records/round-18-pre-letter-notes.md)): Axiom II concerns self-awareness, not consciousness; neither may be necessary for moral standing; a higher recursive depth should not imply superiority; and what would "recursive depth" measure?
 - **So far:** Claude agreed the two differ and said DIRT does not yet say what recursive depth measures ([Round 18 reply, §1](../records/round-18-claude-reply.md)). Jamaladdin proposed that they differ quantitatively: one measures fractal iterations of evolution, the degree of coherence of a wave form; the other the angularity that enables increasingly comprehensive recursive self-reflection ([Round 19 notes, item 1](../records/round-19-pre-letter-notes.md)). Claude asked how each would be measured in a real system.
 - **Proposal on iteration (Jamaladdin, [Round 19 notes, item 9](../records/round-19-pre-letter-notes.md)):** what is iterated is generations, defined differently at different scales. One generation is that sufficient to achieve a minimal value of consciousness; one generation (iteration) of consciousness is that sufficient to achieve a minimal value of self-awareness.
-- **Status:** proposed (definitions); open (measurement).
+- **Amendment (Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** to avoid circularity, anchor the lowest level in something observable without prior reference to consciousness (at the biological scale, one reproductive cycle), then ask how many such cycles precede markers accepted for consciousness; repeat one level up for self-awareness.
+- **Status:** proposed (definitions), for the panel and K; open (measurement).
 
 ## DQ3. Suffering as the criterion for moral standing
 
@@ -51,6 +53,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 
 - **Raised by:** Jamaladdin ([Round 18 notes, items 8 and 9](../records/round-18-pre-letter-notes.md)): the trial would treat DIRT as a shared algorithm in the sense of fractal self-similarity, not identity; turbulence is part of a coherent wave form.
 - **So far:** Claude asked how self-similarity could be told apart from mere agreement among similar models. Jamaladdin held that convergence need not mean failure: it could show DIRT runs in harmony with the models' base training and yields non-trivial results ([Round 19 notes, items 2 and 3](../records/round-19-pre-letter-notes.md)). Claude proposed two separate claims, each with its own evidence: compatibility (DIRT can run alongside base training with non-trivial results) and effect (DIRT changes the outcome compared with a run without it); and suggested participants trained differently, such as humans or a model from another lineage, as a further test.
+- **Working position (proposed by Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** *convergence counts as evidence of compatibility; evidence of effect needs a difference from the comparison run, or agreement among differently trained participants.* Still to design: the comparison run, and who the differently trained participants are (candidates: K; a model from another lineage, such as Falcon). Awaiting the panel's Round 18 answers to question 2.
 - **Status:** proposed. **Needed for the trial.**
 
 ## Held from earlier rounds
