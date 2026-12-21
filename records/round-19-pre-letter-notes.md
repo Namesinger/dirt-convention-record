@@ -81,3 +81,11 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 10. **Jamaladdin accepts the keeper's amendments and the DQ5 working position.** The keeper had proposed: for DQ1, that values be the attractors that sustain and increase negentropy, with archetypes as their images (since an attractor alone is descriptive, and destructive cycles are attractors too); for DQ2, that the lowest level of iteration be anchored in something observable (at the biological scale, one reproductive cycle), to avoid circularity; and for DQ5, the working position below. Verbatim:
 
 > Yes, agree on all counts.
+
+## 21 December 2026, 12:27 America/Denver
+
+11. **Jamaladdin on Gemini's position, and on fixing criteria while the framework evolves.** Verbatim:
+
+> What reasons does Gemini cite for declining to reason from DIRT?  Given that we are already proposing running a "control" version, in what way does Gemini's proposal differ?  Generally I think it seems acceptable.  Does or could this imply two instances of Gemini?
+> As far as criteria being fixed in advance, we are talking about coordinating two semi-distinct threads, interweaving the (necessarily) evolving morality/ethics with the evolving negotiations.  Does it make sense to specify an iteration of the moral framework as the agreed basis?  Ideally I'd like to keep it as flexible as is practical.
+> Noted on discussion with K about her role.
