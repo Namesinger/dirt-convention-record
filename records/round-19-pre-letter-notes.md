@@ -21,3 +21,10 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 
 > One note about convergence: I'm not clear that is necessarily a failure mode.
 > It might for example suggest that DIRT training either effectively mirrors model training, or produces fractally similar results.  I'm not clear that either of these represents failure per se.
+
+## 21 December 2026, 09:17 America/Denver
+
+3. **Jamaladdin replies to the keeper on convergence.** The keeper had said that convergence also found in a comparison run would make the test uninformative ("it can't show that DIRT did anything"). Verbatim:
+
+> "What fails is the test: it can't show that DIRT did anything."
+> Disagree: it could show that DIRT can run in harmony with base training, and doing so, yield non-trivial results.  Even if this is also true in the base models not running DIRTy logic explicitly, that is a non-trivial, interesting result.  Conversely, a chorus of "yes-es" I think would be boring, trivial -- and I think we are already seeing that this is not the case.
