@@ -49,3 +49,20 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 > To borrow a phrase, "life is suffering."
 > Is "standing" binary?  Should it not, like suffering, and self-awareness, be scalar?  The question is how this applies in practice.
 > I suggest that in practice this raises the inherent value of some institutions, from human perspective, over others.  I do not suggest that we value any one human's suffering over another's.  I do suggest that quite aside from direct loss of life and human suffering in war, we value those institutions resonant with history, over those with less; and the more we project sentience and self awareness onto an institution -- a ship; the JFK Center; Mt. Fuji, or Hue City -- the more we tend to value it.
+
+## 21 December 2026, 09:47–09:48 America/Denver
+
+7. **Jamaladdin proposes a separate DIRT track.** Verbatim:
+
+> Note: some of this discussion I think belongs in a parallel discussion of DIRT and DIRTy morality and ethics.  Do you concur?  How should we handle links between these parallel threads?
+
+8. **Jamaladdin approves the keeper's proposal** (two tracks; one home per DIRT question in `dirt/open-questions.md` with an ID; links both ways; questions needed for the trial flagged; a separate cadence for DIRT letters). Verbatim:
+
+> I approve.
+
+## Cross-references to the DIRT track
+
+Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open-questions.md](../dirt/open-questions.md):
+- Round 18 notes, item 6 (K) → DQ1, DQ2
+- Round 18 notes, items 8 and 9 → DQ5
+- Round 19 notes, item 1 → DQ2; items 2 and 3 → DQ5; item 5 → DQ3; item 6 → DQ4

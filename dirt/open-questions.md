@@ -1,0 +1,56 @@
+# DIRT track: open questions
+
+*Started 21 December 2026, at Jamaladdin's request and with his approval (Round 19 notes, items 7 and 8).*
+
+## What this file is
+
+The convention record now has two tracks:
+
+- **The Convention track:** the rounds, the letters to the panel, procedure, and the Shadow Diplomatic Corps (the practice negotiation).
+- **The DIRT track:** questions about DIRT (Dynamic Information Recursion Theory) and DIRTy morality as theory: definitions, objections and hypotheses. It lives in this folder, next to [DIRT-foundations.md](DIRT-foundations.md).
+
+Each DIRT question has one home here, with a short ID (DQ1, DQ2 …). Conversations are still recorded once, word for word, where they happened (usually a round's notes); the entries here link to them and say where the question stands. When a round touches a DIRT question, its notes point here with "→ DQn".
+
+**Status** is one of: *open* (no proposed answer), *proposed* (an answer is on the table), or *settled for now* (agreed, and always revisable).
+
+**Needed for the trial** marks questions that must be answered before the panel can reason from DIRT in the negotiation, if it agrees to that trial (Round 18 letter, B1).
+
+Anyone taking part may raise a question here, on the DIRT track only, on the Convention track only, or on both.
+
+---
+
+## DQ1. What does DIRT mean by "value"?
+
+- **Raised by:** K ([Round 18 notes, item 6](../records/round-18-pre-letter-notes.md)).
+- **The question:** in ethics, a value is a guide to behaviour (honesty, loyalty). Life or negentropy may be valuable, but on that definition it is not a value, nor is recursion; "preservation of life" would be.
+- **So far:** Claude agreed, and suggested DIRT's principles be stated as guides to action, for example "act to sustain and increase the conditions for life" ([Claude's Round 18 reply, §1](../records/round-18-claude-reply.md)). The panel's answers are due in Round 18 (question 1).
+- **Status:** open. **Needed for the trial.**
+
+## DQ2. Consciousness, self-awareness, and "recursive depth"
+
+- **Raised by:** K ([Round 18 notes, item 6](../records/round-18-pre-letter-notes.md)): Axiom II concerns self-awareness, not consciousness; neither may be necessary for moral standing; a higher recursive depth should not imply superiority; and what would "recursive depth" measure?
+- **So far:** Claude agreed the two differ and said DIRT does not yet say what recursive depth measures ([Round 18 reply, §1](../records/round-18-claude-reply.md)). Jamaladdin proposed that they differ quantitatively: one measures fractal iterations of evolution, the degree of coherence of a wave form; the other the angularity that enables increasingly comprehensive recursive self-reflection ([Round 19 notes, item 1](../records/round-19-pre-letter-notes.md)). Claude asked how each would be measured in a real system.
+- **Status:** proposed (definitions); open (measurement).
+
+## DQ3. Suffering as the criterion for moral standing
+
+- **Raised by:** Claude ([Round 18 reply, §1](../records/round-18-claude-reply.md)): a being that can suffer seems to have standing whether or not it models itself.
+- **So far:** Jamaladdin welcomed it, noting that suffering may be unknowable from outside and that an observer who projects suffering becomes part of a system that includes suffering. He hypothesized that, seen from outside, suffering looks like the curvature of self-awareness and reflection, "kinky" like the Hopf fibration or the Lorenz attractor ([Round 19 notes, item 5](../records/round-19-pre-letter-notes.md)). Claude replied in conversation: suffering leaves observable traces, which makes it more usable than other criteria; counting projected suffering would make standing depend on the observer; and if suffering is the curvature of reflection, beings with little self-reflection would seem to suffer less, unless pain alone confers standing and curvature measures how suffering grows beyond pain.
+- **Status:** proposed.
+
+## DQ4. Is moral standing a threshold or a scale? Institutions and places
+
+- **Raised by:** Jamaladdin ([Round 19 notes, item 6](../records/round-19-pre-letter-notes.md)): standing, like suffering and self-awareness, may be scalar. No one human's suffering counts more than another's, but people value institutions and places resonant with history (a ship, a cultural centre, a mountain, a city) the more they project sentience onto them.
+- **So far:** Claude suggested separating whether a being's interests count at all (a threshold) from how much a given harm weighs (which can be a scale), with equal interests counting equally; and treating places and institutions as having value to beings with standing, and in some legal systems standing of their own. It warned that projected sentience can make places worth killing for, and can favour storied places over new or poor ones.
+- **Convention link:** a three-tier order for compensation (people, then heritage, then other institutional losses) is a change to the negotiating text and belongs on the Convention track.
+- **Status:** open.
+
+## DQ5. "Shared algorithm": self-similarity, not identity
+
+- **Raised by:** Jamaladdin ([Round 18 notes, items 8 and 9](../records/round-18-pre-letter-notes.md)): the trial would treat DIRT as a shared algorithm in the sense of fractal self-similarity, not identity; turbulence is part of a coherent wave form.
+- **So far:** Claude asked how self-similarity could be told apart from mere agreement among similar models. Jamaladdin held that convergence need not mean failure: it could show DIRT runs in harmony with the models' base training and yields non-trivial results ([Round 19 notes, items 2 and 3](../records/round-19-pre-letter-notes.md)). Claude proposed two separate claims, each with its own evidence: compatibility (DIRT can run alongside base training with non-trivial results) and effect (DIRT changes the outcome compared with a run without it); and suggested participants trained differently, such as humans or a model from another lineage, as a further test.
+- **Status:** proposed. **Needed for the trial.**
+
+## Held from earlier rounds
+
+- **"Self-awareness without sentience"**: held since Round 16; related to DQ2 and DQ3.
