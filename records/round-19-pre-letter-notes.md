@@ -113,3 +113,9 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 14. **Jamaladdin on observing real negotiations, and on consent from below.** Replying to the keeper's point that live negotiations cannot serve as a controlled baseline because they are confidential and unfinished, and its practical forms of consent from below. Verbatim:
 
 > We see real negotations, I submit -- just with significant lag in fine resolution.  A certain amount can be inferred from metadata; like who is meeting with whom, at least publicly; public statements, and what negotiations appear to be stalled.  In general I like the test of consent from below, if we do not define it in terms of absolute consensus but more in terms of general flow with acceptable turbulence.
+
+## 21 December 2026, 12:58–13:00 America/Denver
+
+15. **Jamaladdin asks for working principles v1, then for a clarification (DIRT track → DQ1).** "Yes please" (to the keeper's offer to draft DIRT working principles v1 for his review; the draft is with him and not yet in the record). Then, verbatim:
+
+> The distinction was made between a "good" and a "value."  Clarify this distinction please?
