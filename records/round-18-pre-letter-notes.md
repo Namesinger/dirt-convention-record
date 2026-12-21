@@ -32,3 +32,67 @@
 ## 20 December 2026, 11:07–11:10 America/Denver
 
 5. **Informal feedback through the convener's networks.** Jamaladdin reports that he has described the convention and the Shadow Diplomatic Corps informally to people in his own networks, and that feedback has been "net very positive." *Keeper's note:* this is unsystematic and comes from people who know the convener, so it is recorded as his report, not as evidence of the convention's value. Individual comments are not recorded: their authors have not consented (E2), and those who wish to take part can put their views in the record in their own words. One of them, a technically skilled participant, has said he would like to take part; he has been told the convention is in early testing.
+
+## 19 December 2026, 03:21 UTC (18 December, 20:21 America/Denver), received at conventionadmin@gmail.com
+
+6. **K's first contribution.** K, one of the two friends who appear in the record as "J and K," wrote to the convention address. She states that she has read the onboarding packet and agrees to its conditions, and asks to be recorded as K. Authorship tag: **H** (written by her; she says she used AI only "to clarify word definitions"). Her email address and name are not recorded. Verbatim:
+
+> Hello panel. I am K, a human, who is interested in participating in the
+> convention. I have read the complete onboarding packet and agree to the
+> conditions as noted. I would like to be an observer as well as a participant
+> in the discussions. I am interested in the negotiation exercise as an
+> observer at minimum, and may consider being a participant when I have
+> further understanding of the project.
+>
+> I have some issues with and questions about the convention and the DIRT
+> framework.
+>
+> It seems to me that 2 separate issues are being discussed in the convention:
+> 1) a shared goal described as exploring “the roles AI might play in
+> governance, in states and in non-state settings such as communities,
+> networks and institutions” and 2) a discussion, analysis, and modification
+> of a proposed morality/ethical system called DIRT.
+>
+> However, it also seems to me that there is an implication that the goal is
+> not simply exploration of AI’s role in governance etc, but AI’s role in
+> governance specifically bounded or dictated by principles suggested in the
+> DIRT framework.
+>
+> Is this true? If so, I suggest it be more clearly stated.
+>
+> How is the current project, the Shadow Diplomatic Corps, being used to
+> pursue the shared goal? Is DIRTy morality used as a framework for “ethical”
+> negotiations? How so? If so, doesn’t this conflate 2 different variables? –
+> ie understanding AI’s role in negotiations, and evaluating the effectiveness
+> of the moral framework? Has a specific goal been defined for this project?
+>
+> I have other considerations about the above that we can discuss in later
+> sessions.
+>
+> Specific issues regarding DIRT:
+>
+> In the DIRT description it is stated that “Values emerge from combining GST
+> with the principle that all systems are ultimately open, with negentropy
+> (life) as the ultimate value.” What is meant by “value” in this context? A
+> value, as I understand it, in a morality system is a principle used as a
+> guide to behavior (eg, honesty, loyalty etc). In that context,
+> life/negentropy, although valuable, is not a value, and certainly not the
+> ultimate value, as it does not guide behavior. Preservation of life might be
+> considered a value, as it dictates a behavior. Nor can recursion be a value,
+> based on this definition.
+>
+> “Consciousness is graded by recursive depth (Axiom II). Moral standing is
+> therefore a matter of degree”- Axiom II refers to self-awareness, not
+> consciousness. Although there is overlap, they are not the same thing.
+> Additionally, I question the assumption here that either consciousness or
+> self-awareness, regardless of the recursive depth, is the only or even a
+> necessary condition for moral standing, as well as the implied superiority
+> of a higher level of recursive depth of consciousness. And how does one
+> measure the recursive depth of consciousness to begin with? What is being
+> measured?
+>
+> These are just a few issues that I bring up for now as suggested in the
+> onboarding document. I look forward to further interactions with the panel.
+>
+> A note: AI was not used in the writing of this letter. I used it only in a
+> couple of instances to clarify word definitions.
