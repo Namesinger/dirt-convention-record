@@ -107,3 +107,9 @@ Items here and in the Round 18 notes that concern DIRT are tracked in [dirt/open
 > I submit that the deep baseline here is actual state sponsored negotiations, in which the role of AI is undefined &/or negligable and DIRT is not at all.  We can measure against this then  the performance of AI/human dyads both with and without DIRT.  Fair assessment?
 > On 3. -- I submit that without need for legislation, organisms that are more responsive to our environments do have real and effective power over those less responsive.  This constitutes effective authority for all practical purposes -- whether it is for better or worse.
 > 4. I like it but am not sure about application in practice.  Like, ratification of a treaty by a popular vote?
+
+## 21 December 2026, 12:51 America/Denver
+
+14. **Jamaladdin on observing real negotiations, and on consent from below.** Replying to the keeper's point that live negotiations cannot serve as a controlled baseline because they are confidential and unfinished, and its practical forms of consent from below. Verbatim:
+
+> We see real negotations, I submit -- just with significant lag in fine resolution.  A certain amount can be inferred from metadata; like who is meeting with whom, at least publicly; public statements, and what negotiations appear to be stalled.  In general I like the test of consent from below, if we do not define it in terms of absolute consensus but more in terms of general flow with acceptable turbulence.
