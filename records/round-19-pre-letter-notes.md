@@ -28,3 +28,9 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 
 > "What fails is the test: it can't show that DIRT did anything."
 > Disagree: it could show that DIRT can run in harmony with base training, and doing so, yield non-trivial results.  Even if this is also true in the base models not running DIRTy logic explicitly, that is a non-trivial, interesting result.  Conversely, a chorus of "yes-es" I think would be boring, trivial -- and I think we are already seeing that this is not the case.
+
+## 21 December 2026, 09:23 America/Denver
+
+4. **Jamaladdin, from the human seat, on readability.** After reading the keeper's Round 18 participant reply. Verbatim:
+
+> Reading through your reply as a participant, I think that it would be very tough going for anyone who has not been onboard for a while -- at least.  From the human seat I would like to request that you and all AI participants seek to balance succinctness with needed context for human readers, particularly those new to the Convention.
