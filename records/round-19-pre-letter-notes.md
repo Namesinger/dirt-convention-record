@@ -41,3 +41,11 @@ Letter: `letters/round-18-letter.txt`, commit d6cac31, SHA-256 95c5a34507fe524f6
 
 > Suffering as a criteria for having moral standard is interesting; I like it.  It has the disadvantage of being, arguably, definitionally unknowable to an observer -- e.g. an observer may project suffering where there is none -- which arguably is a form of suffering in itself; thereby becoming a participant in a system that includes suffering.
 > I hypothesize that from the outside, suffering looks like the curvature of self-awareness and reflection.  Suffering is kinky like the Hopf fibration; like the Lorentz attractor.
+
+## 21 December 2026, 09:44 America/Denver
+
+6. **Jamaladdin on scalar moral standing, and the value of institutions and places.** Replying to the keeper on suffering as a criterion. Verbatim:
+
+> To borrow a phrase, "life is suffering."
+> Is "standing" binary?  Should it not, like suffering, and self-awareness, be scalar?  The question is how this applies in practice.
+> I suggest that in practice this raises the inherent value of some institutions, from human perspective, over others.  I do not suggest that we value any one human's suffering over another's.  I do suggest that quite aside from direct loss of life and human suffering in war, we value those institutions resonant with history, over those with less; and the more we project sentience and self awareness onto an institution -- a ship; the JFK Center; Mt. Fuji, or Hue City -- the more we tend to value it.
