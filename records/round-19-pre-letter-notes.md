@@ -168,3 +168,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 - **Qwen:** Chrome, usual conversation. Pre-send check: last reply was Qwen's signed Round 18 reply. Hash verified; sent.
 - **Gemini:** Chrome, usual conversation. Pre-send check: last reply was Gemini's Round 18 reply. Hash verified before pasting; sent.
 - **K:** by email from conventionadmin@gmail.com, with a short covering note and links to the letter and the Round 18 plain-language guide, followed by the letter's full text.
+
+## 26 December 2026, 09:45 America/Denver
+
+21. **Jamaladdin on whose measurements count (DIRT track), and a proposed update on the Gulf.** Replying to the question the keeper added in its DIRT-track reply (whether DIRT's account of the observer makes the measures in DQ2 and DQ3 observer-relative, and whose measurements count). Verbatim:
+
+> Your question is interesting, non-trivial.  Why should anyone's measure's NOT count?  The question I think is how in practice to reconcile them.
+> I submit a link to a video article by Times of India that I propose as an update to the current situation in the Persian Gulf, if there is consensus.
+> https://www.youtube.com/watch?v=4pUoKiWblFQ
