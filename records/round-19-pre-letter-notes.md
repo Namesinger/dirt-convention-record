@@ -176,3 +176,7 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Your question is interesting, non-trivial.  Why should anyone's measure's NOT count?  The question I think is how in practice to reconcile them.
 > I submit a link to a video article by Times of India that I propose as an update to the current situation in the Persian Gulf, if there is consensus.
 > https://www.youtube.com/watch?v=4pUoKiWblFQ
+
+## 26 December 2026, 09:47–09:49 America/Denver
+
+22. **Jamaladdin supplies the video's transcript.** After the keeper reported that it could not open the video, Jamaladdin asked whether it could reach the transcript through the link ("Can you access the transcript through that link?"); it could not, and he then pasted the auto-generated transcript. The keeper entered a summary, with corroboration, as entry S1 of a new [public-signals log](public-signals-log.md). The transcript itself is not reproduced in the record (copyright).

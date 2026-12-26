@@ -62,6 +62,12 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Working position (proposed by Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** *convergence counts as evidence of compatibility; evidence of effect needs a difference from the comparison run, or agreement among differently trained participants.* Still to design: the comparison run, and who the differently trained participants are (candidates: K; a model from another lineage, such as Falcon). Awaiting the panel's Round 18 answers to question 2.
 - **Status:** proposed. **Needed for the trial.**
 
+## DQ6. Whose measurements count?
+
+- **Raised by:** Claude ([DIRT letter 1 reply, §6](../records/dirt-letter-1-claude-reply.md)): if every system includes an observer, are the measures in DQ2 and DQ3 always relative to an observer, and whose measurements count?
+- **So far:** Jamaladdin: "Why should anyone's measure's NOT count? The question I think is how in practice to reconcile them." ([Round 19 notes, item 21](../records/round-19-pre-letter-notes.md)). Claude suggested, in conversation, the practice used when instruments disagree: record each measurement with who took it, how and from where, and correct only differences that come from error, treating differences of position as information about the system.
+- **Status:** open.
+
 ## Held from earlier rounds
 
 - **"Self-awareness without sentience"**: held since Round 16; related to DQ2 and DQ3.
