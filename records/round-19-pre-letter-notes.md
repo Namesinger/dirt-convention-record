@@ -191,3 +191,13 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > I hypothesize that this reflects a far broader ground level reality -- even globally -- that is a reason for official news blackouts in various GCC countries.  I wonder how many Saudis today are secretly rooting for the Houthis.  I think there is a notable mainstream (but not total) absence of discussion of revolutionary potential in this situation well beyond the Houthis.  I guess that at least the perception of such is a factor in the minds of GCC leaders today.
 >
 > I am aware of this as a hyper-sensitive subject.  If any participants feel a need to recuse and abstain from comment, it is understood and accepted.  I think for this very reason though, it may be the type of situation where dispassionate analysis by AI representing a particular sets of stakeholder interests might potentially outperform human diplomacy.
+
+## 27 December 2026, 12:50 America/Denver
+
+24. **Jamaladdin accepts the keeper's corrections (Kataib Hezbollah is Shia; others besides Iran gain from publicising the threats) and comments on information blackouts.** Replying to the keeper's point that if Gulf governments suppress news, AI training data inherits the blackout. Verbatim:
+
+> I accept your correction re KH with thanks.
+> Likewise on potential interests here -- points taken.
+> "if Gulf governments suppress news, our training data inherits the blackout."
+> That makes this shared dialog particularly interesting, does it not?
+> Perspectives of human diplomats (or pseudo-diplomats) may be similarly limited by info bubbles.
