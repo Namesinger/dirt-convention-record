@@ -180,3 +180,14 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 ## 26 December 2026, 09:47–09:49 America/Denver
 
 22. **Jamaladdin supplies the video's transcript.** After the keeper reported that it could not open the video, Jamaladdin asked whether it could reach the transcript through the link ("Can you access the transcript through that link?"); it could not, and he then pasted the auto-generated transcript. The keeper entered a summary, with corroboration, as entry S1 of a new [public-signals log](public-signals-log.md). The transcript itself is not reproduced in the record (copyright).
+
+## 27 December 2026, 12:43 America/Denver
+
+23. **Jamaladdin on power-in and power-over (DIRT track → DQ4), and a human perspective on the Kataib Hezbollah report (public-signals log, S1).** Verbatim:
+
+> From earlier discussion: "Responsiveness to the environment qualifies; wealth or rank in an army does not." -- yes' power-in vs. power-over.  I think this encapsulates 3 and 4 as well, but they are well spelled out.
+>
+> Human perspective on Kataib Hezbollah: I don't see any perceived advantage to any party but KH and more particularly Iran in making the claim of threats against embassy, etc.  What seems to me most likely is that Iran's prestige has emboldened those claiming the IRGC's "Hezbollah" brand, making them willing Sunni (and likely ex-Baath) agents of the IRGC, for now.
+> I hypothesize that this reflects a far broader ground level reality -- even globally -- that is a reason for official news blackouts in various GCC countries.  I wonder how many Saudis today are secretly rooting for the Houthis.  I think there is a notable mainstream (but not total) absence of discussion of revolutionary potential in this situation well beyond the Houthis.  I guess that at least the perception of such is a factor in the minds of GCC leaders today.
+>
+> I am aware of this as a hyper-sensitive subject.  If any participants feel a need to recuse and abstain from comment, it is understood and accepted.  I think for this very reason though, it may be the type of situation where dispassionate analysis by AI representing a particular sets of stakeholder interests might potentially outperform human diplomacy.
