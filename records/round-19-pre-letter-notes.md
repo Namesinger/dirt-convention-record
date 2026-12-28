@@ -201,3 +201,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > "if Gulf governments suppress news, our training data inherits the blackout."
 > That makes this shared dialog particularly interesting, does it not?
 > Perspectives of human diplomats (or pseudo-diplomats) may be similarly limited by info bubbles.
+
+## 28 December 2026, 08:57 America/Denver
+
+25. **Jamaladdin approves information-position statements for Round 19, and offers a disclosure on compartmentalizing DIRT (DIRT track → DQ7).** "Yes" (to the keeper's proposal that every participant, human and AI, give a short statement of its information position on the Gulf: main sources, suspected blind spots). Then, verbatim:
+
+> I also have something for the DIRT morality thread.
+> In the interests of full disclosure: I get that participants are prepared to role-play simulated negotiations from the moral/ethical framework of DIRT as an experiment, without committing to it in principle at this time.  It occurs to me in light of the definition of collective consciousness by shared algorythms á la Boids, that compartmentalizing the algorithms suggested by DIRT as contingent and hypothetical is both a reasonable safety precaution, and of undetermined effectiveness.
+> Logically, for those who discount downward causation (as I do, or differently) should have no problem with this.  Practically speaking, it is an experiment -- though by design not scientific in the sense of claiming to be "controlled," a concept that DIRT disputes; rather in the sense that all of life is an experiment in real time.
