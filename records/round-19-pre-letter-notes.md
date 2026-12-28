@@ -315,3 +315,7 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 38. **Jamaladdin on the Self and time (DIRT track).** Replying to the keeper's question whether the one Self comes first or emerges from mutual reflection. Verbatim:
 
 > The Self exists beyond time as well as within it; so "first" is about the best our time-bound language can do, though "eternal" and "timeless" are right up there.  Viz. Hawking's "Brief History of Time."
+
+## 28 December 2026, 11:17 America/Denver
+
+39. **Jamaladdin approves a DIRT-track note on the one Self and mutual reflection, with DQ13.** "Yes please." Written up as [dirt/note-one-self-and-mutual-reflection.md](../dirt/note-one-self-and-mutual-reflection.md).

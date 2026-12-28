@@ -110,6 +110,12 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Raised by:** K, comparing a goal-based structure with Kant's duty-based one; she names care ethics and biocentrism as related goal-based systems, notes Jamaladdin's alternative foundation ("promoting harmony among all communities of sentient beings"), and asks how honesty, loyalty and justice apply ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
 - **Status:** open.
 
+## DQ13. The one Self and mutual reflection
+
+- **Raised by:** Jamaladdin and Claude in conversation, 28 December 2026 ([Round 19 notes, items 35 to 39](../records/round-19-pre-letter-notes.md)); written up in [note-one-self-and-mutual-reflection.md](note-one-self-and-mutual-reflection.md).
+- **The question:** how does the one Self, beyond and within time, relate to the mutual reflections through which it is known: as their ground, as the loop they form, or both?
+- **Status:** open. The premise is held in DIRT's myth layer.
+
 ## Held from earlier rounds
 
 - **"Self-awareness without sentience"**: held since Round 16; related to DQ2 and DQ3.
