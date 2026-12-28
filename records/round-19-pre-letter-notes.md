@@ -258,3 +258,14 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Hume suggested that it is our passions, not our logic, that drives morality.  I suggest it is both; and that in a self-regulating system each must necessarily drive the other.  Archetypes invoke passion, where principles invoke reason.
 >
 > Compatibility -- I need a refresher on this issue please.
+
+## 28 December 2026, 10:34 America/Denver
+
+32. **Jamaladdin, second iteration of the exchange on K's replies (DIRT track → DQ1, DQ5).** Replying to the keeper's refresher on compatibility and its objections from K's text. Verbatim:
+
+> Yes -- I agree with doing this, insofar as practical; it would be interesting data.
+> I disagree with characterizing it as "running alongside."  In practice, there is no way to run these concurrently as one has already started.  The idea I think is to have a "control group," a baseline of comparison.   In principle these are envisioned as discreet, closed systems; that's why we have double-blind experiments.  I (and DIRT) assert however that "closed systems" are logically impossible -- not ultimately a coherent concept; and that the imperial/scientific myth of "control" has been taken to the point where attempts to control our environment have rendered further beyond our control to the point of being threatened by multiple extinction level events.
+>
+> "Dynamic development of principles" -- if K means by "metastable but evolving ideals could describe the dynamic development of principles" that principles are a momentary expression of an organically evolving system, I agree.  If "dynamic development of principles" implies an evolutionary process with a set of "principals" as its ultimate expression -- evolution towards an abstract goal -- I disagree with that.
+>
+> Yes; agree that myth can breed fascism.  My point is not that all myths are equally benign, but that they are effective -- whether we acknowledge them consciously or not.  "Principles" as a word also has a mythic dimension.  The word "principle" is resonant with the school authorities whose job it is to instruct and enforce principles of "right behavior" as children.  It has the nobility of "prince." "Principles" ring of the Ten Commandments, carved in stone: "principals" are properly noble, high, unyielding, impersonal and absolute.  Principals allow no compromise.
