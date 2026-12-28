@@ -286,3 +286,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > How does K suggest that we apply the idea of life containing suffering, in practice?
 > I see perceiving valence as being a criteria for where in reality we do begin to project life onto systems.  In this sense DIRT is less proposing new definitions for consciousness/moral status here than pointing to the ones I believe we already use in practice.
 > Please synthesize a harmonized version of my and K
+
+## 28 December 2026, 10:58 America/Denver
+
+35. **Jamaladdin approves the keeper's synthesis of his and K's positions for sending to K, with one change, and raises two kinds of moral standing (DIRT track → DQ4).** Verbatim:
+
+> Agree with one change: I want K to hear my observation that the necessary consequence of her idea that any ranking of moral standing is random risks eliminating morality altogether.  I wonder though if we need to distinguish between two types of moral standing; or if they are in fact aspects of the same thing.  These are moral standing in terms of capable of suffering; and moral standing in terms of our willingness to cause suffering to others on whom we project sentience.
+> If we accept the premise of one true Self, and all others being projections of that Self, then experiencing and causing suffering are truly two sides of the same coin.
