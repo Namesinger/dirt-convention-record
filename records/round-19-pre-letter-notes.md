@@ -269,3 +269,12 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > "Dynamic development of principles" -- if K means by "metastable but evolving ideals could describe the dynamic development of principles" that principles are a momentary expression of an organically evolving system, I agree.  If "dynamic development of principles" implies an evolutionary process with a set of "principals" as its ultimate expression -- evolution towards an abstract goal -- I disagree with that.
 >
 > Yes; agree that myth can breed fascism.  My point is not that all myths are equally benign, but that they are effective -- whether we acknowledge them consciously or not.  "Principles" as a word also has a mythic dimension.  The word "principle" is resonant with the school authorities whose job it is to instruct and enforce principles of "right behavior" as children.  It has the nobility of "prince." "Principles" ring of the Ten Commandments, carved in stone: "principals" are properly noble, high, unyielding, impersonal and absolute.  Principals allow no compromise.
+
+## 28 December 2026, 10:42 America/Denver
+
+33. **Jamaladdin, third iteration of the exchange on K's replies (DIRT track → DQ1, DQ12).** Replying to the keeper's objections (K's "desired outcome" formulation; destination or direction; Jung's archetypes as inherited and unchanging). Verbatim:
+
+> "preservation of life good, suffering bad" is not coherent with the degree that life is suffering; I think in practice this creates insoluble moral dilemmas.
+> Yes: is a "desired outcome" a destination, or a direction?  I like the latter.
+> I challenge the idea that Jung saw archetypes as immutable rather than dynamic; inherited, yes.
+> I'm unclear on the distinction K is making (I think) between "principals" and "values."
