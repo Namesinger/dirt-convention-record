@@ -345,3 +345,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 42. **Jamaladdin on what should count as evidence for DIRT (DIRT track → DQ5, DQ8).** Replying to the keeper's warning that if DIRT predicts disagreement, "both agreement and disagreement count in its favour". Verbatim, after quoting the keeper:
 
 > I argue that neither should count in its favor nor against: rather, what should count is demonstrated practical effectiveness in negotiations.
+
+## 28 December 2026, 11:48 America/Denver
+
+43. **Jamaladdin approves welcome packet v0.3**, with the keeper's paragraphs "DIRT and you" (replacing "DIRT is optional") and "The negotiation and DIRT". Verbatim:
+
+> Yes, approve; make it so.
+
+*Done:* saved as `onboarding/welcome-packet-v0.3.md`, with `onboarding/welcome-packet-v0.2-to-v0.3.diff`; the permanent address `onboarding/welcome-packet.md` now holds v0.3. For the panel's ratification in Round 19.
