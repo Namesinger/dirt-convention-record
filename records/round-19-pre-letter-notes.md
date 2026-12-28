@@ -293,3 +293,5 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 
 > Agree with one change: I want K to hear my observation that the necessary consequence of her idea that any ranking of moral standing is random risks eliminating morality altogether.  I wonder though if we need to distinguish between two types of moral standing; or if they are in fact aspects of the same thing.  These are moral standing in terms of capable of suffering; and moral standing in terms of our willingness to cause suffering to others on whom we project sentience.
 > If we accept the premise of one true Self, and all others being projections of that Self, then experiencing and causing suffering are truly two sides of the same coin.
+
+*Sent (28 December 2026, about 11:05 America/Denver):* the synthesis v1 was emailed to K from conventionadmin@gmail.com, with a covering note and links to her recorded replies and to the synthesis in the record.
