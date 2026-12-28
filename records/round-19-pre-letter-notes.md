@@ -339,3 +339,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > How about instead: panelists are free individually to consider the negotiations a test of DIRT or not.  Those who decline to reason even hypothetically as a test of DIRTy morality should not participate in that thread of shadow diplomacy, but may still participate in the "baseline," non-DIRT negotiations.
 >
 > Does this work?  Improvements?
+
+## 28 December 2026, 11:47 America/Denver
+
+42. **Jamaladdin on what should count as evidence for DIRT (DIRT track → DQ5, DQ8).** Replying to the keeper's warning that if DIRT predicts disagreement, "both agreement and disagreement count in its favour". Verbatim, after quoting the keeper:
+
+> I argue that neither should count in its favor nor against: rather, what should count is demonstrated practical effectiveness in negotiations.

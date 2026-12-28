@@ -88,6 +88,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 ## DQ8. What would show DIRT to be wrong?
 
 - **Raised by:** ChatGPT, DeepSeek and Gemini; Qwen in the form "how does DIRT formally encode its own revisability?" ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
+- **Jamaladdin ([Round 19 notes, item 42](../records/round-19-pre-letter-notes.md)):** neither agreement nor disagreement with DIRT should count for or against it; what should count is demonstrated practical effectiveness in negotiations.
 - **Status:** open.
 
 ## DQ9. How do DIRT's descriptive claims relate to its moral claims?
