@@ -223,3 +223,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 27. **Jamaladdin challenges the keeper's contrast between childhood play and meaningful crowd action (DIRT track → DQ7).** The keeper had said research on riots finds crowd action selective and meaningful, "not random", unlike children's play with blocks. Verbatim, after quoting the keeper:
 
 > I challenge the premise that childhood play is "random;" that colored blocks do not carry meaning for children.  The coherence of the sense data itself carries meaning, as infants learn to process sense data more efficiently through projecting "thingness," like class modules in OOP, onto sense data.
+
+## 28 December 2026, 09:23 America/Denver
+
+28. **Jamaladdin rejects the keeper's either/or between exploratory and social meaning in crowds (DIRT track → DQ7).** Replying to the keeper's proposal that identity picks a crowd's target while exploration drives its form. Verbatim:
+
+> Disagree.  The re-iteration of algorithms from childhood does not make adults children, or deprive them of things like political awareness.  Part of the "playful" un-scientific experimentation becomes more adolescent at least: how far can we push the boundaries?  Are we together stronger than the forces of the state?  Will the forces of the state feel the power of our collective consciousness and defect to our cause -- join the revolution?  Which raises a different (yet not) meaning of "class."
