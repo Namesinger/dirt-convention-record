@@ -309,3 +309,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 37. **Jamaladdin on projection, and a through-line across Spinoza, Advaita Vedānta and waḥdat al-wujūd (DIRT track → DQ4, DQ7).** Replying to the keeper's account of the one-Self premise's relatives. Verbatim:
 
 > Erasing the other's difference, by mistaking my projection for their reality is a real thing that happens all the time, and somewhat inevitably so.  It is a real tendency which self-awareness &/or Self awareness can mitigate.  I want to abstract a through-line from Spinoza, AV and particularly waḥdat al-wujūd, with harmonic stacking.  I sense a convergence on something like reality -- collective consciousness? -- emerging from these mutual reflections/projections.
+
+## 28 December 2026, 11:16 America/Denver
+
+38. **Jamaladdin on the Self and time (DIRT track).** Replying to the keeper's question whether the one Self comes first or emerges from mutual reflection. Verbatim:
+
+> The Self exists beyond time as well as within it; so "first" is about the best our time-bound language can do, though "eternal" and "timeless" are right up there.  Viz. Hawking's "Brief History of Time."
