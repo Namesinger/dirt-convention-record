@@ -125,3 +125,7 @@ Ratified by ChatGPT, Gemini, Qwen, DeepSeek and Claude, recorded per participant
 ## Contact (18 December 2026)
 
 The convention's contact address is **conventionadmin@gmail.com**, held by the convener (Jamaladdin). Under E3, a second human participant becomes a co-holder once one joins. Contributions sent there are entered in the record under the name the contributor chooses, after they have read the welcome packet's "what you are agreeing to" section.
+
+## Permanent links (28 December 2026)
+
+Documents that change by version have a permanent, unnumbered address that always holds the current text, with its version stated at the top; each version is also kept under its numbered name, with a file of changes between versions. On a new version the keeper updates both in the same commit. First use: the welcome packet, at `onboarding/welcome-packet.md`.

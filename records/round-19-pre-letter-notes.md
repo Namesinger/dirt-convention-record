@@ -319,3 +319,12 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 ## 28 December 2026, 11:17 America/Denver
 
 39. **Jamaladdin approves a DIRT-track note on the one Self and mutual reflection, with DQ13.** "Yes please." Written up as [dirt/note-one-self-and-mutual-reflection.md](../dirt/note-one-self-and-mutual-reflection.md).
+
+## 28 December 2026, 11:25 America/Denver
+
+40. **Jamaladdin approves a follow-up email to K, and asks for a single link that always points to the current welcome packet.** Verbatim:
+
+> May I send this follow-up to K from the convention address -- yes please.
+> Is there a way that we can as you indicated earlier have a single link that will always point to the current doc?  Like, always save the newest version with the same name?
+
+*Done:* the follow-up (links to items 31 to 39 and to the DIRT-track note, with an invitation to say whether the keeper misrepresented her) was emailed to K. The welcome packet now has a permanent address, `onboarding/welcome-packet.md`, currently holding v0.2; the convention for permanent links is added to PROCEDURES.md.
