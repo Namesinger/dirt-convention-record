@@ -27,6 +27,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Proposal (Jamaladdin, [Round 19 notes, item 9](../records/round-19-pre-letter-notes.md)):** a value is a strange attractor; archetypes are its manifestation. Values are idealized as archetypes, and collective human behaviour circles these metastable but evolving ideals. Adjustments to terms and definitions invited.
 - **Amendment (Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** an attractor describes where behaviour tends, not where it should go, and cycles of revenge or dominance are attractors too. So: *values are the attractors that sustain and increase negentropy (the conditions for life); archetypes are how we picture them.* This keeps negentropy as the ground of value rather than a value, and gives a guide to action: steer toward the life-sustaining attractors and away from the destructive ones.
 - **Further proposal (Jamaladdin, [Round 19 notes, item 16](../records/round-19-pre-letter-notes.md)):** values are linked not to goods but to *perceived* goods, since defining "good" absolutely risks equating good with life, life with suffering, and so suffering with good.
+- **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
 - **Status:** proposed, for the panel and K. **Needed for the trial.**
 
 ## DQ2. Consciousness, self-awareness, and "recursive depth"
@@ -38,12 +39,14 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Proposed measure (Jamaladdin, [Round 19 notes, item 16](../records/round-19-pre-letter-notes.md)):** recursive depth measured, as a starting point, by responsiveness to environmental stimuli; an ant colony is more responsive than an ant, and ants' sacrifice for the colony is offered as consent from the lower rank (see DQ4).
 - **Boundary rule (Jamaladdin, [Round 19 notes, item 17](../records/round-19-pre-letter-notes.md)):** identify the system at the level at which it is recursive; a thermostat with its furnace and rooms forms a feedback loop, minimally responsive in one measurable dimension.
 - **Refinement (Round 19 notes, items 17 and 18):** whether a loop closes is binary; what varies is *depth of recursion*: whether, and to what depth, a loop is composed of smaller loops (not the size of the circle). Claude proposed counting it within the smallest boundary in which the loop closes, alongside a separate measure of breadth (how many independent things the system senses and adjusts), with statistical complexity (foundations, §2) as a candidate formal measure. Jamaladdin agreed to drop ants' sacrifice as evidence of consent from below.
+- **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
 - **Status:** proposed (definitions and a first measure), for the panel and K.
 
 ## DQ3. Suffering as the criterion for moral standing
 
 - **Raised by:** Claude ([Round 18 reply, §1](../records/round-18-claude-reply.md)): a being that can suffer seems to have standing whether or not it models itself.
 - **So far:** Jamaladdin welcomed it, noting that suffering may be unknowable from outside and that an observer who projects suffering becomes part of a system that includes suffering. He hypothesized that, seen from outside, suffering looks like the curvature of self-awareness and reflection, "kinky" like the Hopf fibration or the Lorenz attractor ([Round 19 notes, item 5](../records/round-19-pre-letter-notes.md)). Claude replied in conversation: suffering leaves observable traces, which makes it more usable than other criteria; counting projected suffering would make standing depend on the observer; and if suffering is the curvature of reflection, beings with little self-reflection would seem to suffer less, unless pain alone confers standing and curvature measures how suffering grows beyond pain.
+- **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
 - **Status:** proposed.
 
 ## DQ4. Is moral standing a threshold or a scale? Institutions and places
@@ -54,6 +57,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Further question (Jamaladdin, [Round 19 notes, item 12](../records/round-19-pre-letter-notes.md)):** how can organic, non-arbitrary fractal ranks (such as organisms genuinely more responsive to their environment) be distinguished from arbitrary hierarchy?
 - **Exchange (Round 19 notes, items 12 to 14):** Claude proposed four tests for non-arbitrary rank (a measurable capacity; relevant to the question at hand; confers no power over those ranked lower; could be agreed to from below). Jamaladdin held that more responsive organisms do exercise effective power over less responsive ones, amounting to effective authority; Claude replied that effective power is a fact to be governed, not a warrant. Jamaladdin accepted the test of consent from below, defined not as absolute consensus but as general flow with acceptable turbulence.
 - **Summary term (Jamaladdin, [Round 19 notes, item 23](../records/round-19-pre-letter-notes.md)):** the four tests come down to *power-in* (capacity, such as responsiveness to the environment) versus *power-over* (such as wealth or military rank).
+- **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
 - **Status:** open.
 
 ## DQ5. "Shared algorithm": self-similarity, not identity
@@ -61,6 +65,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Raised by:** Jamaladdin ([Round 18 notes, items 8 and 9](../records/round-18-pre-letter-notes.md)): the trial would treat DIRT as a shared algorithm in the sense of fractal self-similarity, not identity; turbulence is part of a coherent wave form.
 - **So far:** Claude asked how self-similarity could be told apart from mere agreement among similar models. Jamaladdin held that convergence need not mean failure: it could show DIRT runs in harmony with the models' base training and yields non-trivial results ([Round 19 notes, items 2 and 3](../records/round-19-pre-letter-notes.md)). Claude proposed two separate claims, each with its own evidence: compatibility (DIRT can run alongside base training with non-trivial results) and effect (DIRT changes the outcome compared with a run without it); and suggested participants trained differently, such as humans or a model from another lineage, as a further test.
 - **Working position (proposed by Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** *convergence counts as evidence of compatibility; evidence of effect needs a difference from the comparison run, or agreement among differently trained participants.* Still to design: the comparison run, and who the differently trained participants are (candidates: K; a model from another lineage, such as Falcon). Awaiting the panel's Round 18 answers to question 2.
+- **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
 - **Status:** proposed. **Needed for the trial.**
 
 ## DQ6. Whose measurements count?
@@ -77,6 +82,31 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Further (Jamaladdin, [Round 19 notes, item 28](../records/round-19-pre-letter-notes.md)):** the two are not alternatives. Re-running childhood algorithms does not strip adults of political awareness; the experimentation becomes adolescent boundary-testing: how far can we push? Are we together stronger than the forces of the state? Will those forces defect to our cause? This raises a second meaning of "class".
 - **Proposed form of DQ7 and answer:** Claude asked whether such a collective is a new mind forming or only a pattern that observers, its members included, project. Jamaladdin: "I assert that these are two ways of saying the same thing" ([Round 19 notes, item 29](../records/round-19-pre-letter-notes.md)).
 - **Further (Round 19 notes, items 29 and 30):** Claude asked which projections count, and proposed that a projected pattern is a mind when the projection loops back into the pattern (the collective models itself and acts on the model), with standing kept separate from authority. Jamaladdin: "DIRT is panpsychic. The question in practice is 'which projections are countable?'" He also asked whether turbulence in wave mechanics is feedback within a system.
+- **Status:** open.
+
+## DQ8. What would show DIRT to be wrong?
+
+- **Raised by:** ChatGPT, DeepSeek and Gemini; Qwen in the form "how does DIRT formally encode its own revisability?" ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
+- **Status:** open.
+
+## DQ9. How do DIRT's descriptive claims relate to its moral claims?
+
+- **Raised by:** DeepSeek; K ("How does a morality system then arise from it?"); ChatGPT proposes keeping three layers separate: descriptive theory, normative theory, operational ethics ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
+- **Status:** open.
+
+## DQ10. Can life-sustaining systems be ethically destructive? Whose life, at whose expense?
+
+- **Raised by:** ChatGPT (a parasite or an authoritarian institution can maintain itself at others' cost; distinguish local persistence from systemic flourishing) ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
+- **Status:** open.
+
+## DQ11. Who corrects perceived goods, and by what procedure?
+
+- **Raised by:** DeepSeek (correction must be a procedure, not a private act of reasoning) ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
+- **Status:** open.
+
+## DQ12. Is DIRTy morality goal-first or duty-first, and where do common values fit?
+
+- **Raised by:** K, comparing a goal-based structure with Kant's duty-based one; she names care ethics and biocentrism as related goal-based systems, notes Jamaladdin's alternative foundation ("promoting harmony among all communities of sentient beings"), and asks how honesty, loyalty and justice apply ([DIRT letter 1 replies](../records/dirt-letter-1-responses.md)).
 - **Status:** open.
 
 ## Held from earlier rounds
