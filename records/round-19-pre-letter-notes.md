@@ -303,3 +303,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > My position is not that others are "the projection of my Self" -- my Self, capitalized, is not coherent.  The Self, as am I -- as distinct from my projection of myself, and others' projections of my self.  This leaves room for one at not bottom, but maybe at being two ramifications of the Self doesn't mean the same in subjective experience, entirely -- more in sharing a common denominator.
 
 *Keeper's note:* the synthesis sent to K uses Jamaladdin's own wording from item 35 ("the premise of one true Self, with all others its projections"), not the keeper's misparaphrase, so it needs no correction.
+
+## 28 December 2026, 11:12 America/Denver
+
+37. **Jamaladdin on projection, and a through-line across Spinoza, Advaita Vedānta and waḥdat al-wujūd (DIRT track → DQ4, DQ7).** Replying to the keeper's account of the one-Self premise's relatives. Verbatim:
+
+> Erasing the other's difference, by mistaking my projection for their reality is a real thing that happens all the time, and somewhat inevitably so.  It is a real tendency which self-awareness &/or Self awareness can mitigate.  I want to abstract a through-line from Spinoza, AV and particularly waḥdat al-wujūd, with harmonic stacking.  I sense a convergence on something like reality -- collective consciousness? -- emerging from these mutual reflections/projections.
