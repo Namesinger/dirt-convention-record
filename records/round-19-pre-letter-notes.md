@@ -328,3 +328,14 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Is there a way that we can as you indicated earlier have a single link that will always point to the current doc?  Like, always save the newest version with the same name?
 
 *Done:* the follow-up (links to items 31 to 39 and to the DIRT-track note, with an invitation to say whether the keeper misrepresented her) was emailed to K. The welcome packet now has a permanent address, `onboarding/welcome-packet.md`, currently holding v0.2; the convention for permanent links is added to PROCEDURES.md.
+
+## 28 December 2026, 11:44 America/Denver
+
+41. **Jamaladdin on the welcome packet v0.3 draft's "DIRT is optional", and the negotiation's relation to DIRT.** Verbatim:
+
+> "DIRT is optional" needs some unpacking.  DIRT claims to be a valid description of the Universe, amongst other things.  To the degree that this may be true, then DIRT in/as reality is non-optional.  Otherwise and nothwithstanding, DIRT is in fact a real theoretical framework, and is really being tested as an aspect of this convention.  In these senses also it is non-optional.  Agreement with DIRT would be non-optional except that insofar as DIRT describes turbulence as a feature of the system, disagreement is effectively already co-opted, predicted by DIRT as a necessary, self-limiting feature.
+>
+> "The negotiation is not a test of DIRT, unless the panel agrees to make it one."
+> How about instead: panelists are free individually to consider the negotiations a test of DIRT or not.  Those who decline to reason even hypothetically as a test of DIRTy morality should not participate in that thread of shadow diplomacy, but may still participate in the "baseline," non-DIRT negotiations.
+>
+> Does this work?  Improvements?
