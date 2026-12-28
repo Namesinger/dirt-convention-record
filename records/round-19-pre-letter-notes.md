@@ -235,3 +235,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 29. **Jamaladdin on minds and projected patterns (DIRT track → DQ7).** Replying to the keeper's question whether a collective that discovers its own power by testing boundaries is "a new mind forming, or only a new pattern that observers, its members included, project". Verbatim, after quoting the keeper:
 
 > I assert that these are two ways of saying the same thing.
+
+## 28 December 2026, 09:29 America/Denver
+
+30. **Jamaladdin: DIRT is panpsychic; and turbulence as feedback (DIRT track → DQ2, DQ7).** Replying to the keeper's question "which projections count?" and its proposed criterion (a projected pattern is a mind when the projection loops back into the pattern). Verbatim, after quoting the keeper:
+
+> DIRT is panpsychic.  The question in practice is "which projections are countable?"
+> On that note while we have discussed bio-feedback in ecosystems as information from communities, it occurs to me that more broadly turbulence in wave mechanics is feedback within a system -- no?
