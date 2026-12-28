@@ -229,3 +229,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 28. **Jamaladdin rejects the keeper's either/or between exploratory and social meaning in crowds (DIRT track → DQ7).** Replying to the keeper's proposal that identity picks a crowd's target while exploration drives its form. Verbatim:
 
 > Disagree.  The re-iteration of algorithms from childhood does not make adults children, or deprive them of things like political awareness.  Part of the "playful" un-scientific experimentation becomes more adolescent at least: how far can we push the boundaries?  Are we together stronger than the forces of the state?  Will the forces of the state feel the power of our collective consciousness and defect to our cause -- join the revolution?  Which raises a different (yet not) meaning of "class."
+
+## 28 December 2026, 09:25 America/Denver
+
+29. **Jamaladdin on minds and projected patterns (DIRT track → DQ7).** Replying to the keeper's question whether a collective that discovers its own power by testing boundaries is "a new mind forming, or only a new pattern that observers, its members included, project". Verbatim, after quoting the keeper:
+
+> I assert that these are two ways of saying the same thing.
