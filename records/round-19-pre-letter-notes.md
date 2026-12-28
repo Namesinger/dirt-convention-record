@@ -242,3 +242,19 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 
 > DIRT is panpsychic.  The question in practice is "which projections are countable?"
 > On that note while we have discussed bio-feedback in ecosystems as information from communities, it occurs to me that more broadly turbulence in wave mechanics is feedback within a system -- no?
+
+## 28 December 2026, 10:12 America/Denver
+
+31. **Jamaladdin answers K's DIRT-letter replies (DIRT track → DQ1, DQ3, DQ4, DQ5, DQ12), and proposes an iterated exchange.** He proposes to answer K's arguments as the keeper summarized them, with the keeper then raising objections based on K's written positions, for a few iterations. *Keeper's note:* in that exchange the keeper argues from K's text; it does not speak for K, who may correct or disown any of it. Verbatim:
+
+> I propose to address K's arguments as you have summarized them here, then have you offer objections based on K's written positions, through a few iterations.
+>
+> Value: I think that in when K says "principles" she has in mind a fixed logical framework in language.  I suggest that any actual such set of principles -- for example, Christian morality -- is in fact an organic and evolving -- that is, living thing.  DIRT affirms the requirement for both mathic and mythic elements of theory.  DIRT's principles are evolving yet clearly stated in terms of promoting harmony between all communities of sentient beings, interpreted through the lens of wave mechanics.  I think that identifying archetypes as the super-verbal, mythic expression of cultural values helps to retain the idea of a living, evolving system better than "principals" alone.  Without responsiveness to environmental stimuli, principals as fixed structures are liable to crystallize into dogma, and dogma to devolve into fascism and war in the name of "principals."
+>
+> Suffering:  Why is valence not a useful threshold?  Does she propose any better threshold for consciousness?  I think that in practice what leads us to project consciousness onto a system is observing reaction to stimuli.
+>
+> If it is true that any/all rankings of moral standing are necessarily arbitrary, then we dismiss the whole concept of morality.  In the words of David Hume, "It is not contrary to reason to prefer the destruction of the whole world to the scratching of my finger."
+> We disagree: it is reasonable to prefer an evolving harmony amongst all communities of sentient beings, to the alternatives.
+> Hume suggested that it is our passions, not our logic, that drives morality.  I suggest it is both; and that in a self-regulating system each must necessarily drive the other.  Archetypes invoke passion, where principles invoke reason.
+>
+> Compatibility -- I need a refresher on this issue please.
