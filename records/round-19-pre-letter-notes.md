@@ -295,3 +295,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > If we accept the premise of one true Self, and all others being projections of that Self, then experiencing and causing suffering are truly two sides of the same coin.
 
 *Sent (28 December 2026, about 11:05 America/Denver):* the synthesis v1 was emailed to K from conventionadmin@gmail.com, with a covering note and links to her recorded replies and to the synthesis in the record.
+
+## 28 December 2026, 11:06 America/Denver
+
+36. **Jamaladdin corrects the keeper's reading of the one-Self premise (DIRT track → DQ4).** The keeper had paraphrased the premise as others being "projections of my Self". Verbatim:
+
+> My position is not that others are "the projection of my Self" -- my Self, capitalized, is not coherent.  The Self, as am I -- as distinct from my projection of myself, and others' projections of my self.  This leaves room for one at not bottom, but maybe at being two ramifications of the Self doesn't mean the same in subjective experience, entirely -- more in sharing a common denominator.
+
+*Keeper's note:* the synthesis sent to K uses Jamaladdin's own wording from item 35 ("the premise of one true Self, with all others its projections"), not the keeper's misparaphrase, so it needs no correction.
