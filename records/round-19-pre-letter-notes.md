@@ -464,3 +464,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > 2. I reject the idea that all parties have equal moral standing, in either sense; and assert that moral standing to qualify as victim is also moral standing to qualify as oppressor.  If we begin by assuming that all parties have equal moral standing, we dispense with morality entirely.  The practical question then becomes: how do we define and measure moral standing?  I argue that it be defined in scalar terms.  For example, one dimension to being a stakeholder in the Persian Gulf crisis is the number of recursive loops between a sentient being and the issue.  For example in terms of depth of recursion through physical proximity alone, arguably marine wildlife are collectively the greatest stakeholders.
 > 3. Yes
 > 4. Yes
+
+## 29 December 2026, 10:03 America/Denver
+
+59. **Jamaladdin on collectives and "each counts for one", and on insurance as governance (DIRT track → DQ4, DQ7).** Replying to the keeper's case for equal standing with scalar stake, and its proposed P10 ("weigh stakes by depth of entanglement"). Verbatim:
+
+> The utilitarian rule that "each counts for one" breaks down at the projection of "systemness" -- oneness -- onto a set of sentient members, as I do onto my neurons.  Are my neurons individually sentient?  In terms of reactivity to environment, arguably so, if minimally.  Yet I argue that I, as a collective, have greater moral standing than any  single neuron has.  By utilitarian logic, "one nation" does count for more than "one citizen" -- hence fascism.  I propose this as a problem, and invite solutions.
+> I'm not sure that "worth," as something determined by markets, has a direct place in a discussion of sentience and morality.  However in practical terms I think the concept of worth as determined by markets points to an organic role of insurers and insurance markets as a self-restricting limit on capitalism and an aspect of non-state governance.
