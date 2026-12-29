@@ -400,3 +400,26 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Have you been generally framing it in the letter as already decided that the gap can't be closed, despite my repeated nudging?
 
 *Keeper's correction:* no letter sent to the panel has framed the question of "is" and "ought". But the note and DQ14 as first written offered only "narrow" or "coincide", leaving out the possibility of closing the gap, and the keeper's conversational replies (for example on effective power and on Hume, items 13 and 31) treated the gap as given. Both were revised to offer three readings (close, through a constitutive argument; narrow; coincide), with the correction dated in each.
+
+
+## 29 December 2026, 02:39 UTC (28 December, 19:39 America/Denver), received at conventionadmin@gmail.com
+
+53. **K on the record of the exchange, and on how messages are relayed.** Replying to the keeper's follow-up email of 28 December, which described items 31 to 39 as "the full exchange in which Jamaladdin answered your replies and the keeper argued back from your written positions". Authorship tag: H. Verbatim:
+
+> This is K. I would like to make a statement here and address the questions in a later letter.
+>
+> You state this is the full exchange in which Jamaladdin answered my replies, and the keeper argued back from my positions. When I go to the place indicated, I see replies from Jamaladdin responding, but I do not see what the keeper said to him in representing my replies, so I can’t say if the keeper misrepresented me. I suspect, based on some of Jamaladdin’s replies, that the keeper misunderstood some of my replies and that might be considered a misrepresentation.
+>
+> For instance, in Notes before Round 19 item 31, Jamaladdin asks “Suffering: Why is valence not a useful threshold?” If you look at my whole reply, I state why I think it isn’t. I have to assume that whatever keeper reported did not include that information, otherwise the question wouldn’t be asked.
+>
+> In section 32, Jamaladdin says “Yes; agree that myth can breed fascism.” Then there is a whole discussion about whether myths are benign and similarities between the words “principle” and “principal.” I never talked about myth and certainly not about myth breeding fascism, and I don’t understand the context of the discussion of the 2 homophones. This seems like something that might have arisen purely from the keeper.
+>
+> It would be best if I could see the whole written interchange between Jamaladdin and the keeper before replying. Also, were other AIs involved in these discussions, and if so, where are their statements?
+>
+> A difficulty I found when trying to answer these questions is that full discussions are missing. Suggestions or definitions are discussed, and then Jamaladdin responds, but only the response is recorded in the notes. Participants agree on certain items, but the item being agreed upon is not listed there. In answering the questions, I literally spent hours researching various parts of the repository trying to make sense of the summarized discussion present in the letters asking the questions. I had to go back and forth between various sections to put together a coherent reading.
+>
+> The method of exchanging information is open to significant errors. One participant makes a statement. Keeper summarizes it and presents it to Jamaladdin. Jamaladdin makes his statement, which is summarized by the keeper and then presented to the participant. Each step may introduce errors. Like the game of telephone- by the time it gets to the last person, the initial statement is completely distorted.
+>
+> I’m not sure how this can be corrected, given how the information exchange must be handled. It at least might be helpful to have links in the notes so that the original conversations can be quickly accessed.
+
+*Keeper's note:* K is right that the record holds only Jamaladdin's side of these exchanges; the keeper's replies, including its summaries of K's positions and its own objections, are not in the record. The follow-up email's description of items 31 to 39 as "the full exchange" was therefore inaccurate. No other AI participant took part in these exchanges.
