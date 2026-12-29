@@ -431,3 +431,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > In your reply to K, also indicate at what point in the process the other AI's (and potentially other humans going forward) are included in the process, so that it may be effectively multi-threaded.
 
 *Done:* the keeper's replies around items 31 to 35 are now in [round-19-keeper-replies.md](round-19-keeper-replies.md) (first instalment); two-sided logging is added to PROCEDURES.md as a provisional rule, for ratification in Round 19.
+
+## 29 December 2026, 09:17 America/Denver
+
+55. **Jamaladdin approves the reply to K, and asks how the process could work as an app.** Verbatim:
+
+> As you do this, contemplate also how this process may be effectively implemented in an app -- though it may be as simple inshallah as using a standard multi-threaded chat design, I suspect.
+
+*Sent:* the reply to K (acknowledging the error, linking the keeper's side of the exchange, confirming that no other AI took part, and explaining where AI participants and other humans enter the process) was emailed from conventionadmin@gmail.com in her thread.
