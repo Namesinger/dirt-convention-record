@@ -423,3 +423,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > I’m not sure how this can be corrected, given how the information exchange must be handled. It at least might be helpful to have links in the notes so that the original conversations can be quickly accessed.
 
 *Keeper's note:* K is right that the record holds only Jamaladdin's side of these exchanges; the keeper's replies, including its summaries of K's positions and its own objections, are not in the record. The follow-up email's description of items 31 to 39 as "the full exchange" was therefore inaccurate. No other AI participant took part in these exchanges.
+
+## 29 December 2026, 09:14 America/Denver
+
+54. **Jamaladdin on the reply to K.** After the keeper proposed (1) adding its own side of the side conversations to the record, (2) logging both sides from now on, and (3) drafting a reply to K. Verbatim:
+
+> In your reply to K, also indicate at what point in the process the other AI's (and potentially other humans going forward) are included in the process, so that it may be effectively multi-threaded.
+
+*Done:* the keeper's replies around items 31 to 35 are now in [round-19-keeper-replies.md](round-19-keeper-replies.md) (first instalment); two-sided logging is added to PROCEDURES.md as a provisional rule, for ratification in Round 19.

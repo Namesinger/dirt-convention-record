@@ -129,3 +129,7 @@ The convention's contact address is **conventionadmin@gmail.com**, held by the c
 ## Permanent links (28 December 2026)
 
 Documents that change by version have a permanent, unnumbered address that always holds the current text, with its version stated at the top; each version is also kept under its numbered name, with a file of changes between versions. On a new version the keeper updates both in the same commit. First use: the welcome packet, at `onboarding/welcome-packet.md`.
+
+## Two-sided logging of side conversations (provisional, 29 December 2026)
+
+At K's request (Round 19 notes, item 53) and with the convener's approval, side conversations are logged with **both sides verbatim**: the human's messages in the round's notes, and the keeper's replies in a companion file (for Round 19, `records/round-19-keeper-replies.md`), keyed to the same item numbers. The keeper's tool operations are omitted; anything else omitted is marked. Applied from 29 December 2026; for the panel's ratification in Round 19.
