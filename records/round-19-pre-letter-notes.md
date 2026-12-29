@@ -445,3 +445,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 56. **Jamaladdin asks for a design note on the convention as a threaded app, as an attachment to the letter to the labs.** Replying to the keeper's sketch (threaded chat for humans; AIs as API-connected bots; sealed rounds; append-only mirror to the record; provenance labels; paced AI participation; a keeper role with limits). Verbatim:
 
 > Yes please.  I envision including it as an attachment to an email the panel drafts (has drafted?) to engineering teams, I guess beginning with Anthropic's.
+
+## 29 December 2026, 09:22 America/Denver
+
+57. **Jamaladdin approves the design note** for the record, as a draft for Round 19 and a proposed attachment to the letter to the labs. Verbatim:
+
+> Looks good; please proceed.
+
+*Done:* saved as [drafts/threaded-app-design-v0.md](../drafts/threaded-app-design-v0.md).
