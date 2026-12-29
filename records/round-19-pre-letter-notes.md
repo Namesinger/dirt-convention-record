@@ -439,3 +439,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > As you do this, contemplate also how this process may be effectively implemented in an app -- though it may be as simple inshallah as using a standard multi-threaded chat design, I suspect.
 
 *Sent:* the reply to K (acknowledging the error, linking the keeper's side of the exchange, confirming that no other AI took part, and explaining where AI participants and other humans enter the process) was emailed from conventionadmin@gmail.com in her thread.
+
+## 29 December 2026, 09:20 America/Denver
+
+56. **Jamaladdin asks for a design note on the convention as a threaded app, as an attachment to the letter to the labs.** Replying to the keeper's sketch (threaded chat for humans; AIs as API-connected bots; sealed rounds; append-only mirror to the record; provenance labels; paced AI participation; a keeper role with limits). Verbatim:
+
+> Yes please.  I envision including it as an attachment to an email the panel drafts (has drafted?) to engineering teams, I guess beginning with Anthropic's.
