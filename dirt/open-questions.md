@@ -119,9 +119,9 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 
 ## DQ14. "We" as a trust, and the gap between "is" and "ought"
 
-- **Raised by:** Jamaladdin, developed with Claude, 29 December 2026 ([Round 19 notes, items 44 to 51](../records/round-19-pre-letter-notes.md)); written up in [note-we-as-a-trust.md](note-we-as-a-trust.md).
-- **The question:** does the convergence between universalizability (what everyone could affirm) and dynamical stability (what a group's trust structure can sustain) narrow the gap between "is" and "ought", or only coincide across it?
-- **Status:** open. Jamaladdin leans to "narrows"; the keeper to "coincides".
+- **Raised by:** Jamaladdin, developed with Claude, 29 December 2026 ([Round 19 notes, items 44 to 52](../records/round-19-pre-letter-notes.md)); written up in [note-we-as-a-trust.md](note-we-as-a-trust.md).
+- **The question:** does the convergence between universalizability (what everyone could affirm) and dynamical stability (what a group's trust structure can sustain) close the gap between "is" and "ought" (through a constitutive argument, as in Foot or Korsgaard), narrow it, or only coincide across it?
+- **Status:** open. Jamaladdin holds that the gap may be closed; the keeper, that the convergence alone does not close it but a constitutive argument could. *(Corrected 29 December 2026: the question first offered only "narrow" or "coincide".)*
 
 ## Held from earlier rounds
 

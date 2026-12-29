@@ -26,12 +26,15 @@ Kant's test is to act only on a principle that you could will everyone to act on
 
 **The mathematics is standard; its application is a hypothesis.** Eigenvectors of trust matrices, reflection at a mismatch and the dissipation of off-resonance driving are established mathematics and physics. What is not yet established is that human intention and speech behave this way: that a group's trust can be measured as a matrix, or a misused "we" as a mismatch whose cost can be observed. Until that is measured, the application sits in DIRT's drawer of *live analogy* (suggestive, mechanism not shown). It could move to *anchored* if, for example, trust structures estimated from real groups predicted where misrepresentation rebounds on those who speak it.
 
-**The "ought" gap.** The dynamics show that a presumptuous "we" is costly and unstable, above all for the one who speaks it, and that it tends to defeat itself. They also show a **convergence**: the "we" that passes Kant's test of universalizability is the "we" that the group's own dynamics can sustain. Two readings are open:
-- *It narrows the gap:* if what we ought to say and what a system can sustain coincide as a matter of structure, "ought" is not imported from outside the system but is the condition of the system's own coherence. (Kant's test, too, asks whether a principle defeats itself.)
-- *It only coincides across it:* the dynamics describe consequences; calling the self-defeating "wrong" still needs a premise, such as DIRT's ultimate good of sustaining harmony among all communities of sentient beings.
+**The "ought" gap.** The dynamics show that a presumptuous "we" is costly and unstable, above all for the one who speaks it, and that it tends to defeat itself. They also show a **convergence**: the "we" that passes Kant's test of universalizability is the "we" that the group's own dynamics can sustain. Three readings are open:
+- *It closes the gap, through a constitutive argument:* to be a self-sustaining living system, or an agent, just is to be bound by the conditions of one's own coherence, so a self-defeating "we" is defective, not merely costly. Philosophers who hold that the gap can be closed in this way include Philippa Foot (*Natural Goodness*, 2001), for whom goodness in living things is a fact about their form of life, and Christine Korsgaard and other "constitutivists", for whom the norms of agency bind anyone who acts at all. On this reading the dynamical model describes what those conditions are.
+- *It narrows the gap:* the convergence is evidence that "ought" and "is" are connected, without yet a full derivation.
+- *It only coincides across it:* the dynamics describe consequences; calling the self-defeating "wrong" still needs a separate premise, such as DIRT's ultimate good of sustaining harmony among all communities of sentient beings.
 
-The keeper's own view, for the record, leans to the second; Jamaladdin's to the first.
+Jamaladdin holds that the gap may be closed; the keeper's view is that the convergence alone does not close it, but that a constitutive argument could, and that DIRT is well placed to make one.
+
+*Correction, 29 December 2026:* the first version of this section offered only "narrows" and "coincides", which left out the possibility of closing the gap; it was revised at Jamaladdin's prompting.
 
 ## DQ14
 
-*Does the convergence between universalizability (what everyone could affirm) and dynamical stability (what a group's trust structure can sustain) narrow the gap between "is" and "ought", or only coincide across it?*
+*Does the convergence between universalizability (what everyone could affirm) and dynamical stability (what a group's trust structure can sustain) close the gap between "is" and "ought" (through a constitutive argument), narrow it, or only coincide across it?*

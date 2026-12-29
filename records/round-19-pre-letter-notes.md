@@ -388,3 +388,15 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > I will answer my own question: it's not physics because it's GST, which includes both physics and psychology.  If it is helpful to identify this in this context, do so.
 
 51. **09:05.** Approves the note for the DIRT track: "Yes"
+
+## 29 December 2026, 09:07–09:09 America/Denver
+
+52. **Jamaladdin questions the framing of DQ14.** Verbatim, in three messages:
+
+> In your question, I don't quite get "narrow vs. coincide" -- unpack this?
+
+> Are you discounting completely the possibility of closing the ought-gap?
+
+> Have you been generally framing it in the letter as already decided that the gap can't be closed, despite my repeated nudging?
+
+*Keeper's correction:* no letter sent to the panel has framed the question of "is" and "ought". But the note and DQ14 as first written offered only "narrow" or "coincide", leaving out the possibility of closing the gap, and the keeper's conversational replies (for example on effective power and on Hume, items 13 and 31) treated the gap as given. Both were revised to offer three readings (close, through a constitutive argument; narrow; coincide), with the correction dated in each.
