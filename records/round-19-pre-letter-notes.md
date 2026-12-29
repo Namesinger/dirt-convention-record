@@ -453,3 +453,14 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Looks good; please proceed.
 
 *Done:* saved as [drafts/threaded-app-design-v0.md](../drafts/threaded-app-design-v0.md).
+
+## 29 December 2026, 09:42 America/Denver
+
+58. **Jamaladdin on working principles v1 (draft, not yet in the record).** Replying to the keeper's summary and four questions: (1) add "we" as a trust as a ninth principle; (2) keep the two exclusions (recursion as a value; moral standing graded by recursive depth); (3) give the baseline run a written basis too; (4) fold in three refinements (values as directions; power-in versus power-over; reversibility and accountability). Verbatim:
+
+> DIRT principles are organic: they are derived from traditions ranging from General Systems theory to physics -- Schrödinger, Feynman, Penrose -- phiiosophy -- Kant, Russell, Gödel -- and non-dualist mystic tradition: Sufi, Kabbalah, Advaita, Zen.  Likewise DIRT principles are organic in not being fixed but continuing to evolve, inviting continued input; inshallah metastable -- time will tell.
+>
+> 1. Yes
+> 2. I reject the idea that all parties have equal moral standing, in either sense; and assert that moral standing to qualify as victim is also moral standing to qualify as oppressor.  If we begin by assuming that all parties have equal moral standing, we dispense with morality entirely.  The practical question then becomes: how do we define and measure moral standing?  I argue that it be defined in scalar terms.  For example, one dimension to being a stakeholder in the Persian Gulf crisis is the number of recursive loops between a sentient being and the issue.  For example in terms of depth of recursion through physical proximity alone, arguably marine wildlife are collectively the greatest stakeholders.
+> 3. Yes
+> 4. Yes
