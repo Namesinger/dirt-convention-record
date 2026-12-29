@@ -353,3 +353,38 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Yes, approve; make it so.
 
 *Done:* saved as `onboarding/welcome-packet-v0.3.md`, with `onboarding/welcome-packet-v0.2-to-v0.3.diff`; the permanent address `onboarding/welcome-packet.md` now holds v0.3. For the panel's ratification in Round 19.
+
+## 29 December 2026, 08:28–09:05 America/Denver
+
+*Keeper's note:* Jamaladdin opened this exchange as a private one, to consider whether it had merit for the record; the keeper held it off the record. At 08:52 he asked for it to be presented to the panel, so it is logged here in full under the rule on side conversations. Written up as [dirt/note-we-as-a-trust.md](../dirt/note-we-as-a-trust.md), with DQ14.
+
+44. **08:28.** Verbatim:
+
+> I want to consider privately with you something which may or may not have merit to include on the record.  It is a personal habit I am developing; I wonder if there is an ethical guideline to be abstracted from it, that is in effect the application of the Categorical Imperative: it is simply that we should prefer the pronoun "we" to "I," and to always speak as honestly as we can for the most inclusive "we" that we can.
+> I'm not sure I have that quite right ....
+
+45. **08:45**, replying to the keeper's cautions about a presumptuous and an evasive "we". Verbatim:
+
+> I have addressed the presumptuous through "honestly."  Honest error is a fact of life.  I fear we are neglecting the reality of "i" (vs. "I").  I think that one way of mitigating presumptuous (e.g. the royal) "We" is through NOT preferring -- it's the wrong word -- "We" universally; in validating the power of and need for "I" statements.  Should we be talking about "we" as a kind of sacred office?  Not "preferred" so much as sacred -- so to be used only with care and in certain situations?  "Sacred" carries an awful lot of baggage though.
+
+46. **08:50**, replying to the keeper's proposal of "we" as a trust (*amāna*). Verbatim:
+
+> I am interested in whether "trust" in this sense might be expressed as something like an eigenstate of a system, in such a way that there is an inherent and inevitable accretion of entropy (in some form, or similar -- turbulence?) that happens when there is a misalignment of individual intention with collective intention.
+
+47. **08:52**, replying to the keeper's account of DeGroot consensus, off-resonance dissipation and preference falsification. Verbatim:
+
+> It seems to me that this may address the "ought gap" in a way that dovetails neatly with Kant as already stated.  Please refine the core insights here into a succinct form to present to the panel.
+
+48. **08:58**, on the keeper's draft. Verbatim:
+
+> You have interpreted correctly my i & I, borrowed from Rastafarians.  In the dynamic reading, what i intuit is that eventually while the group may be "driven off its modes" (whatever that means), the impact on i if i misuse "we" will be proportionately greater.  Does the math support this?  If so please include language to this effect.
+
+49. **09:01.** Verbatim:
+
+> In section 4 you begin be unequivocally answering the question that you end by posing to participants, in the negative.  In what sense is this NOT physics?
+
+50. **09:03.** Verbatim:
+
+> I will answer my own question: it's not physics because it's GST, which includes both physics and psychology.  If it is helpful to identify this in this context, do so.
+
+51. **09:05.** Approves the note for the DIRT track: "Yes"
