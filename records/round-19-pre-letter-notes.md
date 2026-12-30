@@ -496,3 +496,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 ## 30 December 2026, 09:06 America/Denver
 
 63. **Jamaladdin asks the keeper to draft negotiating text v0.4** from the seats' Round 18 responses: "Yes please". The draft is with him for review and not yet in the record.
+
+## 30 December 2026, 09:16 America/Denver
+
+64. **Jamaladdin, as facilitator, on two points in draft negotiating text v0.4.** On (1) the keeper's draft preamble clause saying the marine environment "has no voice of its own", and (2) Israel's objection that a bond binds open states while non-state and covert forces pay nothing. Verbatim:
+
+> 1 Rather than "no voice of its own," the eco-system speaks in terms of organic bio-feedback.  The question is whether anyone is listening.
+> 2. DIRT suggests that while the asymmetry cited is real, it is dynamically balanced by costs imposed by covertness itself; not least in terms of lacking trust needed to build effective alliances.  At any given time one side or the other may hold temporary advantage.  The ideal is not a static symmetry, but rather the retension or increase of flexibility and adaptability of the system.
