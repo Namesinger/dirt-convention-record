@@ -477,3 +477,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 60. **Jamaladdin: stake gives standing (DIRT track → DQ4; working principles, proposed P10).** Replying to the keeper's question whether his scalar measure concerns stake or standing, and its suggestion that "stake is scalar, standing is a threshold, and collectives count through their members". Verbatim:
 
 > I propose, tentatively, that stake is what gives standing.  This is how legal standing is commonly defined, no?  There are practical thresholds in terms of scale, but that is a different issue.
+
+## 30 December 2026, 08:57 America/Denver
+
+61. **Jamaladdin approves P10 and the DQ4 answer, with a correction on financial stakeholders (DIRT track → DQ4).** Replying to the keeper's proposed P10, which counted financial stake "only through the wellbeing it affects". Verbatim:
+
+> Yes: if court time were frictionless and cost free, arguably all sentient beings have standing in all issues.  Practically, we must define thresholds.
+> About arms manufacturers: disagree.  Solutions must take into account their presence and influence, ideally with feedback from their shareholders on how swords may best be beaten into plowshares.  Excluding their input as real stakeholders is not indicated by DIRT as I interpret it.
