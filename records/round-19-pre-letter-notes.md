@@ -471,3 +471,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 
 > The utilitarian rule that "each counts for one" breaks down at the projection of "systemness" -- oneness -- onto a set of sentient members, as I do onto my neurons.  Are my neurons individually sentient?  In terms of reactivity to environment, arguably so, if minimally.  Yet I argue that I, as a collective, have greater moral standing than any  single neuron has.  By utilitarian logic, "one nation" does count for more than "one citizen" -- hence fascism.  I propose this as a problem, and invite solutions.
 > I'm not sure that "worth," as something determined by markets, has a direct place in a discussion of sentience and morality.  However in practical terms I think the concept of worth as determined by markets points to an organic role of insurers and insurance markets as a self-restricting limit on capitalism and an aspect of non-state governance.
+
+## 30 December 2026, 08:49 America/Denver
+
+60. **Jamaladdin: stake gives standing (DIRT track → DQ4; working principles, proposed P10).** Replying to the keeper's question whether his scalar measure concerns stake or standing, and its suggestion that "stake is scalar, standing is a threshold, and collectives count through their members". Verbatim:
+
+> I propose, tentatively, that stake is what gives standing.  This is how legal standing is commonly defined, no?  There are practical thresholds in terms of scale, but that is a different issue.
