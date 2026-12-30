@@ -484,3 +484,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 
 > Yes: if court time were frictionless and cost free, arguably all sentient beings have standing in all issues.  Practically, we must define thresholds.
 > About arms manufacturers: disagree.  Solutions must take into account their presence and influence, ideally with feedback from their shareholders on how swords may best be beaten into plowshares.  Excluding their input as real stakeholders is not indicated by DIRT as I interpret it.
+
+## 30 December 2026, 09:05 America/Denver
+
+62. **Jamaladdin approves DIRT working principles v1.** Verbatim:
+
+> I like it.  Actually I think it's excellent.  Proceed please.
+
+*Done:* saved as [dirt/working-principles-v1.md](../dirt/working-principles-v1.md), with a permanent address, [dirt/working-principles.md](../dirt/working-principles.md); linked from DQ1. For the panel and K in Round 19.

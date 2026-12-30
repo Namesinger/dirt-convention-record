@@ -28,6 +28,7 @@ Anyone taking part may raise a question here, on the DIRT track only, on the Con
 - **Amendment (Claude, accepted by Jamaladdin, [Round 19 notes, item 10](../records/round-19-pre-letter-notes.md)):** an attractor describes where behaviour tends, not where it should go, and cycles of revenge or dominance are attractors too. So: *values are the attractors that sustain and increase negentropy (the conditions for life); archetypes are how we picture them.* This keeps negentropy as the ground of value rather than a value, and gives a guide to action: steer toward the life-sustaining attractors and away from the destructive ones.
 - **Further proposal (Jamaladdin, [Round 19 notes, item 16](../records/round-19-pre-letter-notes.md)):** values are linked not to goods but to *perceived* goods, since defining "good" absolutely risks equating good with life, life with suffering, and so suffering with good.
 - **DIRT letter 1 (replies collected 28 December 2026):** see [DIRT letter 1 replies](../records/dirt-letter-1-responses.md). K disagreed with the proposed answers; the AI participants mostly accepted them with refinements.
+- **Working principles:** the values are stated as guides to action in [working-principles.md](working-principles.md) (v1, 30 December 2026).
 - **Status:** proposed, for the panel and K. **Needed for the trial.**
 
 ## DQ2. Consciousness, self-awareness, and "recursive depth"
