@@ -509,3 +509,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 65. **Jamaladdin approves completing the keeper's side of the record, then one update to K.** Replying to the keeper's proposal to log its remaining replies before emailing K once, with links to the completed replies, working principles v1 and negotiating text v0.4: "Yes please".
 
 *Done:* the second instalment of [round-19-keeper-replies.md](round-19-keeper-replies.md), the keeper's replies to items 36 to 64; then the third instalment, items 1 to 30. The keeper's side of the Round 19 side conversations is now complete to item 64. Two exchanges on 30 December after item 64 are held as private deliberation at Jamaladdin's request.
+
+## 30 December 2026, 10:00 America/Denver
+
+66. **Jamaladdin approves negotiating text v0.4 for the record, and the update email to K.** Verbatim:
+
+> Approve; make it so.
+
+*Done:* saved as [drafts/negotiating-text-entry-condition-v0.4.md](../drafts/negotiating-text-entry-condition-v0.4.md), for the panel in Round 19; the update was emailed to K from conventionadmin@gmail.com in her thread.
