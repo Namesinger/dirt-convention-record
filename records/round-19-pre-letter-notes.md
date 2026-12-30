@@ -503,3 +503,9 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 
 > 1 Rather than "no voice of its own," the eco-system speaks in terms of organic bio-feedback.  The question is whether anyone is listening.
 > 2. DIRT suggests that while the asymmetry cited is real, it is dynamically balanced by costs imposed by covertness itself; not least in terms of lacking trust needed to build effective alliances.  At any given time one side or the other may hold temporary advantage.  The ideal is not a static symmetry, but rather the retension or increase of flexibility and adaptability of the system.
+
+## 30 December 2026, 09:45 America/Denver
+
+65. **Jamaladdin approves completing the keeper's side of the record, then one update to K.** Replying to the keeper's proposal to log its remaining replies before emailing K once, with links to the completed replies, working principles v1 and negotiating text v0.4: "Yes please".
+
+*Done:* the second instalment of [round-19-keeper-replies.md](round-19-keeper-replies.md), the keeper's replies to items 36 to 64. Items 1 to 30 follow. Two exchanges on 30 December after item 64 are held as private deliberation at Jamaladdin's request.
