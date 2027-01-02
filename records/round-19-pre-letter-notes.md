@@ -535,3 +535,14 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > b) concur
 > d) Israeli sources report that the Israeli security forces are using the Hebrew word for "inciting mutiny" or "rebellion"  הַמְרָדָה (hamradá).
 > Concur on the statement.  Not sure what you are saying about conditions for starting talks vs. talks during renewed war.
+
+## 2 January 2027, 06:52 America/Denver
+
+69. **Jamaladdin proposes replacing the entry-condition model with one of continuous, transparent exchange.** Replying to the keeper's explanation that negotiating text v0.4 sets conditions for starting talks, which assumed the lull before 1 January. He first gave a source for his note on (d): https://13tv.co.il/item/news/domestic/crime-and-justice/t32xc-905549562/ . Verbatim:
+
+> This business of entry conditions had escaped me, and I think it's good to address it head-on at this point.
+> It is my human perspective that what passes for  diplomatic negations between states in many if not all cases contains strong elements of theater for the consumption, indoctrination &/or diversion of human constituents.  As such diplomacy is, to reverse Klausewitz' logic, the continuation of war by other means -- which today we call "hybrid warfare."
+>
+> I propose that we seek a different model for AI directed negotiations which acknowledges that in reality the exchange of information through all available channels never stops; that kinetic exchanges are explicitly viewed by state and other actors as sending messages.  In this framing, the idea of having a threshold to negotiations is moot.  Rather than acting on a theatrical model with a "backstage" where naked truths are dressed for their roles -- including the role of refusing to negotiate -- we are already operating on the model of radical transparency.  How the sausage is made is fully on record for anyone with the appetite for it.
+
+*Keeper's note:* the linked Channel 13 report (29 December 2026) describes calls to violence against police in right-wing protesters' messaging groups and 149 police officers injured; its text, as the keeper could read it, frames this as incitement (הסתה), and the keeper did not find the word המרדה (sedition) in it.
