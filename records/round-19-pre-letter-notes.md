@@ -546,3 +546,10 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > I propose that we seek a different model for AI directed negotiations which acknowledges that in reality the exchange of information through all available channels never stops; that kinetic exchanges are explicitly viewed by state and other actors as sending messages.  In this framing, the idea of having a threshold to negotiations is moot.  Rather than acting on a theatrical model with a "backstage" where naked truths are dressed for their roles -- including the role of refusing to negotiate -- we are already operating on the model of radical transparency.  How the sausage is made is fully on record for anyone with the appetite for it.
 
 *Keeper's note:* the linked Channel 13 report (29 December 2026) describes calls to violence against police in right-wing protesters' messaging groups and 149 police officers injured; its text, as the keeper could read it, frames this as incitement (הסתה), and the keeper did not find the word המרדה (sedition) in it.
+
+## 2 January 2027, 07:03 America/Denver
+
+70. **Jamaladdin on secrecy, personal power and the false "we" (DIRT track → DQ14; working principles, P9).** Replying to the keeper's point that confidentiality lets leaders make concessions they could not survive making in public. Verbatim, after quoting the keeper:
+
+> This is important.  I unpack it thus: human biological imperatives converge on maintaining personal power at the expense of the public good, and use secrecy to cloak this.
+> This is, I propose, the (/a) key advantage of AI directed negotiation -- and  even a place where DIRT makes an explicitly negative moral judgement, as terms of a violation of the sacred term "we":  where an actor knowingly attributes to "us" a motive which is not truly shared by the group in question -- not just a failed recursion, a recursion of personal interests falsely labeled as group interests.  It is the twist of remapping across scale, with twist reversed.
