@@ -527,3 +527,11 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > b) that this round appears to be a significant further escalation of the conflict, with multiple parties choosing explicitly to engage critical infrastructure previously left untargeted;
 > c) that this creates both directly and indirectly further human suffering; and
 > d) that this coincides with a new Israeli government dealing with internal insurrection amidst accusations of being "soft" on Israel's enemies.
+
+## 2 January 2027, 06:34 America/Denver
+
+68. **Jamaladdin concurs with the keeper's corrected wording for the statement of facts, adding a note on (d).** Replying to the keeper's checks of items (a) to (d) and its proposed wording. Verbatim:
+
+> b) concur
+> d) Israeli sources report that the Israeli security forces are using the Hebrew word for "inciting mutiny" or "rebellion"  הַמְרָדָה (hamradá).
+> Concur on the statement.  Not sure what you are saying about conditions for starting talks vs. talks during renewed war.
