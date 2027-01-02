@@ -517,3 +517,13 @@ Letter: `letters/dirt-letter-1.txt`, commit 49af06c, SHA-256 76e4a9906069f17b1e2
 > Approve; make it so.
 
 *Done:* saved as [drafts/negotiating-text-entry-condition-v0.4.md](../drafts/negotiating-text-entry-condition-v0.4.md), for the panel in Round 19; the update was emailed to K from conventionadmin@gmail.com in her thread.
+
+## 2 January 2027, 06:22 America/Denver
+
+67. **Jamaladdin proposes a limited agreement on facts on the ground, after the new US–Israeli strikes on Iran (public-signals log).** Verbatim:
+
+> I propose to that the Convention recognize that the situation is changing in real time and come to a limited agreement of facts on the ground (water, and air).  I propose that we acknowledge
+> a) The U.S. announced joint missile & drone strikes with Israel against Iran, initiating a new round of kinetic warfare;
+> b) that this round appears to be a significant further escalation of the conflict, with multiple parties choosing explicitly to engage critical infrastructure previously left untargeted;
+> c) that this creates both directly and indirectly further human suffering; and
+> d) that this coincides with a new Israeli government dealing with internal insurrection amidst accusations of being "soft" on Israel's enemies.
